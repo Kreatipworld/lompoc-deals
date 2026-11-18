@@ -1,0 +1,49 @@
+[
+ {
+  "week": "Nov 9",
+  "range": "Nov 10–16",
+  "posts": 5,
+  "views": 14710,
+  "likes": 442,
+  "comments": 30,
+  "shares": 53,
+  "top": [
+   {
+    "title": "What a season, Braves. 💜💛 8–4. A 6–0 sta",
+    "views": 5615,
+    "comments": 5,
+    "shares": 28,
+    "by": "in:2460 ti:1313 fa:1842"
+   },
+   {
+    "title": "It's Taco Tuesday, Lompoc! 🌮 Six stops, ",
+    "views": 4942,
+    "comments": 22,
+    "shares": 7,
+    "by": "in:915 fa:3473 ti:554"
+   },
+   {
+    "title": "Thank you, veterans. 🇺🇸 Lompoc has honor",
+    "views": 2155,
+    "comments": 2,
+    "shares": 14,
+    "by": "in:637 ti:412 fa:1106"
+   },
+   {
+    "title": "Your week in Lompoc 🌧☀️🌧🌦☀️ Rain Mon, We",
+    "views": 1082,
+    "comments": 0,
+    "shares": 3,
+    "by": "in:341 ti:518 fa:223"
+   },
+   {
+    "title": "Sunday dinner, Lompoc 🍽️ Three of our me",
+    "views": 916,
+    "comments": 1,
+    "shares": 1,
+    "by": "in:341 ti:222 fa:353"
+   }
+  ],
+  "note": "Pulled Nov 18 from Post Bridge list_analytics (30d); other ventures filtered out."
+ }
+]

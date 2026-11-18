@@ -132,6 +132,23 @@ const prev = rows[rows.length - 2]
 const delta = (a, b) => (b ? `${a >= b ? "+" : ""}${Math.round(((a - b) / (b || 1)) * 100)}%` : "")
 const perMember = last && now.n ? (last.actions / now.n).toFixed(1) : "0"
 
+// Social video numbers: content/social/reports/social-weeks.json, written by the leader after each Monday Post Bridge pull
+let socialMd = "_No social pull yet._"
+try {
+  const weeks = JSON.parse(readFileSync(join(process.cwd(), "content", "social", "reports", "social-weeks.json"), "utf8"))
+  const t = weeks.slice().reverse().map((w) => `| ${w.week} | ${fmt(w.posts)} | ${fmt(w.views)} | ${fmt(w.likes)} | ${fmt(w.comments)} | ${fmt(w.shares)} | ${w.top?.[0] ? `${w.top[0].title} (${fmt(w.top[0].views)})` : "–"} |`).join("\n")
+  const latest = weeks[weeks.length - 1]
+  const top = (latest?.top ?? []).map((p) => `  - ${p.title}: ${fmt(p.views)} views · ${fmt(p.comments)} comments · ${fmt(p.shares)} shares (${p.by})`).join("\n")
+  socialMd = `
+## Social video (Post Bridge, Lompoc only)
+| Week of | Posts | Views | Likes | Comments | Shares | Top post |
+|---|---|---|---|---|---|---|
+${t}
+
+Top posts, week of ${latest?.week ?? "–"}:
+${top}`
+} catch {}
+
 const md = `# Lompoc Locals — Weekly scoreboard
 
 _Rebuilt every Monday 8:20 AM PT by \`scripts/scoreboard.mjs\` (bot box crontab). Weeks run Mon–Sun, Pacific.
@@ -155,7 +172,8 @@ ${rows
 - **Google clicks / impressions / page-1 queries:** is search growing? (goal: #1 in Lompoc)
 - **From IG / FB / TikTok:** do our videos bring people to the site? Story link stickers should lift IG.
 - **Member actions:** what paying members actually get. Low numbers here are churn risk.
-- Social video views live in Buffer / Post Bridge analytics; they are not in this table yet.
+- **Social video:** views/comments/shares per week from Post Bridge (pulled by the leader, Lompoc posts only, other ventures filtered out).
+${socialMd}
 `
 
 if (process.argv.includes("--dry")) {
