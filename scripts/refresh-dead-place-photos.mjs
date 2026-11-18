@@ -10,6 +10,8 @@
  *   node --env-file=.env.local scripts/refresh-dead-place-photos.mjs --apply     # download, upload, UPDATE
  *   node --env-file=.env.local scripts/refresh-dead-place-photos.mjs --ids 484,23 --apply
  *   node --env-file=.env.local scripts/refresh-dead-place-photos.mjs --max 6     # photos per business (default 6)
+ *   node --env-file=.env.local scripts/refresh-dead-place-photos.mjs --ids 673 --include-owner --apply
+ *                                                 # owner-managed row too (its own Google photos only)
  *   node --env-file=.env.local scripts/refresh-dead-place-photos.mjs --cover 484=2 --apply
  *                                                 # use the 3rd fresh photo as cover for biz 484
  *
@@ -48,14 +50,16 @@ const COVER = Object.fromEntries(
 )
 const LOCAL_DIR = process.env.SCRATCH ?? "out/place-photos"
 
-const DEAD_MARK = "lh3.googleusercontent.com/place-photos"
-const isDead = (u) => typeof u === "string" && u.includes(DEAD_MARK)
+const DEAD_MARKS = ["lh3.googleusercontent.com/place-photos", "lh3.googleusercontent.com/grass-cs"]  // both forms expired (403) by Nov 18 2026
+const DEAD_MARK = DEAD_MARKS[0]
+const isDead = (u) => typeof u === "string" && DEAD_MARKS.some((m) => u.includes(m))
 
 const rows = await sql`
   SELECT id, name, slug, google_place_id, hours_source, cover_url, photos_json
   FROM businesses
   WHERE status = 'approved'
-    AND (cover_url LIKE ${"%" + DEAD_MARK + "%"} OR photos_json::text LIKE ${"%" + DEAD_MARK + "%"})
+    AND (cover_url LIKE ${"%" + DEAD_MARKS[0] + "%"} OR photos_json::text LIKE ${"%" + DEAD_MARKS[0] + "%"}
+         OR cover_url LIKE ${"%" + DEAD_MARKS[1] + "%"} OR photos_json::text LIKE ${"%" + DEAD_MARKS[1] + "%"})
     AND (${ONLY}::int[] IS NULL OR id = ANY(${ONLY}::int[]))
   ORDER BY id`
 
@@ -96,7 +100,7 @@ const report = { fixed: [], noPhotos: [], skipped: [], errors: [] }
 for (const b of rows) {
   const photos = Array.isArray(b.photos_json) ? b.photos_json : []
   const deadCount = photos.filter(isDead).length + (isDead(b.cover_url) ? 1 : 0)
-  if (b.hours_source === "owner") {
+  if (b.hours_source === "owner" && !args.includes("--include-owner")) {
     report.skipped.push(`#${b.id} ${b.slug}: hours_source=owner, left alone (${deadCount} dead URL(s))`)
     continue
   }
