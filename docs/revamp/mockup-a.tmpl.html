@@ -1,0 +1,236 @@
+<title>Lompoc, live</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,800&display=swap">
+<style>
+/* Layout: one phone-width column of "the town right now", stacked by urgency: open now → today → deals → video → news → members. */
+:root{
+  --bg:#F7F3EE; --card:#FFFFFF; --fg:#1E1222; --muted:#6E6174; --line:#E6DDE4;
+  --purple:#650C75; --purple-ink:#FFFFFF; --purple-soft:#F1E4F4; --green:#0B992F; --green-soft:#E3F5E8; --gold:#EFC618; --gold-ink:#1E1222;
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140A17;--card:#22132A;--fg:#F6EEF8;--muted:#B9A8BF;--line:#3A2744;--purple:#8A2BA0;--purple-soft:#2E1838;--green:#22B548;--green-soft:#15301E;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#140A17;--card:#22132A;--fg:#F6EEF8;--muted:#B9A8BF;--line:#3A2744;--purple:#8A2BA0;--purple-soft:#2E1838;--green:#22B548;--green-soft:#15301E;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.note{background:var(--gold);color:var(--gold-ink);font-size:12.5px;font-weight:600;text-align:center;padding-block:6px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:8px}
+.top svg{height:40px;width:auto;flex:none}
+.top .clock{margin-left:auto;text-align:right;font-size:12px;color:var(--muted);line-height:1.25;font-variant-numeric:tabular-nums}
+.top .clock b{display:block;color:var(--fg);font-size:14px}
+.hero{position:relative;overflow:hidden;background:#2a0631;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .wrap{position:relative;padding-block:22px 18px}
+.hero h1{margin:0;font-size:30px;line-height:1.05;letter-spacing:-.6px;font-weight:800;text-wrap:balance}
+.hero h1 i{font-style:italic;color:var(--gold)}
+.hero p{margin:6px 0 12px;font-size:14px;opacity:.9}
+.search{display:flex;align-items:center;gap:10px;background:#fff;color:#1E1222;border-radius:14px;padding:11px 14px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.search input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:16px;background:transparent;color:inherit}
+.search input:focus-visible{outline:2px solid var(--purple);outline-offset:4px;border-radius:4px}
+.search svg{flex:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:12px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--purple);border-color:var(--purple);color:var(--purple-ink)}
+.chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+section{padding-block:18px 6px}
+.h{display:flex;align-items:baseline;gap:10px;margin:0 0 10px}
+.h h2{margin:0;font-size:21px;font-weight:800;letter-spacing:-.4px}
+.h .live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--green);letter-spacing:.4px;text-transform:uppercase}
+.h .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+.h a.more{margin-left:auto;font-size:13px;font-weight:700;color:var(--purple)}
+.sub{margin:-6px 0 10px;color:var(--muted);font-size:13px}
+.rail{display:flex;gap:10px;overflow-x:auto;padding-block:2px 10px;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.mcard{flex:none;width:168px;background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.mcard .ph{position:relative;aspect-ratio:4/3;max-width:100%;background:var(--purple-soft)}
+.mcard .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.mcard .ph .lg{position:absolute;left:8px;bottom:-14px;width:40px;height:40px;border-radius:10px;background:#fff;object-fit:contain;padding:3px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.mcard .tx{padding:18px 10px 10px}
+.mcard .nm{font-weight:700;font-size:14px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mcard .st{font-size:12px;margin-top:4px;color:var(--green);font-weight:700}
+.mcard .st.closed{color:var(--muted);font-weight:600}
+.list{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.list li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line);min-width:0}
+.list li:first-child{border-top:0}
+.list .nm{font-weight:700;font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.list .cat{font-size:12px;color:var(--muted)}
+.list .st{margin-left:auto;flex:none;font-size:12px;font-weight:700;color:var(--green);font-variant-numeric:tabular-nums}
+.list .st.closed{color:var(--muted);font-weight:600}
+.list .st.unk{color:var(--muted);font-weight:500}
+.tag{flex:none;font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;background:var(--purple);color:var(--purple-ink);border-radius:5px;padding:2px 6px}
+.tag.gold{background:var(--gold);color:var(--gold-ink)}
+.showmore{display:block;width:100%;border:0;background:var(--card);border-top:1px solid var(--line);padding:11px;font:inherit;font-weight:700;color:var(--purple);cursor:pointer}
+.empty{padding:14px 12px;color:var(--muted);font-size:14px}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tabs button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:8px 6px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--purple-soft);border-color:var(--purple);color:var(--purple)}
+.ev{display:flex;gap:12px;align-items:center;padding:10px 12px;border-top:1px solid var(--line);min-width:0}
+.ev:first-child{border-top:0}
+.ev .when{flex:none;width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.ev .when b{display:block;font-size:15px;line-height:1.1}
+.ev .when span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.ev .tx{min-width:0;flex:1}
+.ev .t{font-weight:700;font-size:14px;line-height:1.25}
+.ev .l{font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ev img{flex:none;width:56px;height:56px;border-radius:10px;object-fit:cover;max-width:100%}
+.ev.launch{background:linear-gradient(90deg,var(--purple-soft),transparent)}
+.deals{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.deal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.deal .top2{display:flex;align-items:center;gap:8px}
+.deal .top2 img{width:34px;height:34px;border-radius:9px;object-fit:contain;background:#fff;padding:2px;border:1px solid var(--line)}
+.deal .b{font-size:12px;font-weight:700;color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.deal .t{font-weight:800;font-size:14px;line-height:1.25}
+.deal .x{font-size:12px;color:var(--muted);margin-top:auto}
+.deal .k{align-self:flex-start;font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;border-radius:5px;padding:2px 6px;background:var(--green-soft);color:var(--green)}
+.deal .k.ann{background:var(--purple-soft);color:var(--purple)}
+.vid{position:relative;border-radius:16px;overflow:hidden;display:block;background:#000;aspect-ratio:4/3;max-width:100%}
+.vid img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block;opacity:.95}
+.vid .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.vid .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-size:13px}
+.vid .cap b{display:block;font-size:16px}
+.sbs{display:flex;align-items:center;gap:14px;background:var(--purple);color:var(--purple-ink);border-radius:16px;padding:14px 16px;margin-top:10px}
+.sbs .n{flex:none;text-align:center;background:var(--gold);color:var(--gold-ink);border-radius:12px;padding:8px 12px;line-height:1}
+.sbs .n b{display:block;font-size:30px;font-weight:800}
+.sbs .n span{font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+.sbs .t{font-weight:800;font-size:15px;line-height:1.25}
+.sbs .s{font-size:12.5px;opacity:.9}
+.news{display:grid;gap:8px}
+.nw{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;min-width:0}
+.nw img{flex:none;width:84px;height:62px;border-radius:9px;object-fit:cover}
+.nw .t{font-weight:700;font-size:14px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nw .d{font-size:12px;color:var(--muted);margin-top:3px}
+.members{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.mem{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;min-width:0}
+.mem img{width:100%;aspect-ratio:1;max-width:100%;border-radius:12px;object-fit:contain;background:#fff;padding:5px;border:1px solid var(--line)}
+.mem span{font-size:10.5px;line-height:1.15;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ideas{display:grid;gap:8px}
+.idea{border:2px dashed var(--line);border-radius:14px;padding:12px;font-size:13.5px;color:var(--muted)}
+.idea b{color:var(--fg);display:block;margin-bottom:2px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;padding-block:6px 24px}
+.nav a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700}
+footer{color:var(--muted);font-size:12px;padding-block:0 30px}
+@media (prefers-reduced-motion:no-preference){.h .live::before{animation:pulse 2s infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 3px var(--green-soft)}50%{box-shadow:0 0 0 6px var(--green-soft)}}}
+@media (max-width:380px){.members{grid-template-columns:repeat(4,1fr)}.deals{grid-template-columns:1fr}}
+</style>
+
+<div class="note">Mockup A · "Lompoc, live" · real site data, pulled Nov 19 · nothing deployed</div>
+<header class="top"><div class="wrap">{{LOGO}}<div class="clock" id="clock"><b>—</b>Lompoc time</div></div></header>
+
+<div class="hero"><img src="{{HERO}}" alt=""><div class="wrap">
+  <h1>Lompoc, <i>right now.</i></h1>
+  <p id="heroline">Who's open, what's on today, what's new in town.</p>
+  <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="tacos, tires, plumber, haircut…" autocomplete="off"></label>
+</div></div>
+
+<main class="wrap">
+<section id="open">
+  <div class="h"><h2>Open right now</h2><span class="live" id="opencount">…</span><a class="more" href="https://www.lompoclocals.com/en/directory" target="_blank" rel="noopener">Directory</a></div>
+  <div class="chips" id="chips"></div>
+  <div class="rail" id="mrail"></div>
+  <ul class="list" id="olist"></ul>
+</section>
+
+<section id="today">
+  <div class="h"><h2>In town</h2><a class="more" href="https://www.lompoclocals.com/en/this-week" target="_blank" rel="noopener">This week</a></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="list" id="elist"></div>
+</section>
+
+<section id="dealsec">
+  <div class="h"><h2>Deals &amp; announcements</h2><a class="more" href="https://www.lompoclocals.com/en/deals" target="_blank" rel="noopener">All deals</a></div>
+  <div class="deals" id="deals"></div>
+</section>
+
+<section id="video">
+  <div class="h"><h2>This week's video</h2><a class="more" href="https://www.instagram.com/lompoclocals/" target="_blank" rel="noopener">Instagram</a></div>
+  <a class="vid" href="https://www.instagram.com/reel/Df5rH3IR8Gz/" target="_blank" rel="noopener"><img src="{{VIDEO}}" alt="Small Business Saturday video cover"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#650C75"><path d="M7 4v16l14-8z"/></svg></span><span class="cap"><b>Small Business Saturday, Nov 28</b>Six Lompoc members, 68 sec. Posted Nov 18 on Instagram, Facebook and TikTok.</span></a>
+  <div class="sbs"><div class="n"><b id="sbsdays">9</b><span>days</span></div><div><div class="t">Small Business Saturday is Nov 28</div><div class="s">The Garden Shoppe · Vargas Jewelers · Paisano's · In&amp;Out Tires · West Coast Industries · Eye on I</div></div></div>
+</section>
+
+<section id="newssec">
+  <div class="h"><h2>Lompoc news</h2><a class="more" href="https://www.lompoclocals.com/en/news" target="_blank" rel="noopener">All news</a></div>
+  <div class="news" id="news"></div>
+</section>
+
+<section id="memsec">
+  <div class="h"><h2>The members</h2><a class="more" href="https://www.lompoclocals.com/en/members" target="_blank" rel="noopener">All 30</a></div>
+  <p class="sub">30 Lompoc businesses keep this site running. Newest first.</p>
+  <div class="members" id="members"></div>
+</section>
+
+<section id="ideas">
+  <div class="h"><h2>Where the new ideas would live</h2></div>
+  <div class="ideas">
+    <div class="idea"><b>Holiday Gift Guide <span class="tag gold">idea</span></b>Members' picks under $25 / $50 / $100, one page, shareable. Sells Growth before December.</div>
+    <div class="idea"><b>Lompoc Holiday Lights Map <span class="tag gold">idea</span></b>Neighbors drop a pin on their house. Shareable all month, members sponsor the route.</div>
+  </div>
+</section>
+
+<nav class="nav" aria-label="More">
+  <a href="https://www.lompoclocals.com/en/deals" target="_blank" rel="noopener">Deals</a><a href="https://www.lompoclocals.com/en/directory" target="_blank" rel="noopener">Directory</a><a href="https://www.lompoclocals.com/en/map" target="_blank" rel="noopener">Map</a><a href="https://www.lompoclocals.com/en/news" target="_blank" rel="noopener">News</a><a href="https://www.lompoclocals.com/en/football" target="_blank" rel="noopener">Football</a><a href="https://www.lompoclocals.com/en/homes" target="_blank" rel="noopener">Homes</a><a href="https://www.lompoclocals.com/en/sales" target="_blank" rel="noopener">Sales</a><a href="https://www.lompoclocals.com/en/for-businesses" target="_blank" rel="noopener">For businesses</a>
+</nav>
+<footer>Open/closed is computed in your browser from each listing's posted hours, the same hours the site shows. Events, deals and news are the live rows as of the pull. Photos belong to the businesses shown.</footer>
+</main>
+
+<script>
+const D={{DATA}};
+const TZ="America/Los_Angeles", KEYS=["mon","tue","wed","thu","fri","sat","sun"], WD={Sun:"sun",Mon:"mon",Tue:"tue",Wed:"wed",Thu:"thu",Fri:"fri",Sat:"sat"};
+function pt(date){const p=new Intl.DateTimeFormat("en-US",{timeZone:TZ,weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false,month:"short",day:"numeric",year:"numeric"}).formatToParts(date);const g=t=>(p.find(x=>x.type===t)||{}).value;return {wd:g("weekday"),h:(+g("hour"))%24,mi:+g("minute"),mo:g("month"),day:+g("day"),y:+g("year"),key:g("year")+"-"+g("month")+"-"+g("day")}}
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function ranges(x){if(!x)return[];if(x.open&&x.close)return[x];return x.ranges||[]}
+function mins(s){const [h,m]=String(s).split(":").map(Number);return h*60+(m||0)}
+function fmt(s){const [h,m]=String(s).split(":").map(Number);const hr=h%12||12,ap=h>=12?"PM":"AM";return m?hr+":"+String(m).padStart(2,"0")+" "+ap:hr+" "+ap}
+function status(h,now){
+  if(!h)return{o:null,t:"Hours not listed"};
+  const any=KEYS.some(k=>ranges(h[k]).length);if(!any)return{o:null,t:"Hours not listed"};
+  const tk=WD[now.wd],ti=KEYS.indexOf(tk),yk=KEYS[(ti+6)%7],cur=now.h*60+now.mi;
+  for(const r of ranges(h[tk])){const o=mins(r.open),c=mins(r.close);if(isNaN(o)||isNaN(c))continue;if((c>o&&cur>=o&&cur<c)||(c<o&&cur>=o))return{o:true,t:"Closes "+fmt(r.close)}}
+  for(const r of ranges(h[yk])){const o=mins(r.open),c=mins(r.close);if(c<o&&cur<c)return{o:true,t:"Closes "+fmt(r.close)}}
+  const later=ranges(h[tk]).filter(r=>mins(r.open)>cur).sort((a,b)=>mins(a.open)-mins(b.open));
+  if(later.length)return{o:false,t:"Opens "+fmt(later[0].open)};
+  for(let i=1;i<=7;i++){const k=KEYS[(ti+i)%7],rs=ranges(h[k]);if(rs.length){return{o:false,t:"Opens "+(i===1?"tomorrow":k[0].toUpperCase()+k.slice(1))+" "+fmt(rs[0].open)}}}
+  return{o:false,t:"Closed"};
+}
+const CATS=["All","Food","Shops","Services","Auto","Health & beauty","Construction","Wineries","Fun","Real estate"];
+let cat="All",q="",showAll=false,tab="today";
+const $=id=>document.getElementById(id);
+function biz(b){return "https://www.lompoclocals.com/biz/"+b.s}
+function renderOpen(){
+  const now=pt(new Date());
+  const rows=D.biz.map(b=>({b,s:status(b.h,now)}));
+  const open=rows.filter(r=>r.s.o===true);
+  $("opencount").textContent=open.length+" open now";
+  const ql=q.trim().toLowerCase();
+  let pool=ql?rows.filter(r=>(r.b.n+" "+r.b.d+" "+r.b.c).toLowerCase().includes(ql)):open;
+  if(cat!=="All")pool=pool.filter(r=>r.b.c===cat);
+  pool.sort((a,b)=>(b.b.m-a.b.m)||((b.s.o===true)-(a.s.o===true))||a.b.n.localeCompare(b.b.n));
+  const mem=pool.filter(r=>r.b.m).map(r=>{const m=D.members.find(x=>x.i===r.b.i)||{};return `<a class="mcard" href="${biz(r.b)}" target="_blank" rel="noopener"><div class="ph">${m.p?`<img src="${m.p}" alt="">`:""}${m.l?`<img class="lg" src="${m.l}" alt="">`:""}</div><div class="tx"><div class="nm">${esc(r.b.n)}</div><div class="st ${r.s.o?"":"closed"}">${esc(r.s.t)}</div></div></a>`});
+  $("mrail").innerHTML=mem.join("");$("mrail").style.display=mem.length?"":"none";
+  const rest=pool.filter(r=>!r.b.m);const lim=showAll?rest.length:12;
+  let html=rest.slice(0,lim).map(r=>`<li><div style="min-width:0"><a class="nm" href="${biz(r.b)}" target="_blank" rel="noopener" style="display:block">${esc(r.b.n)}</a><div class="cat">${esc(r.b.d||r.b.c)}${r.b.a?" · "+esc(r.b.a):""}</div></div><span class="st ${r.s.o===true?"":r.s.o===false?"closed":"unk"}">${esc(r.s.t)}</span></li>`).join("");
+  if(!pool.length)html=`<li class="empty">${ql?"Nothing matches \""+esc(q)+"\" yet.":"Nothing in this group is open at the moment."}</li>`;
+  if(rest.length>12&&!showAll)html+=`<li style="padding:0"><button class="showmore" id="more">Show all ${rest.length}</button></li>`;
+  $("olist").innerHTML=html;const mb=$("more");if(mb)mb.onclick=()=>{showAll=true;renderOpen()};
+  $("heroline").textContent=open.length+" places open now · "+D.events.filter(e=>pt(new Date(e.s)).key===now.key).length+" things happening today · "+D.deals.length+" deals";
+}
+function renderChips(){$("chips").innerHTML=CATS.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("");$("chips").querySelectorAll(".chip").forEach(el=>el.onclick=()=>{cat=el.dataset.c;showAll=false;renderChips();renderOpen()})}
+function dayKey(off){const d=new Date();d.setUTCDate(d.getUTCDate()+off);return pt(d).key}
+function renderEvents(){
+  const now=pt(new Date()),k0=now.key,k1=dayKey(1);
+  const buckets={today:e=>pt(new Date(e.s)).key===k0,tomorrow:e=>pt(new Date(e.s)).key===k1,week:e=>{const k=pt(new Date(e.s)).key;return k!==k0&&k!==k1}};
+  $("tabs").innerHTML=[["today","Today"],["tomorrow","Tomorrow"],["week","Coming up"]].map(([k,l])=>`<button role="tab" aria-selected="${tab===k}" data-k="${k}">${l} <span style="opacity:.7">${D.events.filter(buckets[k]).length}</span></button>`).join("");
+  $("tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{tab=b.dataset.k;renderEvents()});
+  const list=D.events.filter(buckets[tab]);
+  $("elist").innerHTML=list.length?list.map(e=>{const t=new Date(e.s),p=pt(t);const tm=new Intl.DateTimeFormat("en-US",{timeZone:TZ,hour:"numeric",minute:"2-digit"}).format(t).replace(":00","");const launch=/rocket launch/i.test(e.t);const title=e.t.replace(/^Rocket Launch:\s*/i,"");return `<div class="ev ${launch?"launch":""}"><div class="when"><b>${tab==="week"?p.wd+" "+p.day:tm}</b><span>${tab==="week"?tm:p.mo+" "+p.day}</span></div><div class="tx"><div class="t">${launch?'<span class="tag">Launch</span> ':""}${esc(title)}</div><div class="l">${esc(e.l)}</div></div>${e.p?`<img src="${e.p}" alt="">`:""}</div>`}).join(""):`<div class="empty">Nothing listed yet. Know of something? Add it on the site.</div>`;
+}
+function renderDeals(){$("deals").innerHTML=D.deals.map(x=>{const exp=new Intl.DateTimeFormat("en-US",{timeZone:TZ,month:"short",day:"numeric"}).format(new Date(x.x));return `<a class="deal" href="https://www.lompoclocals.com/biz/${x.s}" target="_blank" rel="noopener"><div class="top2">${x.l?`<img src="${x.l}" alt="">`:""}<span class="b">${esc(x.b)}</span></div><div class="t">${esc(x.t)}</div><span class="k ${x.k==="announcement"?"ann":""}">${x.k==="announcement"?"Announcement":x.dt?esc(x.dt):"Special"}</span><div class="x">${x.k==="special"&&new Date(x.x)-Date.now()>1e10?"Ongoing":"Through "+exp}</div></a>`}).join("")}
+function renderNews(){$("news").innerHTML=D.news.map(n=>`<a class="nw" href="https://www.lompoclocals.com/en/news/${n.s}" target="_blank" rel="noopener">${n.p?`<img src="${n.p}" alt="">`:""}<div style="min-width:0"><div class="t">${esc(n.t)}</div><div class="d">${new Intl.DateTimeFormat("en-US",{timeZone:TZ,weekday:"short",month:"short",day:"numeric"}).format(new Date(n.d))}</div></div></a>`).join("")}
+function renderMembers(){const ms=[...D.members].sort((a,b)=>b.i-a.i);$("members").innerHTML=ms.map(m=>`<a class="mem" href="https://www.lompoclocals.com/biz/${m.s}" target="_blank" rel="noopener">${m.l?`<img src="${m.l}" alt="">`:m.p?`<img src="${m.p}" alt="" style="object-fit:cover;padding:0">`:""}<span>${esc(m.n.replace(/ - Lompoc$/,"").replace(/, Inc\.?$/,""))}</span></a>`).join("")}
+function tick(){const n=pt(new Date());const t=new Intl.DateTimeFormat("en-US",{timeZone:TZ,hour:"numeric",minute:"2-digit"}).format(new Date());$("clock").innerHTML=`<b>${t}</b>${n.wd}, ${n.mo} ${n.day} · Lompoc`;const sbs=Date.UTC(2026,10,28)-Date.UTC(n.y,["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].indexOf(n.mo),n.day);$("sbsdays").textContent=Math.max(0,Math.round(sbs/864e5))}
+$("q").addEventListener("input",e=>{q=e.target.value;showAll=false;renderOpen()});
+renderChips();renderOpen();renderEvents();renderDeals();renderNews();renderMembers();tick();setInterval(()=>{tick();renderOpen()},30000);
+</script>
