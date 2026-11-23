@@ -411,7 +411,7 @@ export const FIND_TERMS: FindTerm[] = [
     include: ["in-out-tires-lpc", "automotive-service-center-of-lompoc", "garcia-s-auto-repair-smog"],
     exclude: ["805-bees-knees-the-garden-shoppe", "brewer-clifton-winery", "jeffrey-a-warren-dds-jared-d-mccune-dds", "melville-winery", "montemar-wines", "jeffrey-s-mobile-detailing"],
     noun: { en: "tire and oil change shops", es: "llanteras y talleres de cambio de aceite" },
-    title: { en: "Tires and Oil Changes in Lompoc", es: "Llantas y cambio de aceite en Lompoc" },
+    title: { en: "Oil Change & Tires in Lompoc", es: "Cambio de aceite y llantas en Lompoc" },
     intro: {
       en: "New tires, a flat fixed before work, brakes, or a quick oil change: these are the shops in Lompoc that do it, from local family tire shops to the national chains on Ocean Avenue. Members are listed first, with phone numbers and hours so you can call ahead.",
       es: "Llantas nuevas, una ponchadura antes del trabajo, frenos o un cambio de aceite rápido: estos son los talleres de Lompoc que lo hacen, desde llanteras familiares hasta las cadenas nacionales de la Ocean Avenue. Los miembros aparecen primero, con teléfonos y horarios para llamar antes.",
@@ -425,7 +425,7 @@ export const FIND_TERMS: FindTerm[] = [
     category: "retail",
     exclude: ["cvs-lompoc", "albertsons-pharmacy", "family-market-liquor-grocery"],
     noun: { en: "grocery stores and markets", es: "supermercados y mercados" },
-    title: { en: "Grocery Stores and Markets in Lompoc", es: "Supermercados y mercados en Lompoc" },
+    title: { en: "Grocery Stores in Lompoc: Hours Today", es: "Supermercados en Lompoc: horario de hoy" },
     intro: {
       en: "Lompoc has the big supermarkets and a good run of local markets: Mexican carnicerías, an international market, a Vandenberg Village market and corner delis. Here they all are, with hours, so you know who is open early and late.",
       es: "Lompoc tiene los supermercados grandes y muy buenos mercados locales: carnicerías mexicanas, un mercado internacional, el mercado de Vandenberg Village y tienditas con deli. Aquí están todos, con horarios para saber quién abre temprano y quién cierra tarde.",
@@ -440,7 +440,7 @@ export const FIND_TERMS: FindTerm[] = [
     include: ["eddies-grill"],
     exclude: ["hoptions-taproom", "johnny-s-bar-grill"],
     noun: { en: "burger spots", es: "lugares de hamburguesas" },
-    title: { en: "Burgers in Lompoc", es: "Hamburguesas en Lompoc" },
+    title: { en: "Burger Spots in Lompoc, Hours & Deals", es: "Hamburguesas en Lompoc: horarios y ofertas" },
     intro: {
       en: "From a local grill with a loyal lunch crowd to the drive-throughs on H Street, these are the places in Lompoc that make a burger. Members come first, with hours and current deals.",
       es: "Desde un grill local con clientela fiel a la hora de la comida hasta los autoservicios de la calle H, estos son los lugares de Lompoc que preparan hamburguesas. Primero los miembros, con horarios y ofertas actuales.",
