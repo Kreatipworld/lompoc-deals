@@ -1,0 +1,5807 @@
+{
+ "date": "2026-11-26",
+ "weekday": 4,
+ "fetched_at": "2026-11-23T15:45:53.006Z",
+ "calls": 391,
+ "summary": {
+  "regular": 257,
+  "confirmed": 50,
+  "not-operational": 4,
+  "closed-weekday": 44,
+  "unknown": 36
+ },
+ "businesses": [
+  {
+   "id": 17,
+   "slug": "old-town-kitchen-bar",
+   "name": "Old Town Kitchen & Bar",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 18,
+   "slug": "south-side-coffee-co",
+   "name": "South Side Coffee Co.",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0530",
+     "1500"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 20,
+   "slug": "chow-ya",
+   "name": "Chow-Ya",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1400"
+    ],
+    [
+     "1630",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 22,
+   "slug": "mikes-trains-hobbies",
+   "name": "Mike's Trains and Hobbies",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 23,
+   "slug": "hodges-automotive",
+   "name": "Hodges Automotive",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 25,
+   "slug": "lompoc-barber-lounge",
+   "name": "Lompoc Barber Lounge",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 34,
+   "slug": "lompoc-public-library",
+   "name": "Lompoc Public Library",
+   "category": "other",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 35,
+   "slug": "lompoc-museum",
+   "name": "Lompoc Museum",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 54,
+   "slug": "valle-eatery-bar",
+   "name": "Valle Eatery & Bar",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 55,
+   "slug": "eddies-grill",
+   "name": "Eddie's Grill",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 56,
+   "slug": "the-hook-and-slice",
+   "name": "The Hook & Slice",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 57,
+   "slug": "applebees-lompoc",
+   "name": "Applebee's Grill + Bar",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 58,
+   "slug": "the-morning-stop",
+   "name": "The Morning Stop Restaurant",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1300"
+    ],
+    [
+     "1700",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 59,
+   "slug": "florianos-mexican-food",
+   "name": "Floriano's Mexican Food",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 60,
+   "slug": "mr-taco-lompoc",
+   "name": "Mr. Taco",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "not-operational",
+   "open": null,
+   "special": null,
+   "status": "CLOSED_PERMANENTLY"
+  },
+  {
+   "id": 61,
+   "slug": "taqueria-la-mision",
+   "name": "Taqueria La Mision",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 62,
+   "slug": "eye-on-i",
+   "name": "Eye on I",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 64,
+   "slug": "sake-sushi-lompoc",
+   "name": "Sake Sushi",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2130"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 65,
+   "slug": "suvans-kitchen",
+   "name": "Suvans Kitchen",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 66,
+   "slug": "happy-mediterranean",
+   "name": "Happy Mediterranean Restaurant",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 68,
+   "slug": "flare-lompoc",
+   "name": "Adobo Brasa",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 69,
+   "slug": "capulin-eats",
+   "name": "Capulin Eats & Provisions",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 70,
+   "slug": "hoptions-taproom",
+   "name": "Hoptions Taproom & Eatery",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1600",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 71,
+   "slug": "glazes-smokehouse-bbq",
+   "name": "Glaze's Smokehouse and BBQ",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1600",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 72,
+   "slug": "wingstop-lompoc",
+   "name": "Wingstop",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1030",
+     "0000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 74,
+   "slug": "walmart-lompoc",
+   "name": "Walmart Supercenter Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 76,
+   "slug": "lompoc-furniture-mattress",
+   "name": "Lompoc Furniture & Mattress",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 77,
+   "slug": "big-5-lompoc",
+   "name": "Big 5 Sporting Goods",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 78,
+   "slug": "homegoods-lompoc",
+   "name": "HomeGoods Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 79,
+   "slug": "grocery-outlet-lompoc",
+   "name": "Grocery Outlet Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 80,
+   "slug": "smart-final-lompoc",
+   "name": "Smart & Final Extra Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 81,
+   "slug": "dollar-tree-lompoc",
+   "name": "Dollar Tree Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 82,
+   "slug": "ross-dress-lompoc",
+   "name": "Ross Dress for Less Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 83,
+   "slug": "lompoc-post-office",
+   "name": "Lompoc Post Office",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 85,
+   "slug": "wells-fargo-lompoc",
+   "name": "Wells Fargo Lompoc",
+   "category": "services",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 86,
+   "slug": "lompoc-valley-medical-center",
+   "name": "Lompoc Valley Medical Center",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 87,
+   "slug": "hr-block-lompoc",
+   "name": "H&R Block Lompoc",
+   "category": "services",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 88,
+   "slug": "ups-store-lompoc",
+   "name": "UPS Store Lompoc",
+   "category": "services",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 91,
+   "slug": "lompoc-chamber",
+   "name": "Lompoc Chamber of Commerce",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 94,
+   "slug": "fantastic-sams-lompoc",
+   "name": "Fantastic Sam's Lompoc",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 97,
+   "slug": "cvs-lompoc",
+   "name": "CVS Pharmacy Lompoc",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 98,
+   "slug": "pure-radiance-spa-lompoc",
+   "name": "Pure Radiance Spa",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 101,
+   "slug": "great-clips-lompoc",
+   "name": "Great Clips Lompoc",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 104,
+   "slug": "lompoc-honda",
+   "name": "Rocket Town Honda",
+   "category": "auto",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 106,
+   "slug": "oreilly-auto-lompoc",
+   "name": "O'Reilly Auto Parts Lompoc",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0730",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 107,
+   "slug": "autozone-lompoc",
+   "name": "AutoZone Lompoc",
+   "category": "auto",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 109,
+   "slug": "midas-lompoc",
+   "name": "Midas Lompoc",
+   "category": "auto",
+   "member": false,
+   "confidence": "not-operational",
+   "open": null,
+   "special": null,
+   "status": "CLOSED_TEMPORARILY"
+  },
+  {
+   "id": 110,
+   "slug": "lompoc-car-wash-detail",
+   "name": "Fast Pass Car Wash",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0730",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 115,
+   "slug": "dick-dewees-community-center",
+   "name": "Dick DeWees Community & Senior Center",
+   "category": "entertainment",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1500"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 116,
+   "slug": "lompoc-theatre",
+   "name": "Lompoc Theatre Project",
+   "category": "entertainment",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 118,
+   "slug": "lompoc-aquatic-center",
+   "name": "Lompoc Aquatic Center",
+   "category": "entertainment",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0930",
+     "1300"
+    ],
+    [
+     "1500",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 121,
+   "slug": "kids-space-museum-lompoc",
+   "name": "Kids' Space Children's Museum",
+   "category": "other",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 122,
+   "slug": "mission-la-purisima",
+   "name": "Mission La Purísima",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 123,
+   "slug": "lompoc-veterans-memorial",
+   "name": "Lompoc Veterans Memorial Building",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 124,
+   "slug": "sb-county-animal-services-lompoc",
+   "name": "Santa Barbara County Animal Services Lompoc",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 130,
+   "slug": "alfie-s-fish-chips",
+   "name": "Alfie's Fish & Chips",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 131,
+   "slug": "wild-west-pizza-grill",
+   "name": "Wild West Pizza & Grill",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 132,
+   "slug": "la-botte-italian-restaurant",
+   "name": "La Botte Italian Restaurant",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1630",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 133,
+   "slug": "bravo-pizza",
+   "name": "Bravo Pizza",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 134,
+   "slug": "rice-bowl",
+   "name": "Rice Bowl",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 138,
+   "slug": "camarena-s-tires-more",
+   "name": "Camarena's Tires & More",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 139,
+   "slug": "kaizen-collision-center",
+   "name": "Kaizen Collision Center",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0730",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 140,
+   "slug": "shear-salon-day-spa",
+   "name": "Shear Salon & Day Spa",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 142,
+   "slug": "famous-nails-and-spa",
+   "name": "Famous Nails and Spa",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 144,
+   "slug": "lompoc-family-ymca",
+   "name": "Lompoc Family YMCA",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 146,
+   "slug": "certain-sparks-music",
+   "name": "Certain Sparks Music",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 147,
+   "slug": "luxury-nails-salon",
+   "name": "Luxury Nails Salon",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 148,
+   "slug": "flying-goat-cellars",
+   "name": "Flying Goat Cellars",
+   "category": "wineries",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 149,
+   "slug": "fiddlehead-cellars",
+   "name": "Fiddlehead Cellars",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 150,
+   "slug": "ampelos-cellars",
+   "name": "Ampelos Cellars",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 151,
+   "slug": "ken-brown-wines",
+   "name": "Ken Brown Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 152,
+   "slug": "longoria-wines",
+   "name": "Longoria Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 153,
+   "slug": "loring-wine-company",
+   "name": "Loring Wine Company",
+   "category": "wineries",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 154,
+   "slug": "tyler-winery",
+   "name": "Tyler Winery",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1530"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 157,
+   "slug": "kessler-haak-wines",
+   "name": "Kessler-Haak Vineyard & Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1300",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 158,
+   "slug": "melville-winery",
+   "name": "Melville Winery",
+   "category": "wineries",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 159,
+   "slug": "babcock-winery",
+   "name": "Babcock Winery & Vineyards",
+   "category": "wineries",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 160,
+   "slug": "sanford-winery",
+   "name": "Sanford Winery",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1630"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 162,
+   "slug": "evening-land-vineyards",
+   "name": "Evening Land Vineyards",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 170,
+   "slug": "habit-burger-lompoc",
+   "name": "The Habit Burger Grill",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2130"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 172,
+   "slug": "ono-hawaiian-bbq-lompoc",
+   "name": "Ono Hawaiian BBQ",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 174,
+   "slug": "starbucks-lompoc",
+   "name": "Starbucks Lompoc",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0430",
+     "2200"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 176,
+   "slug": "lompoc-wine-spirits",
+   "name": "Lompoc Wine & Spirits",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "0100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 177,
+   "slug": "vons-lompoc",
+   "name": "Vons Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 179,
+   "slug": "lompoc-ace-hardware",
+   "name": "Lompoc Ace Hardware",
+   "category": "retail",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": null
+  },
+  {
+   "id": 184,
+   "slug": "mail-it-plus-lompoc",
+   "name": "Box Shop",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1730"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 188,
+   "slug": "lompoc-beauty-college",
+   "name": "Cosmoton Academy",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 191,
+   "slug": "lompoc-recreation-department",
+   "name": "Lompoc Recreation Department",
+   "category": "entertainment",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 193,
+   "slug": "lompoc-toyota",
+   "name": "Toyota of Lompoc",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 196,
+   "slug": "leaf-dispensary-lompoc",
+   "name": "Leaf Dispensary",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 197,
+   "slug": "elevate-lompoc",
+   "name": "Elevate Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2145"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 199,
+   "slug": "trd-the-real-dope-boyz",
+   "name": "TRD (The Real Dope Boyz)",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 200,
+   "slug": "one-plant-lompoc",
+   "name": "One Plant Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 201,
+   "slug": "coffee-time",
+   "name": "Coffee Time",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0600",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 202,
+   "slug": "one-room-escapes-coffee",
+   "name": "One Room Escapes & Coffee",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1500"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 203,
+   "slug": "mama-s-caff",
+   "name": "Mama’s Caffè",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1400"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 204,
+   "slug": "the-budget-cafe",
+   "name": "The Budget Cafe",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0600",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 205,
+   "slug": "ocean-s-seven-caf",
+   "name": "Ocean's Seven Café",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0730",
+     "1830"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 206,
+   "slug": "dave-s-place",
+   "name": "Dave's Place",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "1130",
+     "1600"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 207,
+   "slug": "starbucks-coffee-company",
+   "name": "Starbucks Coffee Company",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0700",
+     "1600"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 209,
+   "slug": "teaklish-boba-cafe",
+   "name": "TEAklish Boba & Cafe",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 210,
+   "slug": "dutch-bros-coffee",
+   "name": "Dutch Bros Coffee",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0500",
+     "1200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 211,
+   "slug": "starbucks",
+   "name": "Starbucks",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0500",
+     "2030"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 214,
+   "slug": "automotive-service-center-of-lompoc",
+   "name": "Automotive Service Center of Lompoc",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 215,
+   "slug": "rolling-tire-auto-repair-auto-repair-service-lompoc-ca",
+   "name": "Rolling Tire & Auto Repair - Auto Repair Service Lompoc CA",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 216,
+   "slug": "p-l-transmissions-and-auto-repair",
+   "name": "P & L Transmissions And Auto Repair",
+   "category": "auto",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 217,
+   "slug": "mobile-auto-repair-shop-towing",
+   "name": "Mobile Auto Repair Shop & Towing",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 218,
+   "slug": "big-brand-tire-service",
+   "name": "Big Brand Tire & Service",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 219,
+   "slug": "adrian-s-smog-auto-repair",
+   "name": "Adrian's Smog & Auto Repair",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 220,
+   "slug": "garcia-s-auto-repair-smog",
+   "name": "Garcia's Auto Repair & Smog",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 221,
+   "slug": "trust-auto-repair",
+   "name": "Trust Auto Repair",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1730"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 222,
+   "slug": "american-tire-depot",
+   "name": "American Tire Depot",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 224,
+   "slug": "in-out-tires-lpc",
+   "name": "In&Out Tires",
+   "category": "auto",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 225,
+   "slug": "lompoc-smogs",
+   "name": "Lompoc Smogs",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 226,
+   "slug": "carquest-auto-parts-perrys-auto-parts",
+   "name": "Carquest Auto Parts - Perrys Auto Parts",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0730",
+     "1730"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 228,
+   "slug": "pacific-brake-tire",
+   "name": "Pacific Brake & Tire",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 229,
+   "slug": "caliber-collision",
+   "name": "Caliber Collision",
+   "category": "auto",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 232,
+   "slug": "hairillusions-salon-and-dry-bar",
+   "name": "Hairillusions Salon and Dry Bar",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 233,
+   "slug": "salon-blush",
+   "name": "Salon Blush",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 235,
+   "slug": "jael-and-jabez",
+   "name": "Jael and Jabez",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 236,
+   "slug": "just-relax-salon-spa",
+   "name": "Just Relax... Salon & Spa",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 237,
+   "slug": "attitudez-salon",
+   "name": "Attitudez Salon",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 238,
+   "slug": "ciao-bella-salon-deva-curl-stylist-curly-hairstylist-haircolorist",
+   "name": "Ciao Bella Salon (Deva Curl Stylist, Curly Hairstylist, Haircolorist)",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "not-operational",
+   "open": null,
+   "special": null,
+   "status": "CLOSED_TEMPORARILY"
+  },
+  {
+   "id": 239,
+   "slug": "the-upper-room-salon-and-spa",
+   "name": "The Upper Room Salon and Spa",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 241,
+   "slug": "the-beauty-room",
+   "name": "The Beauty Room",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 242,
+   "slug": "the-hair-factor",
+   "name": "The Hair Factor",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 244,
+   "slug": "lompoc-center",
+   "name": "Lompoc Center",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0600",
+     "0000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 245,
+   "slug": "lompoc-fashion-s",
+   "name": "Lompoc Fashion's",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 246,
+   "slug": "northside-lompoc",
+   "name": "Northside Lompoc",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 248,
+   "slug": "mission-plaza-shopping-center",
+   "name": "Mission Plaza Shopping Center",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 249,
+   "slug": "thrift",
+   "name": "Thrift.",
+   "category": "retail",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 251,
+   "slug": "westside-shopping-center",
+   "name": "Westside Shopping Center",
+   "category": "retail",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 253,
+   "slug": "central-plaza",
+   "name": "Central Plaza",
+   "category": "retail",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": null
+  },
+  {
+   "id": 254,
+   "slug": "central-coast-collectibles",
+   "name": "Central Coast Collectibles",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1030",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 256,
+   "slug": "the-garden-shoppe",
+   "name": "The Garden Shoppe",
+   "category": "retail",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 257,
+   "slug": "jupiter-s-spark-collection",
+   "name": "Jupiter's Spark Collection",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 258,
+   "slug": "the-silly-bee-llc",
+   "name": "The Silly Bee LLC",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1030",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 259,
+   "slug": "lompoc-thunder-deals",
+   "name": "Lompoc Thunder Deals",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 260,
+   "slug": "805-bees-knees-the-garden-shoppe",
+   "name": "805 Bees Knees @The Garden Shoppe",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 261,
+   "slug": "goodwill-retail-store-donation-center",
+   "name": "Goodwill Retail Store & Donation Center",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 262,
+   "slug": "achievement-house",
+   "name": "Achievement House",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0930",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 263,
+   "slug": "boot-barn",
+   "name": "Boot Barn",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 264,
+   "slug": "department-of-social-services-lompoc",
+   "name": "Department of Social Services (Lompoc)",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 265,
+   "slug": "utility-service",
+   "name": "Utility Service",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 266,
+   "slug": "santa-barbara-county-public-health-lompoc-health-care-center",
+   "name": "Santa Barbara County Public Health: Lompoc Health Care Center",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1200"
+    ],
+    [
+     "1300",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 267,
+   "slug": "santa-barbara-veteran-s-services",
+   "name": "Santa Barbara Veteran's Services",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 268,
+   "slug": "family-service-agency",
+   "name": "Family Service Agency",
+   "category": "services",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 278,
+   "slug": "jasper-s",
+   "name": "Jasper's Saloon",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "0200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 279,
+   "slug": "wicked-shamrock",
+   "name": "Wicked Shamrock",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "0200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 280,
+   "slug": "pour-decisions-cocktail-bar",
+   "name": "Pour Decisions Cocktail Bar",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1400",
+     "0100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 281,
+   "slug": "johnny-s-bar-grill",
+   "name": "Johnny's Bar & Grill",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 282,
+   "slug": "pch-street",
+   "name": "PCH STREET",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1800",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 283,
+   "slug": "beattie-park",
+   "name": "Beattie Park",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0730",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 284,
+   "slug": "valley-of-flowers-half-century-club",
+   "name": "Valley of Flowers Half Century Club",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1500"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 285,
+   "slug": "events-mission-valley",
+   "name": "Events Mission Valley",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 286,
+   "slug": "hangar-7-social-house",
+   "name": "Hangar 7 Social House",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "1600",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 288,
+   "slug": "explanada-lompoc",
+   "name": "Explanada Lompoc",
+   "category": "entertainment",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 289,
+   "slug": "bodger-trail",
+   "name": "Bodger Trail",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0500",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 292,
+   "slug": "lompoc-wine-factory",
+   "name": "Lompoc Wine Factory",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 293,
+   "slug": "sandhi",
+   "name": "Sandhi",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1630"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 296,
+   "slug": "civilization-wine-company",
+   "name": "Civilization Wine Company",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 297,
+   "slug": "montemar-wines",
+   "name": "Montemar Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 298,
+   "slug": "foley-estates-vineyard-wine",
+   "name": "Foley Estates Vineyard & Wine",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 300,
+   "slug": "turiya-wines",
+   "name": "Turiya Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 301,
+   "slug": "spear-vineyards-and-winery",
+   "name": "Spear Vineyards and Winery",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 303,
+   "slug": "zotovich-vineyards-tasting-room",
+   "name": "Zotovich Vineyards Tasting Room",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 304,
+   "slug": "dierberg-vineyard-tasting-room",
+   "name": "Dierberg Vineyard & Tasting Room",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 305,
+   "slug": "brewer-clifton-winery",
+   "name": "Brewer-Clifton Winery",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 307,
+   "slug": "hilton-garden-inn-lompoc",
+   "name": "Hilton Garden Inn Lompoc",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 308,
+   "slug": "holiday-inn-express-lompoc-by-ihg",
+   "name": "Holiday Inn Express Lompoc by IHG",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 309,
+   "slug": "inn-of-lompoc",
+   "name": "Inn of Lompoc",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 310,
+   "slug": "embassy-suites-by-hilton-lompoc-central-coast",
+   "name": "Embassy Suites by Hilton Lompoc Central Coast",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 312,
+   "slug": "lompoc-valley-inn-suites",
+   "name": "Lompoc Valley Inn & Suites",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 313,
+   "slug": "village-inn",
+   "name": "Village Inn",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 314,
+   "slug": "inn-at-highway-1",
+   "name": "Inn at Highway 1",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 315,
+   "slug": "o-cairns-inn-suites",
+   "name": "O'Cairns Inn & Suites",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 316,
+   "slug": "lotus-of-lompoc-a-great-hospitality-inn",
+   "name": "Lotus Of Lompoc - A Great Hospitality Inn",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 317,
+   "slug": "red-roof-inn-lompoc",
+   "name": "Red Roof Inn Lompoc",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 318,
+   "slug": "budget-inn-lompoc",
+   "name": "Budget Inn-Lompoc",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 319,
+   "slug": "star-motel",
+   "name": "Star Motel",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 320,
+   "slug": "village-veterinary-clinic",
+   "name": "Village Veterinary Clinic",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 323,
+   "slug": "lompoc-veterinary-clinic",
+   "name": "Lompoc Veterinary Clinic",
+   "category": "services",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 324,
+   "slug": "west-valley-veterinary-clinic",
+   "name": "West Valley Veterinary Clinic",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 325,
+   "slug": "petco",
+   "name": "Petco",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 327,
+   "slug": "vip-petcare-vaccination-clinic",
+   "name": "VIP Petcare Vaccination Clinic",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 328,
+   "slug": "oz-exotics-aquatics",
+   "name": "OZ Exotics & Aquatics",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1500",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 329,
+   "slug": "peggy-s-pup-n-suds",
+   "name": "Peggy's Pup N Suds",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 331,
+   "slug": "lompoc-valley-florist",
+   "name": "Lompoc Valley Florist",
+   "category": "retail",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 332,
+   "slug": "bella-florist-gifts",
+   "name": "Bella Florist & Gifts",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1030",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 334,
+   "slug": "abigail-s-flowers-2",
+   "name": "Abigail’s Flowers #2",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 335,
+   "slug": "albertsons-floral",
+   "name": "Albertsons Floral",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 339,
+   "slug": "albertsons-pharmacy",
+   "name": "Albertsons Pharmacy",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 340,
+   "slug": "walmart-pharmacy",
+   "name": "Walmart Pharmacy",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 342,
+   "slug": "walgreens-pharmacy",
+   "name": "Walgreens Pharmacy",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 346,
+   "slug": "vim-vigor-fitness",
+   "name": "Vim + Vigor Fitness",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0400",
+     "1200"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 347,
+   "slug": "blooming-energy-community-wellness-studio",
+   "name": "Blooming Energy - Community Wellness Studio",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 348,
+   "slug": "pier-fitness-health-club",
+   "name": "Pier Fitness Health Club",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0430",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 350,
+   "slug": "awaken-cardio-kickboxing",
+   "name": "Awaken Cardio Kickboxing",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1100"
+    ],
+    [
+     "1600",
+     "1930"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 352,
+   "slug": "joshfit-personal-fitness",
+   "name": "JoshFit Personal Fitness",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 353,
+   "slug": "fitness-wizard",
+   "name": "Fitness Wizard",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0600",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 355,
+   "slug": "albertsons",
+   "name": "Albertsons",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0700",
+     "1700"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 356,
+   "slug": "village-market",
+   "name": "Village Market",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 357,
+   "slug": "lompoc-international-market",
+   "name": "Lompoc International Market",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 358,
+   "slug": "la-favorita-market",
+   "name": "La Favorita Market",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 359,
+   "slug": "aldi",
+   "name": "ALDI",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 360,
+   "slug": "mission-hills-market",
+   "name": "Mission Hills Market",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 361,
+   "slug": "family-market-liquor-grocery",
+   "name": "Family Market Liquor & Grocery",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0600",
+     "2300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 362,
+   "slug": "dg-market",
+   "name": "DG Market",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "0000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 363,
+   "slug": "super-carnicera-la-chiquita",
+   "name": "Super Carnicera La Chiquita",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 364,
+   "slug": "alex-s-market-liquor",
+   "name": "Alex’s market & Liquor",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 365,
+   "slug": "carbaugh-s-corner-market-deli",
+   "name": "Carbaugh's Corner Market Deli",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0600",
+     "2300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 366,
+   "slug": "cat-s-market-deli",
+   "name": "Cat's Market & Deli",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 368,
+   "slug": "fatte-s-pizza-of-lompoc",
+   "name": "Fatte's Pizza of Lompoc",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 369,
+   "slug": "blaze-pizza",
+   "name": "Blaze Pizza",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 370,
+   "slug": "pizza-garden",
+   "name": "Pizza Garden",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 371,
+   "slug": "mi-amore-pizza-and-pasta",
+   "name": "Mi Amore Pizza and Pasta",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 372,
+   "slug": "savory-sweet-eats",
+   "name": "Savory & Sweet Eats",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1500"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 374,
+   "slug": "domino-s-pizza",
+   "name": "Domino's Pizza",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 375,
+   "slug": "little-caesars-pizza",
+   "name": "Little Caesars Pizza",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2230"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 377,
+   "slug": "la-palomita-mi-styles",
+   "name": "La Palomita Mi Styles",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1030",
+     "1830"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 378,
+   "slug": "fashiola-multiservicios",
+   "name": "Fashiola Multiservicios",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1030",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 379,
+   "slug": "old-navy",
+   "name": "Old Navy",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 380,
+   "slug": "miramar-western-wear-and-feed",
+   "name": "Miramar Western Wear And Feed",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1930"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 381,
+   "slug": "colston-alterations-ladies",
+   "name": "Colston Alterations & Ladies",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1030",
+     "1730"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 382,
+   "slug": "surf-connection",
+   "name": "Surf Connection",
+   "category": "retail",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 383,
+   "slug": "the-shack",
+   "name": "The Shack",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 384,
+   "slug": "rdl-clothing",
+   "name": "RDL Clothing",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 385,
+   "slug": "new-lows",
+   "name": "New Lows",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1130",
+     "1830"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 386,
+   "slug": "little-girl-s-pearls",
+   "name": "Little Girl's Pearls",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 387,
+   "slug": "la-cherry-moda",
+   "name": "La Cherry Moda",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 405,
+   "slug": "fridrich-quality-plumbing",
+   "name": "Fridrich Quality Plumbing",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 406,
+   "slug": "longevity-plumbing-services",
+   "name": "Longevity Plumbing Services",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 408,
+   "slug": "american-plumber",
+   "name": "American Plumber",
+   "category": "services",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": null
+  },
+  {
+   "id": 409,
+   "slug": "heritage-home-plumbing-services",
+   "name": "Heritage Home & Plumbing Services",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 418,
+   "slug": "rooterman-plumbing",
+   "name": "Rooterman Plumbing",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 424,
+   "slug": "elite-rooter-lompoc",
+   "name": "Elite Rooter Lompoc",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 426,
+   "slug": "american-host-restaurant-catering",
+   "name": "American Host Restaurant & Catering",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 427,
+   "slug": "angela-s-restaurant",
+   "name": "Angela's Restaurant",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 428,
+   "slug": "cajun-kitchen-cafe",
+   "name": "Cajun Kitchen Cafe",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1400"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 429,
+   "slug": "noble-grub",
+   "name": "Noble Grub",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "not-operational",
+   "open": null,
+   "special": null,
+   "status": "CLOSED_TEMPORARILY"
+  },
+  {
+   "id": 430,
+   "slug": "o-cairns-bistro",
+   "name": "O'Cairns Bistro",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0500",
+     "0900"
+    ],
+    [
+     "1130",
+     "1400"
+    ],
+    [
+     "1700",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 433,
+   "slug": "el-toro-bronco",
+   "name": "El Toro Bronco",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 434,
+   "slug": "pacific-coast-water-systems",
+   "name": "Pacific Coast Water Systems",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 436,
+   "slug": "tikal-appliance-repair",
+   "name": "Tikal Appliance Repair",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 439,
+   "slug": "good-for-you-smoothies",
+   "name": "Good For You Smoothies ",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 441,
+   "slug": "accurate-heating-air-conditioning",
+   "name": "Accurate Heating & Air Conditioning",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 444,
+   "slug": "tom-s",
+   "name": "Tom's",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 445,
+   "slug": "izzie-s-foodies-place",
+   "name": "Izzie's Foodies Place",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0930",
+     "2000"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 446,
+   "slug": "grill-chill-senor-taco",
+   "name": "Grill & Chill / Senor Taco",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 447,
+   "slug": "susi-s-kitchen",
+   "name": "Susi's Kitchen",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 448,
+   "slug": "calidental-lompoc",
+   "name": "CaliDental Lompoc",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 449,
+   "slug": "pathway-dental-group-lompoc",
+   "name": "Pathway Dental Group Lompoc",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 450,
+   "slug": "ocean-dental",
+   "name": "Ocean Dental",
+   "category": "services",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 451,
+   "slug": "lompoc-family-dental",
+   "name": "Lompoc Family Dental",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 453,
+   "slug": "hyun-daniel-dds",
+   "name": "Hyun Daniel DDS",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 454,
+   "slug": "heath-dental-group",
+   "name": "Heath Dental Group",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 455,
+   "slug": "eric-pacheco-dds",
+   "name": "Eric Pacheco DDS",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 456,
+   "slug": "jeffrey-a-warren-dds-jared-d-mccune-dds",
+   "name": "Jeffrey A Warren DDS & Jared D McCune DDS",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 457,
+   "slug": "lompoc-oral-and-maxillofacial-surgery",
+   "name": "Lompoc Oral and Maxillofacial Surgery",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 458,
+   "slug": "brian-m-carey-d-d-s",
+   "name": "Brian M. Carey, D.D.S.",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1200"
+    ],
+    [
+     "1300",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 459,
+   "slug": "dr-elham-nik-dds",
+   "name": "Dr. Elham Nik, DDS",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 461,
+   "slug": "dana-manchester-dmd",
+   "name": "Dana Manchester DMD",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0001",
+     "2300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 462,
+   "slug": "community-health-centers-lompoc-dental",
+   "name": "Community Health Centers - Lompoc Dental",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 463,
+   "slug": "joshua-armijo-dds",
+   "name": "Joshua Armijo, DDS",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 465,
+   "slug": "dr-scott-dahlquist",
+   "name": "Dr. Scott Dahlquist",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 470,
+   "slug": "eddie-s-grill-village",
+   "name": "Eddie's Grill Village",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 471,
+   "slug": "mariscos-el-palmar",
+   "name": "Mariscos El Palmar",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 472,
+   "slug": "super-grill",
+   "name": "Super Grill",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 473,
+   "slug": "umami-ya-sushi",
+   "name": "Umami ya Sushi",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1130",
+     "1500"
+    ],
+    [
+     "1630",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 474,
+   "slug": "pj-s-deli",
+   "name": "PJ's Deli",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 475,
+   "slug": "thai-cuisine",
+   "name": "Thai Cuisine",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 477,
+   "slug": "la-reyna",
+   "name": "La Reyna",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 478,
+   "slug": "dong-hae-sushi",
+   "name": "Dong Hae Sushi",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1130",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 479,
+   "slug": "sweet-baking-co",
+   "name": "Sweet Baking Co.",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 480,
+   "slug": "panader-a-la-victoria",
+   "name": "Panadería La Victoria",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0430",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 481,
+   "slug": "bakery",
+   "name": "Bakery",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0500",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 484,
+   "slug": "lompoc-donuts",
+   "name": "Lompoc Donuts",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0500",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 485,
+   "slug": "foster-s-family-donuts",
+   "name": "Foster's Family Donuts",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0400",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 486,
+   "slug": "albertsons-bakery",
+   "name": "Albertsons Bakery",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0700",
+     "1700"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 487,
+   "slug": "baskin-robbins",
+   "name": "Baskin-Robbins",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 488,
+   "slug": "panader-a-la-victoria-3",
+   "name": "Panadería La Victoria #3",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0430",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 490,
+   "slug": "la-michoacana-ice-cream",
+   "name": "La Michoacana Ice Cream",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 491,
+   "slug": "sassafrass-lompoc",
+   "name": "Sassafrass Lompoc",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1230"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 492,
+   "slug": "taqueria-don-tacho",
+   "name": "Taqueria Don Tacho",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 493,
+   "slug": "toro-loco",
+   "name": "Toro Loco",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 494,
+   "slug": "tacos-el-tizon-1",
+   "name": "Tacos El Tizon 1",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 496,
+   "slug": "carniceria-la-mexicana",
+   "name": "Carniceria La Mexicana",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 497,
+   "slug": "tacos-y-mariscos-el-culichi",
+   "name": "Tacos y Mariscos El Culichi",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 498,
+   "slug": "tacos-y-mariscos-el-culichi-2",
+   "name": "Tacos y Mariscos El Culichi #2",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "2030"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 499,
+   "slug": "burritos-lalo",
+   "name": "Burritos Lalo",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 501,
+   "slug": "cinco-de-mayo",
+   "name": "Cinco De Mayo",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1615",
+     "2230"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 503,
+   "slug": "burger-king",
+   "name": "Burger King",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0600",
+     "2000"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 504,
+   "slug": "jack-in-the-box",
+   "name": "Jack in the Box",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 505,
+   "slug": "carl-s-jr",
+   "name": "Carl's Jr.",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0815",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 506,
+   "slug": "fosters-freeze",
+   "name": "Fosters Freeze",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1115",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 507,
+   "slug": "mcdonald-s",
+   "name": "McDonald's",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 508,
+   "slug": "jalama-beach-store",
+   "name": "Jalama Beach Store",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0930",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 509,
+   "slug": "wendy-s",
+   "name": "Wendy's",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 510,
+   "slug": "fortified-tattoo-co",
+   "name": "Fortified Tattoo Co.",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 511,
+   "slug": "lovely-ink-tattoos-and-piercings-by-syriah",
+   "name": "Lovely Ink Tattoos and Piercings By Syriah",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 512,
+   "slug": "fast-devil-tattoo",
+   "name": "Fast Devil Tattoo",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1200",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 515,
+   "slug": "altered-aesthetics-beauty-lounge",
+   "name": "Altered Aesthetics Beauty Lounge",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 517,
+   "slug": "big-jayke-s",
+   "name": "Big Jayke's",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 523,
+   "slug": "exp-realty-of-california-inc-lompoc-office",
+   "name": "eXp Realty of California, Inc - Lompoc Office",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 526,
+   "slug": "john-maida-real-estate-loans",
+   "name": "John Maida Real Estate & LOANS",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 531,
+   "slug": "ebberts-heritage-real-estate",
+   "name": "Ebberts Heritage Real Estate",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 536,
+   "slug": "dogfather-s-hot-dogs",
+   "name": "Dogfather's hot dogs",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 538,
+   "slug": "panda-express",
+   "name": "Panda Express",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 540,
+   "slug": "taco-bell",
+   "name": "Taco Bell",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 548,
+   "slug": "valley-embroidery",
+   "name": "Valley Embroidery",
+   "category": "services",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 549,
+   "slug": "mj-direct-under-new-management",
+   "name": "MJ Direct (UNDER NEW MANAGEMENT)",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 551,
+   "slug": "royal-healing-emporium",
+   "name": "Royal Healing Emporium",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2200"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 554,
+   "slug": "coast-home-furnishings",
+   "name": "Coast Home Furnishings",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 556,
+   "slug": "jules-jewelry",
+   "name": "{Jules} Jewelry",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 557,
+   "slug": "silver-syndicate",
+   "name": "Silver Syndicate",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1530"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 558,
+   "slug": "vtc-enterprises",
+   "name": "VTC Enterprises",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1630"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 560,
+   "slug": "vandenberg-thrift-shop",
+   "name": "Vandenberg Thrift Shop",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0930",
+     "1400"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 561,
+   "slug": "stopnshop",
+   "name": "StopNshop",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "2100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 562,
+   "slug": "reviving-hope-thrift-and-refurbishing",
+   "name": "Reviving Hope Thrift and Refurbishing",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 563,
+   "slug": "bumatay-jewelers",
+   "name": "Bumatay Jewelers",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 564,
+   "slug": "lompoc-jewelers",
+   "name": "Lompoc Jewelers",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 566,
+   "slug": "vargas-jewelers-trophies-awards",
+   "name": "Vargas Jewelers Trophies & Awards",
+   "category": "retail",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "0930",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 567,
+   "slug": "church-of-christ",
+   "name": "Church of Christ",
+   "category": "services",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 568,
+   "slug": "jb-dewar-inc",
+   "name": "JB Dewar Inc.",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 569,
+   "slug": "st-timothy-antiochian-orthodox-church",
+   "name": "St Timothy Antiochian Orthodox Church",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0000",
+     "1100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 570,
+   "slug": "sky-2-storage",
+   "name": "Sky 2 Storage",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 571,
+   "slug": "franks-mobile-detailing",
+   "name": "Franks Mobile Detailing",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 573,
+   "slug": "fort-storage",
+   "name": "Fort Storage",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 574,
+   "slug": "a-storage-place",
+   "name": "A Storage Place",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 575,
+   "slug": "the-soap-spot",
+   "name": "THE SOAP SPOT",
+   "category": "other",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 576,
+   "slug": "true-vine",
+   "name": "True Vine",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 577,
+   "slug": "secure-mini-storage",
+   "name": "Secure Mini Storage",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 578,
+   "slug": "lompoc-mini-storage-associates",
+   "name": "Lompoc Mini Storage & Associates",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0600",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 579,
+   "slug": "jeffrey-s-mobile-detailing",
+   "name": "Jeffrey’s Mobile Detailing",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 581,
+   "slug": "clean-green-car-wash",
+   "name": "Clean & Green Car Wash",
+   "category": "auto",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 582,
+   "slug": "lorenzana-mobile-car-wash",
+   "name": "Lorenzana Mobile Car Wash",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 583,
+   "slug": "extra-space-storage",
+   "name": "Extra Space Storage",
+   "category": "services",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 585,
+   "slug": "calvary-baptist-church",
+   "name": "Calvary Baptist Church",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 586,
+   "slug": "crossroads-community-church-cogop",
+   "name": "Crossroads Community Church - COGOP",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 587,
+   "slug": "sunwash-express",
+   "name": "Sunwash Express",
+   "category": "auto",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 588,
+   "slug": "speedway-car-wash",
+   "name": "Speedway Car Wash",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 589,
+   "slug": "first-christian-church",
+   "name": "First Christian Church",
+   "category": "services",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 590,
+   "slug": "gasca-detailing",
+   "name": "Gasca Detailing",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 591,
+   "slug": "place-of-grace-church",
+   "name": "Place of Grace Church",
+   "category": "services",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 593,
+   "slug": "calvary-chapel-lompoc",
+   "name": "Calvary Chapel Lompoc",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1830",
+     "2000"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 594,
+   "slug": "circle-k-gas-station",
+   "name": "Circle K | Gas Station",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 596,
+   "slug": "queen-of-angels-catholic-church",
+   "name": "Queen of Angels Catholic Church",
+   "category": "services",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 597,
+   "slug": "st-mary-s-episcopal-church",
+   "name": "St Mary's Episcopal Church",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 598,
+   "slug": "stuarts-petroleum",
+   "name": "Stuarts Petroleum",
+   "category": "retail",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0430",
+     "2300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 599,
+   "slug": "hope-chapel-mission-hills",
+   "name": "Hope Chapel Mission Hills",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 600,
+   "slug": "sunshine-market-and-gas",
+   "name": "Sunshine Market and Gas",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0400",
+     "2300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 601,
+   "slug": "trinity-church-of-the-nazarene",
+   "name": "Trinity Church of the Nazarene",
+   "category": "services",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 602,
+   "slug": "lompoc-foursquare-church",
+   "name": "Lompoc Foursquare Church",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 603,
+   "slug": "kwik-serve",
+   "name": "Kwik Serve",
+   "category": "other",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 604,
+   "slug": "lompoc-valley-baptist-church",
+   "name": "Lompoc Valley Baptist Church",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0830",
+     "1500"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 605,
+   "slug": "lompoc-fuel",
+   "name": "Lompoc Fuel",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 606,
+   "slug": "circle-k",
+   "name": "Circle K",
+   "category": "food-drink",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 607,
+   "slug": "la-purisima-catholic-church",
+   "name": "La Purisima Catholic Church",
+   "category": "services",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 608,
+   "slug": "mobil",
+   "name": "Mobil",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 609,
+   "slug": "conserv-fuel",
+   "name": "Conserv Fuel",
+   "category": "retail",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 611,
+   "slug": "chevron",
+   "name": "Chevron",
+   "category": "other",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 613,
+   "slug": "napa-auto-parts-bremer-auto-parts",
+   "name": "NAPA Auto Parts - Bremer Auto Parts",
+   "category": "auto",
+   "member": false,
+   "confidence": "confirmed",
+   "open": [
+    [
+     "0800",
+     "1600"
+    ]
+   ],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 617,
+   "slug": "garcia-s-tires",
+   "name": "Garcia's Tires",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 619,
+   "slug": "julia-s-beauty-salon",
+   "name": "Julia's Beauty Salon",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 630,
+   "slug": "launchpad-lompoc",
+   "name": "LAUNCHpad",
+   "category": "services",
+   "member": true,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 631,
+   "slug": "chanin-wine-co",
+   "name": "Chanin Wine Co.",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 632,
+   "slug": "camins-2-dreams",
+   "name": "Camins 2 Dreams",
+   "category": "wineries",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 633,
+   "slug": "dalfonso-curran-wines",
+   "name": "D'Alfonso-Curran Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1100"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 634,
+   "slug": "domaine-de-la-cote",
+   "name": "Domaine de la Côte",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 635,
+   "slug": "jalama-wines",
+   "name": "Jalama Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 636,
+   "slug": "jcr-vineyard",
+   "name": "JCR Vineyard",
+   "category": "wineries",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 637,
+   "slug": "piedrasassi",
+   "name": "Piedrasassi Wine and Bread",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1000",
+     "1630"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 638,
+   "slug": "sea-smoke",
+   "name": "Sea Smoke",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 639,
+   "slug": "sweetzer-cellars",
+   "name": "Sweetzer Cellars",
+   "category": "wineries",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 640,
+   "slug": "temperance-cellars",
+   "name": "Temperance Cellars",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 641,
+   "slug": "terre-et-sang-winery",
+   "name": "Terre et Sang Winery",
+   "category": "wineries",
+   "member": false,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 642,
+   "slug": "the-hilt-estate",
+   "name": "The Hilt Estate",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 643,
+   "slug": "transcendence-winery",
+   "name": "Transcendence Winery",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1600",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 644,
+   "slug": "william-hines-wines",
+   "name": "William Hines Wines",
+   "category": "wineries",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1100",
+     "1600"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 645,
+   "slug": "bowl-and-soul",
+   "name": "Bowl & Soul",
+   "category": "food-drink",
+   "member": true,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 656,
+   "slug": "la-purisima-golf-course",
+   "name": "La Purisima Golf Course",
+   "category": "entertainment",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 659,
+   "slug": "valley-autoglass",
+   "name": "Valley Autoglass",
+   "category": "auto",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 662,
+   "slug": "fountain-square-of-lompoc",
+   "name": "Fountain Square of Lompoc",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 671,
+   "slug": "rey-s-liquor-store",
+   "name": "Rey's Liquor Store",
+   "category": "retail",
+   "member": true,
+   "confidence": "regular",
+   "open": [
+    [
+     "0700",
+     "2300"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 673,
+   "slug": "paisano-s-family-barbershop",
+   "name": "Paisano’s Family Barbershop",
+   "category": "health-beauty",
+   "member": true,
+   "confidence": "confirmed",
+   "open": [],
+   "special": {
+    "exceptional_hours": true
+   },
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 674,
+   "slug": "coastal-tint",
+   "name": "Coastal Tint",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1700"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 677,
+   "slug": "primeshield-pest-solutions",
+   "name": "PrimeShield Pest Solutions",
+   "category": "services",
+   "member": true,
+   "confidence": "unknown",
+   "open": null,
+   "special": null,
+   "status": null
+  },
+  {
+   "id": 680,
+   "slug": "focus-physical-therapy",
+   "name": "Focus Physical Therapy",
+   "category": "health-beauty",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0800",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 681,
+   "slug": "santa-rita-hills-lavender-farm",
+   "name": "Santa Rita Hills Lavender Farm",
+   "category": "entertainment",
+   "member": false,
+   "confidence": "closed-weekday",
+   "open": null,
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 683,
+   "slug": "julios-auto-insurance",
+   "name": "Julio's Auto Insurance",
+   "category": "services",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "0900",
+     "1900"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  },
+  {
+   "id": 684,
+   "slug": "zellers-farms",
+   "name": "Zellers Farms",
+   "category": "other",
+   "member": false,
+   "confidence": "regular",
+   "open": [
+    [
+     "1400",
+     "1800"
+    ]
+   ],
+   "special": null,
+   "status": "OPERATIONAL"
+  }
+ ]
+}

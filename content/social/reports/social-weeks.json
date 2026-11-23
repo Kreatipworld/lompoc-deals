@@ -45,5 +45,45 @@
    }
   ],
   "note": "Pulled Nov 18 from Post Bridge list_analytics (30d); other ventures filtered out."
+ },
+ {
+  "week": "Nov 16",
+  "range": "Nov 17–23",
+  "posts": 4,
+  "views": 11315,
+  "likes": 388,
+  "comments": 24,
+  "shares": 27,
+  "top": [
+   {
+    "title": "Lompoc showed up 🦃 Community Food Drive recap",
+    "views": 7082,
+    "comments": 13,
+    "shares": 11,
+    "by": "fa:3629 ti:2196 in:1257"
+   },
+   {
+    "title": "Small Business Saturday Nov 28: where to start",
+    "views": 2073,
+    "comments": 7,
+    "shares": 4,
+    "by": "ti:825 fa:761 in:487"
+   },
+   {
+    "title": "Lompoc Locals News · Lompoc Theatre update",
+    "views": 1365,
+    "comments": 3,
+    "shares": 10,
+    "by": "fa:623 ti:465 in:277"
+   },
+   {
+    "title": "LIVE in Lompoc · Concert Association season",
+    "views": 795,
+    "comments": 1,
+    "shares": 2,
+    "by": "ti:351 in:309 fa:135"
+   }
+  ],
+  "note": "Post Bridge pull Mon Nov 23 07:50 PT; Lompoc posts only (WCI, Kreatip wine, SLO taco posts excluded). LCA ad had 17 h of exposure at pull time."
  }
 ]
