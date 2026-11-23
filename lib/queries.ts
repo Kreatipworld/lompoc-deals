@@ -1081,6 +1081,24 @@ function esOr<T>(locale: string | undefined, en: T, es: unknown) {
     : en
 }
 
+/** Upcoming events hosted by one business (its page's "Upcoming events" block). */
+export async function getBusinessEvents(businessId: number, locale?: string, limit = 6) {
+  return db
+    .select({
+      id: events.id,
+      title: esOr(locale, events.title, events.titleEs),
+      location: events.location,
+      imageUrl: events.imageUrl,
+      category: events.category,
+      startsAt: events.startsAt,
+      endsAt: events.endsAt,
+    })
+    .from(events)
+    .where(and(eq(events.status, "approved"), eq(events.businessId, businessId), gte(events.startsAt, sql`now()`)))
+    .orderBy(events.startsAt)
+    .limit(limit)
+}
+
 export async function getUpcomingEvents(
   category?: string,
   limit = 8,

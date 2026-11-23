@@ -1426,6 +1426,8 @@
       "following": "Following",
       "noDealsYetTitle": "No deals right now",
       "noDealsYetBody": "Follow {name} to hear about their next offer first.",
+      "eventsHeading": "Upcoming events",
+      "eventsSub": "Hosted by {name}",
       "getDirections": "Get directions",
       "actionDirections": "Directions",
       "actionCall": "Call",

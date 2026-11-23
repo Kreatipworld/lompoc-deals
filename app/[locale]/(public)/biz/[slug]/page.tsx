@@ -37,6 +37,7 @@ import { BusinessPhotoGallery } from "@/components/business-photo-gallery"
 import { BusinessAbout } from "@/components/business-about"
 import { OutboundLink } from "@/components/outbound-link"
 import { SafeImage } from "@/components/safe-image"
+import { getBusinessEvents } from "@/lib/queries"
 import { LeadForm } from "@/components/lead-form"
 import { Reveal } from "@/components/motion/reveal"
 import { getTranslations, setRequestLocale } from "next-intl/server"
@@ -216,13 +217,20 @@ export default async function BusinessPage({
   }
   const { business, deals } = data
   const isRealEstate = business.category?.slug === "real-estate"
+  // Events this business hosts (organizers like the Concert Association or the Lions Club):
+  // the event page already links here, this closes the loop the other way.
+  const hostedEvents = isRealEstate ? [] : await getBusinessEvents(business.id, params.locale)
+  const fmtEvent = (d: Date | string) =>
+    new Intl.DateTimeFormat(params.locale === "es" ? "es-MX" : "en-US", {
+      weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/Los_Angeles",
+    }).format(new Date(d))
   const categoryName = business.category
     ? categoryLabel(tc, business.category.slug, business.category.name)
     : null
   const dateLocale = params.locale === "es" ? es : undefined
 
   // "Thin" means the page has nothing of its own to say: no deals, no about text, no description.
-  const isThin = !business.about && !business.description && deals.length === 0
+  const isThin = !business.about && !business.description && deals.length === 0 && hostedEvents.length === 0
 
   const relatedBusinesses = await getRelatedBusinesses(
     business.categoryId,
@@ -794,6 +802,36 @@ export default async function BusinessPage({
                     {t("follow")}
                   </Link>
                 )}
+              </div>
+            )}
+
+            {hostedEvents.length > 0 && (
+              <div className={deals.length > 0 ? "mt-10" : "mt-6"}>
+                <div className="mb-4 flex items-end justify-between">
+                  <h2 className="font-display text-2xl font-semibold tracking-tight">{t("eventsHeading")}</h2>
+                  <p className="text-sm text-muted-foreground">{t("eventsSub", { name: business.name })}</p>
+                </div>
+                <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  {hostedEvents.map((ev) => (
+                    <li key={ev.id}>
+                      <Link
+                        href={`/events/${ev.id}`}
+                        className="group flex h-full gap-3 overflow-hidden rounded-2xl border bg-card p-3 transition-shadow hover:shadow-md"
+                      >
+                        {ev.imageUrl && (
+                          <div className="relative h-24 w-32 shrink-0 overflow-hidden rounded-xl bg-muted">
+                            <SafeImage src={ev.imageUrl} alt={ev.title ?? ""} className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+                          </div>
+                        )}
+                        <div className="min-w-0">
+                          <p className="text-[11px] font-semibold uppercase tracking-wide text-primary">{fmtEvent(ev.startsAt)}</p>
+                          <p className="mt-0.5 line-clamp-2 font-display text-base font-semibold leading-snug">{ev.title}</p>
+                          {ev.location && <p className="mt-1 truncate text-xs text-muted-foreground">{ev.location}</p>}
+                        </div>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </div>
             )}
 

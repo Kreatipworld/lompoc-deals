@@ -1426,6 +1426,8 @@
       "following": "Siguiendo",
       "noDealsYetTitle": "No hay ofertas por ahora",
       "noDealsYetBody": "Sigue a {name} para enterarte primero de su próxima oferta.",
+      "eventsHeading": "Próximos eventos",
+      "eventsSub": "Organizados por {name}",
       "getDirections": "Cómo llegar",
       "actionDirections": "Cómo llegar",
       "actionCall": "Llamar",
