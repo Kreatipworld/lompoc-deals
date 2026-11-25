@@ -162,14 +162,14 @@
    "name": "Eddie's Grill",
    "category": "food-drink",
    "member": true,
-   "confidence": "regular",
+   "confidence": "confirmed",
    "open": [
     [
-     "1000",
-     "2100"
+     "0900",
+     "1300"
     ]
    ],
-   "special": null,
+   "special": "Free turkey sandwich giveaway, 1,000 sandwiches, 9 AM–1 PM (owner's flyer, Nov 24)",
    "status": "OPERATIONAL"
   },
   {
