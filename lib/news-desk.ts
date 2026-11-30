@@ -32,6 +32,15 @@ export function isLompocLead(lead: Pick<Lead, "title" | "summary">): boolean {
 }
 
 /** Pull the article body out of a news page: JSON-LD articleBody first, then paragraphs. */
+// Words that appear in half of all Lompoc headlines and say nothing about which story it is.
+const BOILERPLATE = new Set(["lompoc","valley","vandenberg","space","force","base","center","centre","medical","hospital","health","county","santa","barbara","california","state","local","school","district","unified","college","hancock","allan","spacex","falcon","rocket","launch","launches","launched","mission","scheduled","saturday","sunday","monday","tuesday","wednesday","thursday","friday","night","evening","morning","week","weekend","annual","holiday","december","november","january"])
+/** Three shared distinctive words in two headlines = the same story (the "already covered" test). */
+export function sameStory(a: string, b: string): boolean {
+  const words = (t: string) => new Set(t.toLowerCase().split(/\W+/).filter((w) => w.length > 4 && !BOILERPLATE.has(w)))
+  const wb = words(b)
+  return Array.from(words(a)).filter((w) => wb.has(w)).length >= 3
+}
+
 export function extractArticleText(html: string): string {
   const ld = html.match(/"articleBody"\s*:\s*"((?:[^"\\]|\\.)*)"/)
   let text = ""

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict"
-import { isLompocLead, extractArticleText, chooseCover, COVER_POOLS, slugifyTitle } from "./news-desk"
+import { isLompocLead, extractArticleText, sameStory, chooseCover, COVER_POOLS, slugifyTitle } from "./news-desk"
 import { topicBySlug } from "./news-topics"
 
 // leads: ours vs elsewhere vs not-news
@@ -29,3 +29,10 @@ const space = topicBySlug("vandenberg-space")!
 assert.ok(/launches/.test(chooseCover({ topic: space, title: "Falcon 9 launch Tuesday", text: "" }).url), "launch story gets a launch photo")
 assert.equal(slugifyTitle("Falcon 9 Lit Up Lompoc at 2:35 A.M. — 27 More!"), "falcon-9-lit-up-lompoc-at-2-35-a-m-27-more")
 console.log("news-desk: all assertions passed")
+
+// sameStory: the "already covered" test ignores place and launch boilerplate (Nov 30 2026: a $150K
+// hospital foundation gift was skipped because "Lompoc Valley Medical Center" matched an older story).
+assert.equal(sameStory("Lompoc Hospital District Foundation Gives $150,000 for Lompoc Valley Medical Center", "Lompoc Valley Medical Center's Comprehensive Care Center earns Golden Cup distinction"), false)
+assert.equal(sameStory("Cypress Gallery receives $18,000 state arts grant", "Lompoc Valley Art Association Receives $18,000 State Grant for Cypress Gallery Programs"), true)
+assert.equal(sameStory("Falcon 9 rocket launch scheduled Saturday evening at Vandenberg Space Force Base", "SpaceX launches Falcon 9 from Vandenberg Friday night for USSF-317 mission"), false)
+assert.equal(sameStory("Chase Santa 5K Returns to River Park December 12", "Chase Santa 5K run returns to River Park on Dec. 12"), true)

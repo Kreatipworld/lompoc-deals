@@ -8,7 +8,7 @@ import { db } from "@/db/client"
 import { blogPosts, newsLeads, businesses } from "@/db/schema"
 import { and, desc, eq, gt, inArray, sql } from "drizzle-orm"
 import { logCronRun } from "@/lib/cron-log"
-import { isLompocLead, extractArticleText, chooseCover, slugifyTitle, topicFromSlug, type StorySource } from "@/lib/news-desk"
+import { isLompocLead, extractArticleText, sameStory, chooseCover, slugifyTitle, topicFromSlug, type StorySource } from "@/lib/news-desk"
 import { FACT_SHEET } from "@/lib/primary-sources"
 import { NEWS_TOPICS, topicTag } from "@/lib/news-topics"
 
@@ -112,11 +112,6 @@ export async function GET(request: Request) {
   const skipped: { lead: number; reason: string }[] = []
   const dismissed: number[] = []
 
-  // Three shared long words in two titles = the same story (also the "already covered" test).
-  const sameStory = (a: string, b: string) => {
-    const words = a.toLowerCase().split(/\W+/).filter((w) => w.length > 4)
-    return words.filter((w) => b.toLowerCase().includes(w)).length >= 3
-  }
   const primaryLeads = leads.filter((l) => l.kind === "primary")
   const asSource = (l: { source: string; url: string; kind: string }): StorySource => ({ name: l.source, url: l.url, kind: l.kind === "primary" ? "primary" : "outlet" })
   const readSource = async (l: { url: string; summary: string | null; kind: string }): Promise<string> => {
