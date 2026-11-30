@@ -1,89 +1,122 @@
 [
- {
-  "week": "Nov 9",
-  "range": "Nov 10–16",
-  "posts": 5,
-  "views": 14710,
-  "likes": 442,
-  "comments": 30,
-  "shares": 53,
-  "top": [
-   {
-    "title": "What a season, Braves. 💜💛 8–4. A 6–0 sta",
-    "views": 5615,
-    "comments": 5,
-    "shares": 28,
-    "by": "in:2460 ti:1313 fa:1842"
-   },
-   {
-    "title": "It's Taco Tuesday, Lompoc! 🌮 Six stops, ",
-    "views": 4942,
-    "comments": 22,
-    "shares": 7,
-    "by": "in:915 fa:3473 ti:554"
-   },
-   {
-    "title": "Thank you, veterans. 🇺🇸 Lompoc has honor",
-    "views": 2155,
-    "comments": 2,
-    "shares": 14,
-    "by": "in:637 ti:412 fa:1106"
-   },
-   {
-    "title": "Your week in Lompoc 🌧☀️🌧🌦☀️ Rain Mon, We",
-    "views": 1082,
-    "comments": 0,
-    "shares": 3,
-    "by": "in:341 ti:518 fa:223"
-   },
-   {
-    "title": "Sunday dinner, Lompoc 🍽️ Three of our me",
-    "views": 916,
-    "comments": 1,
-    "shares": 1,
-    "by": "in:341 ti:222 fa:353"
-   }
-  ],
-  "note": "Pulled Nov 18 from Post Bridge list_analytics (30d); other ventures filtered out."
- },
- {
-  "week": "Nov 16",
-  "range": "Nov 17–23",
-  "posts": 4,
-  "views": 11315,
-  "likes": 388,
-  "comments": 24,
-  "shares": 27,
-  "top": [
-   {
-    "title": "Lompoc showed up 🦃 Community Food Drive recap",
-    "views": 7082,
-    "comments": 13,
-    "shares": 11,
-    "by": "fa:3629 ti:2196 in:1257"
-   },
-   {
-    "title": "Small Business Saturday Nov 28: where to start",
-    "views": 2073,
-    "comments": 7,
-    "shares": 4,
-    "by": "ti:825 fa:761 in:487"
-   },
-   {
-    "title": "Lompoc Locals News · Lompoc Theatre update",
-    "views": 1365,
-    "comments": 3,
-    "shares": 10,
-    "by": "fa:623 ti:465 in:277"
-   },
-   {
-    "title": "LIVE in Lompoc · Concert Association season",
-    "views": 795,
-    "comments": 1,
-    "shares": 2,
-    "by": "ti:351 in:309 fa:135"
-   }
-  ],
-  "note": "Post Bridge pull Mon Nov 23 07:50 PT; Lompoc posts only (WCI, Kreatip wine, SLO taco posts excluded). LCA ad had 17 h of exposure at pull time."
- }
+  {
+    "week": "Nov 9",
+    "range": "Nov 10–16",
+    "posts": 5,
+    "views": 14710,
+    "likes": 442,
+    "comments": 30,
+    "shares": 53,
+    "top": [
+      {
+        "title": "What a season, Braves. 💜💛 8–4. A 6–0 sta",
+        "views": 5615,
+        "comments": 5,
+        "shares": 28,
+        "by": "in:2460 ti:1313 fa:1842"
+      },
+      {
+        "title": "It's Taco Tuesday, Lompoc! 🌮 Six stops, ",
+        "views": 4942,
+        "comments": 22,
+        "shares": 7,
+        "by": "in:915 fa:3473 ti:554"
+      },
+      {
+        "title": "Thank you, veterans. 🇺🇸 Lompoc has honor",
+        "views": 2155,
+        "comments": 2,
+        "shares": 14,
+        "by": "in:637 ti:412 fa:1106"
+      },
+      {
+        "title": "Your week in Lompoc 🌧☀️🌧🌦☀️ Rain Mon, We",
+        "views": 1082,
+        "comments": 0,
+        "shares": 3,
+        "by": "in:341 ti:518 fa:223"
+      },
+      {
+        "title": "Sunday dinner, Lompoc 🍽️ Three of our me",
+        "views": 916,
+        "comments": 1,
+        "shares": 1,
+        "by": "in:341 ti:222 fa:353"
+      }
+    ],
+    "note": "Pulled Nov 18 from Post Bridge list_analytics (30d); other ventures filtered out."
+  },
+  {
+    "week": "Nov 16",
+    "range": "Nov 17–23",
+    "posts": 4,
+    "views": 11315,
+    "likes": 388,
+    "comments": 24,
+    "shares": 27,
+    "top": [
+      {
+        "title": "Lompoc showed up 🦃 Community Food Drive recap",
+        "views": 7082,
+        "comments": 13,
+        "shares": 11,
+        "by": "fa:3629 ti:2196 in:1257"
+      },
+      {
+        "title": "Small Business Saturday Nov 28: where to start",
+        "views": 2073,
+        "comments": 7,
+        "shares": 4,
+        "by": "ti:825 fa:761 in:487"
+      },
+      {
+        "title": "Lompoc Locals News · Lompoc Theatre update",
+        "views": 1365,
+        "comments": 3,
+        "shares": 10,
+        "by": "fa:623 ti:465 in:277"
+      },
+      {
+        "title": "LIVE in Lompoc · Concert Association season",
+        "views": 795,
+        "comments": 1,
+        "shares": 2,
+        "by": "ti:351 in:309 fa:135"
+      }
+    ],
+    "note": "Post Bridge pull Mon Nov 23 07:50 PT; Lompoc posts only (WCI, Kreatip wine, SLO taco posts excluded). LCA ad had 17 h of exposure at pull time."
+  },
+  {
+    "week": "Nov 23",
+    "range": "Nov 24–30",
+    "posts": 3,
+    "views": 14727,
+    "likes": 362,
+    "comments": 11,
+    "shares": 74,
+    "top": [
+      {
+        "title": "1,000 FREE turkey sandwiches 🦃 Eddie's Grill Thanksgiving (Dani's clip)",
+        "views": 12227,
+        "comments": 9,
+        "shares": 68,
+        "by": "in:5328 fa:4957 ti:1942"
+      },
+      {
+        "title": "Handmade gifts and Santa 🎅 Lions Club Holiday Crafts Bazaar flyer",
+        "views": 1897,
+        "comments": 1,
+        "shares": 6,
+        "by": "fa:1555 in:342"
+      },
+      {
+        "title": "Today is Small Business Saturday 🛍️ The Lompoc Receipt (22 members)",
+        "views": 603,
+        "comments": 1,
+        "shares": 0,
+        "by": "in:293 ti:207 fa:103"
+      }
+    ],
+    "note": "Post Bridge pull Mon Nov 30 08:15 PT; Lompoc posts only (WCI, SB Wine List, Efren's excluded). Lions flyer posted Nov 23 12:48 PT, after the Nov 23 pull, so it is counted here. Shop Small had 44 h of exposure at pull time."
+  }
 ]
