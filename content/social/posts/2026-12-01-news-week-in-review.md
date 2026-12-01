@@ -23,7 +23,9 @@ the link sticker to lompoclocals.com/news). Link tagged `?src=lompoc-locals-w49`
 Locals News week in review Nov 23-30.
 
 Live: FB https://facebook.com/1898952607093480/videos/1615388149904790 (9:07 AM PT) · TikTok published 9:06 AM PT (v_pub_file~v2-1.7714382349663930382) ·
-IG Reel + Story: still "processing" at 9:35 AM PT (yesterday's IG landed in 9 min; 76 MB 4K file).
+IG Reel https://www.instagram.com/reel/DgaeUl6ieC6/ (18132498784862960) + Story 18122783072084069, both live ~9:42 AM PT:
+Instagram took ~40 min to process the 76 MB 4K file (yesterday 9 min); no error. Lesson: IG processing time varies, keep
+waiting without re-posting as long as the result list shows no error.
 
 **Follow-up:** pull views/comments Monday Dec 7 for the scoreboard; reply to every comment same day; read the From IG/FB column
 for `lompoc-locals-w49`. Lesson to test: a Tuesday-morning news post vs the usual Monday.
