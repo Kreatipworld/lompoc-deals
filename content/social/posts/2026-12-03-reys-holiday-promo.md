@@ -1,4 +1,4 @@
-# Rey's Liquor Store · holiday party promo (scheduled Thu Dec 3 2026, 6 PM PT)
+# Rey's Liquor Store · holiday party promo (posted Thu Dec 3 2026, 11:34 AM PT)
 
 **Ask (Andres, Dec 2 3:18 PM PT):** "Rey's liquor promo video for the goods for the holidays" → "It's a Mexican store where you can
 find all you need for parties… and drinks, candies, send money to Mexico, and more. The traditional Mexican store" → "Be more
@@ -31,3 +31,8 @@ holiday party promo.
 
 **Follow-up:** check `list_post_results` after 6 PM Dec 3 and add the live links here; reply to comments; pull views Monday Dec 7;
 if Rey's sends real photos of the goods, cut a v4 with them.
+
+**Posted (Dec 3, 11:34 AM PT, on "Post Rey's now" from Andres at 11:32):** both Post Bridge posts moved from 6 PM to now; all four
+landed by 11:45 AM. IG Reel https://www.instagram.com/reel/Dgf5a6nteVA/ · FB https://facebook.com/1898952607093480/videos/2079544282761024
+(first-comment link) · TikTok video 7715163943576014094 (@lompoclocals) · IG Story 18122626250078321 (link sticker by Andres).
+Learned: Post Bridge `update_post` with a new `scheduled_at` a minute ahead publishes a scheduled post right away; no delete/recreate needed.
