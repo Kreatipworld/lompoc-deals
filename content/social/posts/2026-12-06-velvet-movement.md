@@ -22,4 +22,8 @@ Dec 20 2 PM at the Civic Auditorium; Spring 2027 registration open. No phone exi
 2× ≈ 1,264 frames in ~30 min, mux.sh, caption.txt). Whisper glued "adult—ballet" and "cheer—with" into one token each; cues.json
 tokens are now split on dashes before retime. Sound check: full take transcribed from preview.mp4; mean −17.3 dB, peak −1.2 dB.
 
-**Status:** preview sent to Andres 9:55 AM PT; waiting for "post it" (Nov 22 rule: final preview needs his yes).
+**Status:** preview sent to Andres 9:55 AM PT; Andres 11:19 AM PT: "Post it and tag them". Posted 11:20 AM PT via Post Bridge:
+main post 54fe5591 (IG Reel 106585 w/ cover + people tag @velvetmovement, FB 106000 w/ thumbnail + first-comment link
+?src=lompoc-locals-velvet-fb, TikTok 106584), IG Story d8706aa8. Files in Dropbox Media/Posts/2026-12-06 Velvet Movement announcement.
+Live 11:24 AM PT: IG Reel https://www.instagram.com/reel/DgnmHmgzl2Y/ · FB https://facebook.com/1898952607093480/videos/1782730132795468 ·
+TikTok https://www.tiktok.com/@lompoclocals (video 7716273412989126670) · IG Story 18132738688927113 (link sticker from Andres's phone).
