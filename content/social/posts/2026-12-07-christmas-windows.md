@@ -23,3 +23,8 @@ window. "Show me the clip" was not enough for the permission guard; his "Ok" at 
 36 s Christmas bed = 3.5 credits. Whisper cues → retime (total 41.8 s) → 1,254 frames 4K → mux. Sound check: mean −16.6 dB, max −0.5 dB,
 preview transcribed clean except whisper heard the opening "Locals" as "Locos" (flagged to Andres). Preview + cover sent 10:27 AM PT;
 waiting for "post it".
+
+**Published (Post Bridge, Dec 7 10:29 AM PT, on Andres's "Share it now"):** main post `54178208-70ba-4f7f-b58c-6730031b4fb5`
+(IG Reel 106585 with cover + user_tag vargas_jewelers_lompoc; FB 106000 with thumbnail + first-comment link; TikTok 106584 cover frame 0),
+IG Story `b01f4ea0-8047-4945-ae09-f6b28ba3c51d` (Andres adds the link sticker). Link tagged `?src=lompoc-locals-w50`.
+Saved to Dropbox Media/Posts/2026-12-07 Christmas made in Lompoc (seven windows) via save-post.sh. Live links: see below once confirmed.
