@@ -118,5 +118,59 @@
       }
     ],
     "note": "Post Bridge pull Mon Nov 30 08:15 PT; Lompoc posts only (WCI, SB Wine List, Efren's excluded). Lions flyer posted Nov 23 12:48 PT, after the Nov 23 pull, so it is counted here. Shop Small had 44 h of exposure at pull time."
+  },
+  {
+    "week": "Nov 30",
+    "range": "Nov 30–Dec 6",
+    "posts": 6,
+    "views": 14875,
+    "likes": 323,
+    "comments": 18,
+    "shares": 62,
+    "note": "Post Bridge pull Mon Dec 7 08:05 PT; Lompoc posts only (WCI, SB Wine List, Morelia excluded). 6 videos, 7 publishes (parade v1 pulled by Andres, v2 counted). Weather and Rey's each sum two Post Bridge rows (TikTok posted separately).",
+    "top": [
+      {
+        "title": "🎄 Tonight, Lompoc: Children's Christmas Parade + tree lighting (v2, animated, Maeve)",
+        "views": 8811,
+        "comments": 8,
+        "shares": 43,
+        "by": "ti:4231 fa:616 in:595"
+      },
+      {
+        "title": "New on Lompoc Locals: Velvet Movement Dance & Cheer Academy (master announcement)",
+        "views": 2270,
+        "comments": 1,
+        "shares": 7,
+        "by": "in:1316 fa:581 ti:373"
+      },
+      {
+        "title": "Lompoc Locals News 🌤️ weather, Dec 2–6",
+        "views": 1348,
+        "comments": 4,
+        "shares": 7,
+        "by": "fa:712 in:338 ti:298"
+      },
+      {
+        "title": "Rey's holiday party promo (Dec 3)",
+        "views": 1036,
+        "comments": 3,
+        "shares": 3,
+        "by": "in:630 ti:212 fa:194"
+      },
+      {
+        "title": "The holidays start this week in Lompoc 🎄 calendar",
+        "views": 877,
+        "comments": 1,
+        "shares": 2,
+        "by": "fa:341 in:289 ti:247"
+      },
+      {
+        "title": "Lompoc Locals News 📺 week in review Nov 23–30",
+        "views": 533,
+        "comments": 1,
+        "shares": 0,
+        "by": "in:239 ti:200 fa:94"
+      }
+    ]
   }
 ]
