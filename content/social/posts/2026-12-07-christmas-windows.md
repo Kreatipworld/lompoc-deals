@@ -28,3 +28,9 @@ waiting for "post it".
 (IG Reel 106585 with cover + user_tag vargas_jewelers_lompoc; FB 106000 with thumbnail + first-comment link; TikTok 106584 cover frame 0),
 IG Story `b01f4ea0-8047-4945-ae09-f6b28ba3c51d` (Andres adds the link sticker). Link tagged `?src=lompoc-locals-w50`.
 Saved to Dropbox Media/Posts/2026-12-07 Christmas made in Lompoc (seven windows) via save-post.sh. Live links: see below once confirmed.
+Live 10:33 AM PT: IG Reel https://www.instagram.com/reel/DgqFDgARZfc/ (18382489516243905) · FB https://facebook.com/1898952607093480/videos/1499185468814138 ·
+TikTok https://www.tiktok.com/@lompoclocals/video/7716631163732872462 · IG Story 17899650018683540 (link sticker from Andres's phone).
+
+**Follow-up:** pull views/comments Monday Dec 14 for the scoreboard (w50); reply to every comment same day; read the From IG/FB
+column for `lompoc-locals-w50`. Learned: the permission guard treats "show me the clip" as not-a-yes for credit spend; ask for the
+literal "ok" in the same message as the quote.
