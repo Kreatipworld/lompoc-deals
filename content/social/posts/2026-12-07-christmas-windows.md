@@ -1,0 +1,19 @@
+# Christmas post — "Christmas, made in Lompoc" (seven windows) — IN PROGRESS Dec 7 2026
+
+**Ask (Andres, Telegram Dec 7 9:31 AM PT):** "Prepare for Christmas with the waxed honey and Santa and other members".
+
+**Concept:** a night walk down a Lompoc street past lit shop windows. Each window = a member's own photo behind glass
+(garland, sign with their logo above, white sill), one red line of what to get there, their address. Windows push in
+one after another (GSAP, snow + string lights throughout). Then a red velvet reveal for Santa Robin ("And Santa comes to
+you", home visits & parties, Lompoc/Santa Maria/Buellton/Solvang) and the members card. Different from the Nov 30 Advent
+doors and the Nov 28 receipt: navy night + cream signs, Playfair + Caveat type.
+
+**Members (7):** Lompoc Valley Florist (holiday arrangements, 322 N H St), Sweet Baking Co. (cupcakes & sugar cookies,
+their holiday-sprinkle photo), Vargas Jewelers (fine jewelry & watches, since 1974), The Garden Shoppe (handmade by local
+makers), Panadería Don Tacho (pan dulce, open from 4 AM per listing hours), The Waxed Honey (party-ready, book online;
+only one photo on file), Santa Robin (his two uploaded images are illustrations; facts from his listing description).
+Members card: Clark, Eddie's, Waxed Honey, Florist, Sweet Baking, Vargas, Don Tacho, Hangar 7.
+
+**Build:** `content/social/video/out/christmas-dec7/` (index.html GSAP, gen.py vo|bed, cues.py, retime.py, render.mjs,
+mux.sh). Stills sent Dec 7 9:45 AM PT; waiting on Andres's "ok" for Maeve + new bed (~3.5 credits), then render,
+sound check, final preview for his yes. Link for caption: lompoclocals.com/directory?src=lompoc-locals-w50 (members first).
