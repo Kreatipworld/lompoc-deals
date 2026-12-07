@@ -1,4 +1,4 @@
-# Christmas post — "Christmas, made in Lompoc" (seven windows) — IN PROGRESS Dec 7 2026
+# Christmas post — "Christmas, made in Lompoc" (seven windows) — PREVIEW SENT Dec 7 2026
 
 **Ask (Andres, Telegram Dec 7 9:31 AM PT):** "Prepare for Christmas with the waxed honey and Santa and other members".
 
@@ -17,3 +17,9 @@ Members card: Clark, Eddie's, Waxed Honey, Florist, Sweet Baking, Vargas, Don Ta
 **Build:** `content/social/video/out/christmas-dec7/` (index.html GSAP, gen.py vo|bed, cues.py, retime.py, render.mjs,
 mux.sh). Stills sent Dec 7 9:45 AM PT; waiting on Andres's "ok" for Maeve + new bed (~3.5 credits), then render,
 sound check, final preview for his yes. Link for caption: lompoclocals.com/directory?src=lompoc-locals-w50 (members first).
+
+**Dec 7 10:05 AM PT:** Andres sent a Sweet Baking Co. photo (IMG_3883, Christmas-tree cupcakes, 1320×1597 screenshot) → swapped into their
+window. "Show me the clip" was not enough for the permission guard; his "Ok" at 10:03 unlocked the spend: Maeve take (38.4 s) + new
+36 s Christmas bed = 3.5 credits. Whisper cues → retime (total 41.8 s) → 1,254 frames 4K → mux. Sound check: mean −16.6 dB, max −0.5 dB,
+preview transcribed clean except whisper heard the opening "Locals" as "Locos" (flagged to Andres). Preview + cover sent 10:27 AM PT;
+waiting for "post it".
