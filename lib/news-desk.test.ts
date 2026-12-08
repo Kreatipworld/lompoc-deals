@@ -35,4 +35,7 @@ console.log("news-desk: all assertions passed")
 assert.equal(sameStory("Lompoc Hospital District Foundation Gives $150,000 for Lompoc Valley Medical Center", "Lompoc Valley Medical Center's Comprehensive Care Center earns Golden Cup distinction"), false)
 assert.equal(sameStory("Cypress Gallery receives $18,000 state arts grant", "Lompoc Valley Art Association Receives $18,000 State Grant for Cypress Gallery Programs"), true)
 assert.equal(sameStory("Falcon 9 rocket launch scheduled Saturday evening at Vandenberg Space Force Base", "SpaceX launches Falcon 9 from Vandenberg Friday night for USSF-317 mission"), false)
+// Dec 7 2026: the same SB Independent column ran twice under two headlines; stems + the shared series name catch it.
+assert.equal(sameStory("We Like Lompoc: New Art Exhibition Celebrates the City", "We Like Lompoc: New Art Exhibit Celebrates the Valley"), true)
+assert.equal(sameStory("Lompoc Locals News: Falcon 9 launch Saturday", "Lompoc Locals News: Toys for Tots distribution Dec 12"), false)
 assert.equal(sameStory("Chase Santa 5K Returns to River Park December 12", "Chase Santa 5K run returns to River Park on Dec. 12"), true)
