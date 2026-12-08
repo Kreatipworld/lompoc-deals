@@ -30,6 +30,7 @@ function token() {
   const candidates = [
     join(homedir(), "Library", "Application Support", "com.vercel.cli", "auth.json"),
     join(homedir(), ".config", "com.vercel.cli", "auth.json"),
+    join(homedir(), ".local", "share", "com.vercel.cli", "auth.json"), // Linux (Orchestra box)
     join(homedir(), ".vercel", "auth.json"),
   ]
   for (const p of candidates) {
