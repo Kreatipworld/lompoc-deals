@@ -86,8 +86,8 @@
     "lompocEvents": "Eventos en Lompoc"
   },
   "home": {
-    "metaTitle": "Negocios, Ofertas y Qué Hacer en Lompoc",
-    "metaDescription": "Descubre el directorio de negocios locales de Lompoc, CA — restaurantes, tiendas, servicios y más. Navega por categoría, descubre ofertas y apoya lo local.",
+    "metaTitle": "Todo Lompoc, en un solo lugar: negocios, ofertas y eventos",
+    "metaDescription": "La fuente confiable de información en Lompoc, CA: cada negocio local, oferta, evento y noticia, en inglés y español. Hecho por locales, para locales.",
     "location": "Lompoc, California",
     "heroTitle": "Todo Lompoc",
     "heroHighlight": "en un solo lugar",
@@ -2321,8 +2321,8 @@
   },
   "blog": {
     "eyebrow": "Blog de Lompoc Locals",
-    "heading": "Historias locales y consejos comunitarios",
-    "subheading": "Destacados de negocios, guías del vecindario y consejos exclusivos para Lompoc, CA.",
+    "heading": "Guías, noticias e historias de Lompoc",
+    "subheading": "La fuente confiable de información en Lompoc: noticias locales cada día, guías del pueblo y los negocios detrás de ellas. En inglés y español.",
     "filterAll": "Todos",
     "noPosts": "Aún no hay publicaciones — ¡vuelve pronto!",
     "readArticle": "Leer artículo",
@@ -3225,10 +3225,10 @@
       "deskNoteBody": "Cada nota la escribe Lompoc Locals a partir de registros públicos, anuncios oficiales y reportes de los medios locales acreditados al final de cada historia. Fotos propias, solo hechos, sin opinión. ¿Ves algo que no cuadra? Escríbenos a hello@lompoclocals.com."
     },
     "blog": {
-      "metaTitle": "Blog — Noticias locales, consejos e historias de la comunidad",
-      "metaDescription": "Descubre historias locales, negocios destacados, eventos comunitarios y consejos exclusivos para Lompoc, CA. Mantente al tanto de lo que pasa en tu ciudad.",
-      "ogTitle": "Blog — Lompoc Locals",
-      "ogDescription": "Historias locales, consejos y noticias de la comunidad de Lompoc, CA.",
+      "metaTitle": "Guías, noticias e historias de Lompoc",
+      "metaDescription": "Noticias locales cada día, guías de Lompoc, CA y los negocios detrás de ellas. La fuente confiable de información en Lompoc, en inglés y español.",
+      "ogTitle": "Guías, noticias e historias de Lompoc",
+      "ogDescription": "Noticias locales cada día, guías de Lompoc, CA y los negocios detrás de ellas. La fuente confiable de información en Lompoc, en inglés y español.",
       "postNotFound": "Publicación no encontrada",
       "readOnBlog": "Lee {title} en el blog de Lompoc Locals.",
       "teamAuthor": "Equipo de Lompoc Locals"

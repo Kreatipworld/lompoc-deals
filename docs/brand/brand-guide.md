@@ -16,8 +16,9 @@ optional weekly email digest.
 **Brand essence:** community & communication — connecting neighbors with the
 local businesses around them.
 
-**One-line positioning:** The one place to find every deal, shop, and service in
-the Lompoc valley.
+**One-line positioning (Dec 7 2026, Andres):** **"All of Lompoc, in one place."** Under it,
+the promise: **"The reliable source of information in Lompoc."** Use these two lines everywhere
+(page titles, blog header, videos, decks); retire every other wording.
 
 **Taglines (use these exact ones — do not invent competing lines):**
 

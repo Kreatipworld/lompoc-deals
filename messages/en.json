@@ -86,8 +86,8 @@
     "lompocEvents": "Lompoc events"
   },
   "home": {
-    "metaTitle": "Lompoc Businesses, Deals & Things To Do",
-    "metaDescription": "Lompoc, CA's local business directory — restaurants, shops, services, and more. Browse by category, discover deals, and support local.",
+    "metaTitle": "All of Lompoc, in One Place: Businesses, Deals & Events",
+    "metaDescription": "The reliable source of information in Lompoc, CA: every local business, deal, event and news story, in English and Spanish. Made by locals, for locals.",
     "location": "Lompoc, California",
     "heroTitle": "All of Lompoc",
     "heroHighlight": "in One Place",
@@ -2321,8 +2321,8 @@
   },
   "blog": {
     "eyebrow": "Lompoc Locals Blog",
-    "heading": "Local Stories & Community Tips",
-    "subheading": "Business spotlights, neighborhood guides, and insider tips for Lompoc, CA.",
+    "heading": "Lompoc guides, news and stories",
+    "subheading": "The reliable source of information in Lompoc: local news every day, guides to the town, and the businesses behind them. In English and Spanish.",
     "filterAll": "All",
     "noPosts": "No posts yet — check back soon!",
     "readArticle": "Read article",
@@ -3225,10 +3225,10 @@
       "deskNoteBody": "Every story here is written by Lompoc Locals from public records, official announcements, and reports by the local outlets credited at the end of each story. Our own photos, facts only, no opinion. Spot something off? Write to hello@lompoclocals.com."
     },
     "blog": {
-      "metaTitle": "Blog — Local News, Tips & Community Stories",
-      "metaDescription": "Discover local stories, business spotlights, community events, and insider tips for Lompoc, CA. Stay connected with what's happening in your city.",
-      "ogTitle": "Blog — Lompoc Locals",
-      "ogDescription": "Local stories, tips, and community news for Lompoc, CA.",
+      "metaTitle": "Lompoc Guides, News & Local Stories",
+      "metaDescription": "Local news every day, guides to Lompoc, CA and the businesses behind them. The reliable source of information in Lompoc, in English and Spanish.",
+      "ogTitle": "Lompoc Guides, News & Local Stories",
+      "ogDescription": "Local news every day, guides to Lompoc, CA and the businesses behind them. The reliable source of information in Lompoc, in English and Spanish.",
       "postNotFound": "Post not found",
       "readOnBlog": "Read {title} on the Lompoc Locals blog.",
       "teamAuthor": "Lompoc Locals Team"

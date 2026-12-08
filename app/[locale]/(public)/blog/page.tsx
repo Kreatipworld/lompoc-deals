@@ -73,10 +73,10 @@ export default async function BlogIndexPage({
         <p className="text-xs font-semibold uppercase tracking-widest text-primary mb-1">
           {t("eyebrow")}
         </p>
-        <h1 className="text-4xl font-bold text-gray-900 mb-2">
+        <h1 className="font-display text-3xl font-bold tracking-tight text-[#241627] sm:text-4xl mb-2">
           {t("heading")}
         </h1>
-        <p className="text-gray-500 text-lg max-w-xl">
+        <p className="text-gray-600 text-lg max-w-2xl">
           {t("subheading")}
         </p>
       </header>
