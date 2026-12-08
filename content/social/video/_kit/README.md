@@ -172,6 +172,9 @@ master before delivering.
   `SAFE_BOTTOM_PCT` plus the band height, so the two never collide.
 - **On-screen text and spoken text are separate.** `Sub.say` exists because "4-0"
   belongs on screen and "four and oh" belongs in the read.
+- **Every video says the name and the site once.** "Lompoc Locals" in the voice (or the open) and
+  lompoclocals.com on the sign-off card. Dec 7 2026: Google saw 6 searches for our name in 28 days
+  while the videos reached ~15,000 views a week; nobody could find us after watching.
 - **Lompoc is respelled for speech.** `VO.txt` already says Lompoke. Never
   respell by hand on top of it.
 - **Visuals cannot claim what is untrue.** An away fixture does not get a photo

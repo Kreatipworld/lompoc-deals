@@ -43,8 +43,14 @@ const gsc = new Map(
         SELECT date_trunc('week', date)::date AS wk, query FROM gsc_daily
         WHERE date >= ${BASELINE} AND query IS NOT NULL GROUP BY 1, 2 HAVING AVG(position) <= 10) q
       GROUP BY wk
+    ),
+    b AS (
+      -- Name searches: people typing our name into Google (Dec 7 2026: 6 impressions in 28 days while videos
+      -- reached ~15k views a week, so every video now says "Lompoc Locals" + lompoclocals.com once).
+      SELECT date_trunc('week', date)::date AS wk, SUM(impressions)::int AS brand
+      FROM gsc_daily WHERE date >= ${BASELINE} AND (query ILIKE '%lompoc locals%' OR query ILIKE '%lompoclocals%') GROUP BY 1
     )
-    SELECT t.*, COALESCE(p.page1, 0) AS page1 FROM t LEFT JOIN p USING (wk)`).map((r) => [iso(r.wk), r])
+    SELECT t.*, COALESCE(p.page1, 0) AS page1, COALESCE(b.brand, 0) AS brand FROM t LEFT JOIN p USING (wk) LEFT JOIN b USING (wk)`).map((r) => [iso(r.wk), r])
 )
 
 const site = new Map(
@@ -117,6 +123,7 @@ const rows = weeks.map(({ wk }) => {
     imps: g.imps ?? 0,
     ctr: g.imps ? `${((100 * g.clicks) / g.imps).toFixed(2)}%` : "–",
     page1: g.page1 ?? 0,
+    brand: g.brand ?? 0,
     engaged: s.engaged ?? 0,
     ig: s.ig ?? 0,
     fb: s.fb ?? 0,
@@ -160,16 +167,17 @@ Baseline: week of Oct 12 2026. Engaged visits only (2+ events per session), so b
 - **Member value:** ${fmt(last?.actions)} calls/directions/website taps on paying members' pages = ${perMember} per member
 
 ## Week by week
-| Week of | Google clicks | Impressions | CTR | Page-1 queries | Engaged visits | From IG | From FB | From TikTok | Paying | Member actions | Claims |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+| Week of | Google clicks | Impressions | CTR | Page-1 queries | Name searches | Engaged visits | From IG | From FB | From TikTok | Paying | Member actions | Claims |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ${rows
   .slice()
   .reverse()
-  .map((r) => `| ${r.week} | ${fmt(r.clicks)} | ${fmt(r.imps)} | ${r.ctr} | ${fmt(r.page1)} | ${fmt(r.engaged)} | ${fmt(r.ig)} | ${fmt(r.fb)} | ${fmt(r.tt)} | ${fmt(r.paying)} | ${fmt(r.actions)} | ${fmt(r.claims)} |`)
+  .map((r) => `| ${r.week} | ${fmt(r.clicks)} | ${fmt(r.imps)} | ${r.ctr} | ${fmt(r.page1)} | ${fmt(r.brand)} | ${fmt(r.engaged)} | ${fmt(r.ig)} | ${fmt(r.fb)} | ${fmt(r.tt)} | ${fmt(r.paying)} | ${fmt(r.actions)} | ${fmt(r.claims)} |`)
   .join("\n")}
 
 ## What each number is for
 - **Google clicks / impressions / page-1 queries:** is search growing? (goal: #1 in Lompoc)
+- **Name searches:** Google impressions for "lompoc locals"; the videos now say the name, so this should climb from ~0.
 - **From IG / FB / TikTok:** do our videos bring people to the site? Story link stickers should lift IG.
 - **Member actions:** what paying members actually get. Low numbers here are churn risk.
 - **Social video:** views/comments/shares per week from Post Bridge (pulled by the leader, Lompoc posts only, other ventures filtered out).
