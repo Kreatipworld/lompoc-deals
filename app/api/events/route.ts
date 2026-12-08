@@ -14,6 +14,16 @@ const VALID_CATEGORIES = [
   "other",
 ] as const
 
+// The submit form sends datetime-local strings with no zone ("2026-12-12T10:00"). People type Lompoc
+// time; the server runs in UTC, so `new Date(s)` used to store 10 AM as 2 AM (Dec 7 2026, the Garden
+// Shoppe's Santa days). Read zone-less strings as America/Los_Angeles.
+function parseEventDate(s: string): Date {
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?$/.test(s)) return new Date(s)
+  const asUtc = new Date(s + "Z")
+  const laWall = new Date(asUtc.toLocaleString("en-US", { timeZone: "America/Los_Angeles" }))
+  return new Date(asUtc.getTime() * 2 - laWall.getTime())
+}
+
 export async function POST(request: Request) {
   const session = await auth()
   const userId = session?.user ? parseInt(session.user.id, 10) : null
@@ -44,8 +54,8 @@ export async function POST(request: Request) {
     description: description ? String(description).trim().slice(0, 2000) : null,
     location: location ? String(location).trim().slice(0, 500) : null,
     category: cat,
-    startsAt: new Date(startsAt),
-    endsAt: endsAt && !isNaN(Date.parse(endsAt)) ? new Date(endsAt) : null,
+    startsAt: parseEventDate(startsAt),
+    endsAt: endsAt && !isNaN(Date.parse(endsAt)) ? parseEventDate(endsAt) : null,
     businessId: businessId ? Number(businessId) : null,
     submittedByUserId: userId,
     status,
