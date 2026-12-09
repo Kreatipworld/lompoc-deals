@@ -29,3 +29,8 @@ Also fixed tonight: news story #249 (parade "set for Dec 4", republished Dec 8 a
 `268319ac-daea-4e25-910b-c927920b1433` (IG Reel 106585 with cover + user_tag galedodds3; FB 106000 with thumbnail + first-comment
 link; TikTok 106584 cover frame 0), IG Story `0ac3ddcc-9d6c-433c-9652-55d885034c1d` as the cover image (video 69 s > 60 s Story cap;
 Andres adds the link sticker). Link tagged `?src=lompoc-locals-w50`. Saved to Dropbox Media/Posts via save-post.sh.
+Live: FB https://facebook.com/1898952607093480/videos/1544732727845405 + TikTok (v_pub_file~v2-1.7717173949771302925) 9:40 PM PT ·
+IG Story 17918660013602741 9:36 PM · IG Reel https://www.instagram.com/reel/Dgt2DvQuKti/ (18135681022683337) 9:50 PM PT (15 min processing).
+
+**Follow-up:** pull views/comments Monday Dec 14 for the scoreboard (w50); reply to every comment same day; compare this 9 PM
+Tuesday slot with the 6 PM norm and the Dec 1 morning news post.
