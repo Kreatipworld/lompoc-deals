@@ -146,6 +146,11 @@ export async function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/blog/our-mission-and-story" className="hover:text-foreground">
+                  {t("about")}
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="hover:text-foreground">
                   {t("contact")}
                 </Link>

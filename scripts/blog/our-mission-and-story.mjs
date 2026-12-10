@@ -2,8 +2,12 @@
 // businesses, the Monday edition (not Saturday), today's numbers, no owner name, one positioning line.
 // Stays a DRAFT until Andres says publish: PUBLISH=1 node --env-file=.env.local scripts/blog/our-mission-and-story.mjs
 import { neon } from "@neondatabase/serverless"
+import { put } from "@vercel/blob"
+import { readFileSync } from "node:fs"
 const sql = neon(process.env.DATABASE_URL)
 const SLUG = "our-mission-and-story"
+// Cover: our own Ryon Park festival aerial (the /locals hero) with the positioning line, rendered Dec 9 2026.
+const COVER = "content/blog/covers/our-mission-and-story.jpg"
 
 const content = `<p>If you have lived in Lompoc for any amount of time, you know the feeling. The market came and went last weekend and you heard about it on Monday. A rocket lit up the sky over the valley and you caught the tail end from the driveway, wishing you had known to look up ten minutes earlier. A shop on H Street ran its best deal of the year and the only people who knew were the ones who happened to walk past the window.</p>
 
@@ -93,9 +97,10 @@ const row = {
 }
 const tags = ["mission", "lompoc", "community", "about us"]
 const publish = process.env.PUBLISH === "1"
-const [existing] = await sql`select id from blog_posts where slug = ${SLUG}`
+const [existing] = await sql`select id, image_url from blog_posts where slug = ${SLUG}`
 if (!existing) throw new Error("post 97 not found")
+const imageUrl = existing.image_url ?? (await put(`blog/${SLUG}-cover.jpg`, readFileSync(COVER), { access: "public", contentType: "image/jpeg", addRandomSuffix: true })).url
 await sql`update blog_posts set title=${row.title}, excerpt=${row.excerpt}, content=${content}, title_es=${row.titleEs}, excerpt_es=${row.excerptEs},
-  content_es=${contentEs}, meta_description=${row.meta}, meta_description_es=${row.metaEs}, tags=${JSON.stringify(tags)}::jsonb, author_name='Lompoc Locals Team',
+  content_es=${contentEs}, image_url=${imageUrl}, meta_description=${row.meta}, meta_description_es=${row.metaEs}, tags=${JSON.stringify(tags)}::jsonb, author_name='Lompoc Locals Team',
   status=${publish ? "published" : "draft"}, published_at=${publish ? new Date() : null}, updated_at=now() where id=${existing.id}`
-console.log("updated", existing.id, publish ? "PUBLISHED" : "draft (waiting for Andres)")
+console.log("updated", existing.id, imageUrl, publish ? "PUBLISHED" : "draft (waiting for Andres)")

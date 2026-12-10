@@ -83,7 +83,8 @@
     "thingsToDo": "Things to do",
     "reportBug": "Report a bug",
     "officialPartners": "Official Partners",
-    "lompocEvents": "Lompoc events"
+    "lompocEvents": "Lompoc events",
+    "about": "About"
   },
   "home": {
     "metaTitle": "All of Lompoc, in One Place: Businesses, Deals & Events",
@@ -3240,7 +3241,8 @@
       "local-news": "Local News",
       "outdoor-adventures": "Outdoor Adventures",
       "things-to-do": "Things to Do",
-      "wine-country": "Wine Country"
+      "wine-country": "Wine Country",
+      "our-story": "Our story"
     },
     "events": {
       "launchTitle": "Rocket Launch: {rocket} — {mission}",

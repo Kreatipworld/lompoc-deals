@@ -8,6 +8,8 @@ import { SafeImage } from "@/components/safe-image"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { pageAlternates } from "@/lib/seo"
 
+export const revalidate = 3600 // the index is otherwise frozen at build time; new posts must show within the hour
+
 const siteUrl = process.env.AUTH_URL ?? "http://localhost:3000"
 const PAGE_SIZE = 12
 
