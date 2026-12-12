@@ -506,9 +506,9 @@ export const FIND_TERMS: FindTerm[] = [
     noun: { en: "bakeries and cafés", es: "panaderías y cafés" },
   },
   {
-    slug: "friday-dinner-route",
-    query: "friday dinner",
-    aliases: ["dinner lompoc", "dinner route", "friday dinner route", "where to eat dinner lompoc", "ruta de la cena"],
+    slug: "weekend-dinner-route",
+    query: "weekend dinner",
+    aliases: ["dinner lompoc", "dinner route", "friday dinner", "friday dinner route", "saturday dinner", "weekend dinner route", "where to eat dinner lompoc", "ruta de la cena"],
     kind: "businesses",
     category: "food-drink",
     include: ["eddies-grill", "taqueria-don-tacho", "dong-hae-sushi", "glazes-smokehouse-bbq", "la-botte-italian-restaurant", "happy-mediterranean"],
@@ -517,12 +517,31 @@ export const FIND_TERMS: FindTerm[] = [
       stops: ["eddies-grill", "taqueria-don-tacho", "dong-hae-sushi", "glazes-smokehouse-bbq", "la-botte-italian-restaurant", "happy-mediterranean"],
       question: { en: "Where are you eating tonight?", es: "¿Dónde vas a cenar hoy?" },
     },
-    title: { en: "Friday Dinner Route in Lompoc", es: "Ruta de la Cena del Viernes en Lompoc" },
+    title: { en: "Weekend Dinner Route in Lompoc", es: "Ruta de la Cena del Fin de Semana en Lompoc" },
     intro: {
       en: "Six dinners, six kitchens, one drive down H Street and across Ocean Avenue: burgers, tacos, sushi, smoked BBQ, Italian and Mediterranean. Each stop below shows today's hours straight from its listing, so you know who is open before you go.",
       es: "Seis cenas, seis cocinas, un recorrido por la calle H y la avenida Ocean: hamburguesas, tacos, sushi, barbacoa ahumada, comida italiana y mediterránea. Cada parada muestra el horario de hoy directo de su página, para que sepas quién está abierto antes de salir.",
     },
     noun: { en: "restaurants", es: "restaurantes" },
+  },
+  {
+    slug: "weekend-shopping-route",
+    query: "weekend shopping",
+    aliases: ["shopping route", "weekend shopping route", "christmas shopping lompoc", "holiday shopping lompoc", "gift shops lompoc", "where to shop lompoc", "ruta de compras"],
+    kind: "businesses",
+    category: "retail",
+    include: ["vargas-jewelers-trophies-awards", "sweet-baking-co", "rdl-clothing", "the-garden-shoppe", "central-coast-collectibles", "jupiter-s-spark-collection"],
+    exclusive: true,
+    route: {
+      stops: ["vargas-jewelers-trophies-awards", "sweet-baking-co", "rdl-clothing", "the-garden-shoppe", "central-coast-collectibles", "jupiter-s-spark-collection"],
+      question: { en: "Where are you shopping this weekend?", es: "¿Dónde vas de compras este fin de semana?" },
+    },
+    title: { en: "Weekend Shopping Route in Lompoc", es: "Ruta de Compras del Fin de Semana en Lompoc" },
+    intro: {
+      en: "Six local shops on one walkable stretch of H Street and Ocean Avenue: fine jewelry, cookies and cupcakes, custom streetwear, local makers and antiques, trading cards and games, and vintage clothing. Each stop below shows today's hours straight from its listing, so you know who is open before you head out.",
+      es: "Seis tiendas locales en un tramo caminable de la calle H y la avenida Ocean: joyería fina, galletas y cupcakes, ropa urbana personalizada, artesanos locales y antigüedades, cartas coleccionables y juegos, y ropa vintage. Cada parada muestra el horario de hoy directo de su página, para que sepas quién está abierto antes de salir.",
+    },
+    noun: { en: "shops", es: "tiendas" },
   },
 ]
 
