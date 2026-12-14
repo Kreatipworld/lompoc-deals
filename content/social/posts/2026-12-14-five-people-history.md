@@ -12,6 +12,8 @@ this week at the end" → 10:00 "Change the format", "add Maressa and Arthur", "
 5. 1910 · Mary Ryon: farmed here with Harry N. Ryon from 1874; will left 7.5 acres as Ryon Memorial Park (city received 1910); 22.5 acres today.
 Left out: Gen. Vandenberg (never lived here), W.C. Fields (visited only).
 
+**10:32 AM change (Andres: 'I want illustrations', 'Not aerial shot', 'That's just for the route', 'Is there any real pictures of them, just so we are real'):** the satellite flights are for Route videos only. Chapters now run on 6 engraved-style scene illustrations + 5 portraits (GPT Image, one style: 19th-century copperplate etching, sepia ink on aged paper), all upscaled to 4K (Bytedance). Every portrait is labeled ARTIST'S IMPRESSION on the chapter card; Burpee's chapter uses the real photograph c. 1900 (en.wikipedia File:W_a_burpee_lg.jpg, PD-US) labeled PHOTOGRAPH, C. 1900. No photo or authenticated portrait exists for Payeras or Pacomio; none verified online for Broughton or Mary Ryon.
+
 **Concept (new, not repeated):** History Channel documentary. Letterbox bars (gold rule, "THE PEOPLE WHO MADE LOMPOC"), dark warm grade
 + grain + horizon haze, drone-style flights = CSS 3D rotateX 38–54° + dolly over 3×3 Mapbox satellite-v9 grids (mission z16, Old Town
 z17, west fields z15, Ryon Park z17), black chapter cards with the year in Playfair 330px, lower-third name + role + one fact + place,
@@ -20,7 +22,7 @@ Arthur A. Wise, Inc. (biz 676), then the purple end card with the positioning li
 Cover = frame 0: valley satellite, "5 people who made Lompoc", the five years. No portraits (none we own). Fonts Playfair Display + Plus Jakarta.
 
 **Voice/music:** Holden (3c9d6053…), take.txt 128 words, 66.96 s raw → atempo 1.08 per line; 60 s sonilo "epic documentary" bed looped
-+ ducked under the voice. Credits: Voiceover 2.70 + Text to Music 3.75 = **6.45** (quoted ~8), balance 729.21.
++ ducked under the voice. Credits: Voiceover 2.70 + Text to Music 3.75 + 11 illustrations (GPT Image, 1 each) 11 + 11 upscales (2 each) 22 = **39.45**; balance after voice/bed 729.21 (final balance in the Orchestra note). Higgsfield credits are a standing yes since Dec 14.
 Transcript check (whisper): all names read right; "Ryon" = "RYE-on" as locals say it.
 
 **Build:** `content/social/video/out/history-five-dec14-v2/` (build.py, index.tmpl.html, split.py with a fixed first-word list because
