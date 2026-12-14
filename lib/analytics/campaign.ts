@@ -47,8 +47,11 @@ const clean = (v: string | null): string | undefined => {
  * click that carries one is unambiguously paid even when the utm tags got lost in a redirect.
  */
 export function campaignFromParams(params: URLSearchParams, now = new Date()): Campaign | null {
+  // `src` is the short alias every social caption carries (?src=lompoc-locals-w50, growth engine Nov 17 2026);
+  // until Dec 14 only utm_source was read, so a week of tagged links counted as untagged traffic.
   const src =
     clean(params.get("utm_source")) ??
+    clean(params.get("src")) ??
     (params.get("gclid") ? "google" : params.get("fbclid") ? "facebook" : undefined)
   const med = clean(params.get("utm_medium"))
   const cmp = clean(params.get("utm_campaign"))

@@ -13,6 +13,8 @@ function main() {
   // Ordinary traffic writes nothing — no cookie on every organic pageview.
   assert.equal(campaignFromParams(params(""), at), null)
   assert.equal(campaignFromParams(params("q=tacos&page=2"), at), null)
+  // short alias used in every social caption (?src=lompoc-locals-w50)
+  assert.equal(campaignFromParams(params("src=lompoc-locals-w50"), at)?.src, "lompoc-locals-w50")
 
   const c = campaignFromParams(
     params("utm_source=Instagram&utm_medium=social&utm_campaign=Highlight-Of-Week&utm_content=vargas"),
