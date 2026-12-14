@@ -29,7 +29,15 @@ Transcript check (whisper): all names read right; "Ryon" = "RYE-on" as locals sa
 respelled names don't match whisper, render.mjs 2× = 2,185 frames, mux.sh). v1 (archive cards, Maeve script) kept in `history-five-dec14/`
 (not voiced). Timeline 72.83 s: intro 4.2, chapters at 4.2 / 14.9 / 25.8 / 37.2 / 47.2, members 58.4, end card 65.7.
 
-**Status:** rendering (started 10:32 AM PT). Then mux → volumedetect + whisper on preview.mp4 → preview to Andres → his "post it" →
+**Posted Dec 14 12:01 PM PT on Andres's "Post" / "It" (12:01), after his 👌 was confirmed as a go.** Post Bridge 746f458e; all three succeeded 12:05 PM:
+- IG Reel https://www.instagram.com/reel/Dg8RPFZBWqe/ (18121765757013648; user tags livelovedanceproductions, dr._maressa_realtor_, arthurwise1; AI-info label on)
+- FB https://facebook.com/1898952607093480/videos/2514399486033869 (first-comment link to Live & Love's page, ?src=lompoc-locals-w51)
+- TikTok https://www.tiktok.com/@lompoclocals (v_pub_file~v2-1.7719253029438736398; AIGC label on)
+- IG Story a0ec9ee8 (cover image, 18039676271854713); Andres adds the link sticker.
+Saved to Dropbox Media/Posts/2026-12-14 5 people who made Lompoc (History Channel cut). Cover fix before posting: the big 5 sat on the title ("The entrance has the number over the letters"); intro moved up, frames 0-130 re-rendered.
+Final media ids (exact sizes): video 785f9bf9-5023-4a89-9946-ffffb5993a95, cover 42a9fa86-c74a-4369-8226-1eae58bb5871.
+
+**Status (superseded):** rendering (started 10:32 AM PT). Then mux → volumedetect + whisper on preview.mp4 → preview to Andres → his "post it" →
 Post Bridge IG Reel (tag @livelovedanceproductions, @maressatherealtor if tags allowed) + FB (first-comment link) + TikTok + IG Story (cover image,
 over 60 s) → save-post.sh.
 
