@@ -1,0 +1,34 @@
+# 5 people who made Lompoc · History Channel version (built Mon Dec 14 2026)
+
+**Ask (Andres, Dec 14 9:48 AM PT):** "Today 5 important history Lompoc people be very accurate" + "adding the new paying member for
+this week at the end" → 10:00 "Change the format", "add Maressa and Arthur", "Members", "History Channel version", "Amazing drone",
+"For people" → 10:02 "Run it". Credits became a standing yes at 10:20 (Joda relay: "allow them").
+
+**The five (two sources each, details in `content/social/video/out/history-five-dec14-v2/notes.txt`):**
+1. 1813 · Father Mariano Payeras (1769–1823): after the Dec 1812 earthquake moved Mission La Purísima to its present site (Apr 23 1813); Father-President of the missions from 1815.
+2. 1824 · Pacomio (José Pacomio Poqui, b. c. 1794): baptized at La Purísima 1803, carpenter; led ~400 Chumash at the mission in the 1824 revolt; Monterey police commissioner 1836. Death year disputed (1840/1844) so not stated.
+3. 1874 · William Wallace Broughton: Santa Cruz newspaperman; led the temperance colony (Lompoc Land Company, Aug 1874); first Lompoc Record Apr 10 1875.
+4. 1909 · W. Atlee Burpee (1858–1915): 40 acres bought 1908, Floradale Farm 1909 (sweet peas), start of the seed fields / Valley of Flowers.
+5. 1910 · Mary Ryon: farmed here with Harry N. Ryon from 1874; will left 7.5 acres as Ryon Memorial Park (city received 1910); 22.5 acres today.
+Left out: Gen. Vandenberg (never lived here), W.C. Fields (visited only).
+
+**Concept (new, not repeated):** History Channel documentary. Letterbox bars (gold rule, "THE PEOPLE WHO MADE LOMPOC"), dark warm grade
++ grain + horizon haze, drone-style flights = CSS 3D rotateX 38–54° + dolly over 3×3 Mapbox satellite-v9 grids (mission z16, Old Town
+z17, west fields z15, Ryon Park z17), black chapter cards with the year in Playfair 330px, lower-third name + role + one fact + place,
+then "The people building it now": Live & Love Dance Productions (NEW THIS WEEK, biz 694), Maressa the Realtor (biz 675, Plus),
+Arthur A. Wise, Inc. (biz 676), then the purple end card with the positioning line and the credits (Mapbox/OSM/Maxar + sources).
+Cover = frame 0: valley satellite, "5 people who made Lompoc", the five years. No portraits (none we own). Fonts Playfair Display + Plus Jakarta.
+
+**Voice/music:** Holden (3c9d6053…), take.txt 128 words, 66.96 s raw → atempo 1.08 per line; 60 s sonilo "epic documentary" bed looped
++ ducked under the voice. Credits: Voiceover 2.70 + Text to Music 3.75 = **6.45** (quoted ~8), balance 729.21.
+Transcript check (whisper): all names read right; "Ryon" = "RYE-on" as locals say it.
+
+**Build:** `content/social/video/out/history-five-dec14-v2/` (build.py, index.tmpl.html, split.py with a fixed first-word list because
+respelled names don't match whisper, render.mjs 2× = 2,185 frames, mux.sh). v1 (archive cards, Maeve script) kept in `history-five-dec14/`
+(not voiced). Timeline 72.83 s: intro 4.2, chapters at 4.2 / 14.9 / 25.8 / 37.2 / 47.2, members 58.4, end card 65.7.
+
+**Status:** rendering (started 10:32 AM PT). Then mux → volumedetect + whisper on preview.mp4 → preview to Andres → his "post it" →
+Post Bridge IG Reel (tag @livelovedanceproductions, @maressatherealtor if tags allowed) + FB (first-comment link) + TikTok + IG Story (cover image,
+over 60 s) → save-post.sh.
+
+**Caption:** `content/social/video/out/history-five-dec14-v2/caption.txt` (links lompoclocals.com/biz/live-love-dance-productions?src=lompoc-locals-w51).
