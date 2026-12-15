@@ -16,5 +16,10 @@ Maeve (5 short lines, atempo 1.1), new 30 s acoustic adventure bed, 4K 27.6 s. C
 
 **V2 (Andres 11:27 AM PT: 'Curated. Nice info, better animations and production'):** continuous wide→hills dive with blur-ramped crossfade + live coordinates, pin drop with ripple rings, clip-path reveals, trail names flipping in, zoom-blur whips, '7' stamp with shock ring + flash, 3D tilt-in poster card with shine, end-card pulse; SFX track (4 whooshes, 2 pops, wind+birds ambience, Epidemic Sound via Higgsfield). v1 kept in raw/v1/. Details + gotchas: notes.txt.
 
-**Status:** v2 rendering; preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+**V3 (Andres 3:17 PM PT: 'Can we be more creative'):** new concept, "Lompoc's new backyard" — a real 3D drone flight over the true terrain
+(Mapbox Terrain-RGB elevation + satellite, three.js in headless Chromium): moonlit pre-dawn over town → sunrise sweeps the real relief → trailhead beacon +
+the OSM-mapped Bodger Trail draws itself → high drift with date / 4+ miles / 7 names → the host's poster stands up at the trailhead → golden sign-off.
+New script (Maeve, natural pace), new cinematic sunrise bed, 4 Epidemic SFX. Build: `v3/` (fetch.py, build.py, index.tmpl.html, render.mjs ×3 workers, notes.txt).
+
+**Status:** v3 rendering (v2 kept as fallback); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
