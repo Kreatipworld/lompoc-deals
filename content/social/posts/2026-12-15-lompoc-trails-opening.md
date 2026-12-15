@@ -1,0 +1,20 @@
+# Lompoc Trails grand opening · event promo (built Tue Dec 15 2026)
+
+**Ask (Andres, Dec 15 10:52 AM PT):** host flyer photo + Supervisor Hartmann's IG text → "Content" / "For a video".
+
+**Facts (two sources each, details in `content/social/video/out/trails-opening-dec15/notes.txt`):** ribbon cutting Sat Dec 19 2026 10 AM, Lompoc Trails
+parking lot (base of Bodger Trail, top of South Z St); expanded Bodger Trail network, 4+ miles of new hiking and biking trails (Hartmann IG + lompochikeandbike.com);
+seven years of volunteer work (Dave Baker, Lompoc Trails committee, Noozhawk Dec 14 2026); partners SB County Parks, Hartmann's office, Rotary Club of Lompoc,
+Santa Barbara Foundation, donors; free, everyone welcome. Trail names from the flyer map (names only, no lines drawn). Event row 421 live on /events (added same morning).
+
+**Concept (new):** outdoor/satellite event promo in the host's green-teal look. Frame-0 cover "4+ mi of new trails" over the tilted satellite of the hills above
+South Z St → drone-style CSS 3D flight (Mapbox satellite-v9 z16 3x3) with a pulsing trailhead pin + projected label, date lower third, 7 trail-name pills →
+wide pull-up (z15) with "7 years of volunteers" + partners → white poster card (when/where/free + the host's trail-map inset) → purple sign-off "See you on the trails."
+Maeve (5 short lines, atempo 1.1), new 30 s acoustic adventure bed, 4K 27.6 s. Credits: VO 2 takes + bed (balance before 446.11; final in the Orchestra note).
+
+**Build:** `content/social/video/out/trails-opening-dec15/` (tiles.py, build.py, index.tmpl.html, split.py, render.mjs, mux.sh, caption.txt, notes.txt).
+
+**V2 (Andres 11:27 AM PT: 'Curated. Nice info, better animations and production'):** continuous wide→hills dive with blur-ramped crossfade + live coordinates, pin drop with ripple rings, clip-path reveals, trail names flipping in, zoom-blur whips, '7' stamp with shock ring + flash, 3D tilt-in poster card with shine, end-card pulse; SFX track (4 whooshes, 2 pops, wind+birds ambience, Epidemic Sound via Higgsfield). v1 kept in raw/v1/. Details + gotchas: notes.txt.
+
+**Status:** v2 rendering; preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+(cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
