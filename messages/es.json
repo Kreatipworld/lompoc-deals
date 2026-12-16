@@ -2363,7 +2363,11 @@
     "paginationNext": "Siguiente",
     "paginationPage": "Página {page} de {total}",
     "blogCategoriesLabel": "Categorías del blog",
-    "paginationLabel": "Paginación"
+    "paginationLabel": "Paginación",
+    "subscribeTitle": "El fin de semana de Lompoc, cada lunes",
+    "subscribeBody": "Un correo por semana: qué hay en el pueblo, dónde comer, a dónde vale la pena ir. Gratis, cancela cuando quieras.",
+    "businessCta": "¿Tienes un negocio en Lompoc?",
+    "businessCtaLink": "Publícalo en Lompoc Locals →"
   },
   "submitEvent": {
     "metaTitle": "Envía un evento",

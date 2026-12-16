@@ -2363,7 +2363,11 @@
     "paginationNext": "Next",
     "paginationPage": "Page {page} of {total}",
     "blogCategoriesLabel": "Blog categories",
-    "paginationLabel": "Pagination"
+    "paginationLabel": "Pagination",
+    "subscribeTitle": "Lompoc's weekend, every Monday",
+    "subscribeBody": "One email a week: what's on around town, where to eat, somewhere worth going. Free, unsubscribe anytime.",
+    "businessCta": "Own a business in Lompoc?",
+    "businessCtaLink": "List it on Lompoc Locals →"
   },
   "submitEvent": {
     "metaTitle": "Submit an Event",

@@ -12,6 +12,7 @@ import { SafeImage } from "@/components/safe-image"
 import { newsCoverUrl } from "@/lib/news-cover"
 import { BlogRelatedLinks } from "@/components/blog-related-links"
 import { BlogBusinessSpotlight } from "@/components/blog-business-spotlight"
+import { SubscribeForm } from "@/components/subscribe-form"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { pageAlternates, seoTitle } from "@/lib/seo"
 
@@ -242,6 +243,19 @@ export default async function BlogPostPage({ params }: { params: { slug: string;
             t(count === 1 ? "activeDealSingular" : "activeDealPlural", { count })
           }
         />
+
+        {/* Lead capture: the weekly digest (locals) + a line for owners (businesses) */}
+        <div className="mt-10 rounded-2xl bg-primary p-6 text-primary-foreground sm:p-8">
+          <p className="text-lg font-bold">{t("subscribeTitle")}</p>
+          <p className="mb-4 mt-1 text-sm text-primary-foreground/85">{t("subscribeBody")}</p>
+          <SubscribeForm variant="inverted" />
+          <p className="mt-4 text-xs text-primary-foreground/80">
+            {t("businessCta")}{" "}
+            <Link href="/signup/business" className="font-semibold underline underline-offset-2">
+              {t("businessCtaLink")}
+            </Link>
+          </p>
+        </div>
 
         {/* CTA to deals */}
         <div className="mt-10 p-6 bg-accent rounded-2xl border border-primary/20 text-center">
