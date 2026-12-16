@@ -21,5 +21,10 @@ Maeve (5 short lines, atempo 1.1), new 30 s acoustic adventure bed, 4K 27.6 s. C
 the OSM-mapped Bodger Trail draws itself → high drift with date / 4+ miles / 7 names → the host's poster stands up at the trailhead → golden sign-off.
 New script (Maeve, natural pace), new cinematic sunrise bed, 4 Epidemic SFX. Build: `v3/` (fetch.py, build.py, index.tmpl.html, render.mjs ×3 workers, notes.txt).
 
-**Status:** v3 rendered + sound checked, preview sent Dec 15 4:22 PM PT (credits v3 11.4, balance 430.43; v2 kept as fallback); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+**V4 (Andres 4:24 PM PT: 'I don't like the drone aspect only' / 'and the sounds of it'):** mixed looks: real topographic contour opener → one 3D sunrise shot with the
+trail → "The climb" (real elevation profile of the mapped Bodger section, +427 ft) with date / 4+ miles / names → the official poster as a tilted card → golden 3D sign-off.
+Drone pass-by SFX replaced with a clean cinematic whoosh. Build: `v4/`.
+
+**Status:** v4 rendering (v3/v2 kept as fallbacks); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+(cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
