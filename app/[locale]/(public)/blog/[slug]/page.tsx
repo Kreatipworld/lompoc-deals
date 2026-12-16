@@ -16,6 +16,10 @@ import { SubscribeForm } from "@/components/subscribe-form"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import { pageAlternates, seoTitle } from "@/lib/seo"
 
+// A post rendered once was otherwise frozen until the next deploy: DB edits (SEO passes,
+// corrections, new FAQ blocks) must show within minutes, not after a build.
+export const revalidate = 300
+
 const siteUrl = process.env.AUTH_URL ?? "http://localhost:3000"
 
 export async function generateMetadata({
