@@ -1,0 +1,922 @@
+{
+ "updated": "2026-12-16",
+ "rules": [
+  "Members appear only at the end as the payoff, never inside the facts.",
+  "No alcohol promotion: temperance and diatomite stories are told as history; no bars, wine or liquor stores as payoffs.",
+  "'needs check' facts are not used on screen until a second strong source or the Lompoc Valley Historical Society confirms them.",
+  "Original wording only; credit sources in the blog twin; public-domain government photos only, illustrations marked artist's impression.",
+  "Scope: Lompoc, Vandenberg and the valley (93436/37/38)."
+ ],
+ "facts": [
+  {
+   "id": "name-origin",
+   "topic": "Chumash & the name",
+   "fact": "The name Lompoc comes from a Purisimeño Chumash word; the most cited meaning is 'lagoon' or 'stagnant waters', after the lagoon at the river mouth.",
+   "date_or_number": "Applegate, Chumash Placenames (1974)",
+   "sources": [
+    "https://cityoflompoc.com/community/history-of-lompoc",
+    "https://en.wikipedia.org/wiki/Lompoc,_California"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Open on the river-mouth lagoon at Surf from above: 'Before it was a town, it was a word.' Note meanings differ; say 'most often translated as'."
+  },
+  {
+   "id": "chumash-xalam",
+   "topic": "Chumash & the name",
+   "fact": "Jalama takes its name from the Purisimeño Chumash village Xalam; the coastal village Shilimaqshtush stood on the bluff at the creek mouth, and its people were taken to the mission from 1787.",
+   "date_or_number": "1787",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jalama_Beach_County_Park",
+    "https://songsofthewilderness.com/2013/09/29/trail-quest-seasons-of-jalama/"
+   ],
+   "confidence": "needs check",
+   "video_angle": "3D flight down Jalama Creek to the bluff: the village under the campground."
+  },
+  {
+   "id": "western-gate",
+   "topic": "Chumash & the name",
+   "fact": "Point Conception, just south of Jalama, is sacred to the Chumash as the 'Western Gate', where souls leave for the afterlife; a 1978-79 occupation helped stop a planned LNG plant there.",
+   "date_or_number": "1978-1979",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jalama_Beach_County_Park",
+    "https://www.edhat.com/news/nature-conservancy-purchases-cojo-jalama-ranch"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Slow sunset flight to the point; respectful tone, no drone-style hype. Consult Santa Ynez Chumash materials before publishing."
+  },
+  {
+   "id": "mural-chumash",
+   "topic": "Chumash & the name",
+   "fact": "The Lompoc Mural Society's first 'Mural in a Day' (1991) was a 12x48-foot history of the Chumash in the Lompoc Valley.",
+   "date_or_number": "1991",
+   "sources": [
+    "https://www.lompocmurals.com/?p=34"
+   ],
+   "confidence": "verified",
+   "video_angle": "Tie-in for the Chumash and murals stories."
+  },
+  {
+   "id": "mission-founding",
+   "topic": "La Purísima",
+   "fact": "Mission La Purísima Concepción was founded on December 8, 1787, by Father Fermín de Lasuén, the 11th of California's 21 missions.",
+   "date_or_number": "Dec 8, 1787",
+   "sources": [
+    "https://ohp.parks.ca.gov/ListedResources/Detail/340",
+    "https://www.nps.gov/nr/travel/ca/ca21.htm"
+   ],
+   "confidence": "verified",
+   "video_angle": "Countdown card '11 of 21'."
+  },
+  {
+   "id": "mission-first-site",
+   "topic": "La Purísima",
+   "fact": "The first mission stood inside today's Lompoc, at the south end of town near F Street and Locust Avenue; its ruins are a separate state historic landmark.",
+   "date_or_number": "1787-1812",
+   "sources": [
+    "https://ohp.parks.ca.gov/ListedResources/Detail/928"
+   ],
+   "confidence": "verified",
+   "video_angle": "'There's a mission ruin inside town most people drive past.' 3D pin on the old site."
+  },
+  {
+   "id": "mission-quake",
+   "topic": "La Purísima",
+   "fact": "A major earthquake on December 21, 1812, followed by heavy rains and flooding, wrecked the first mission.",
+   "date_or_number": "Dec 21, 1812 (some sources Dec 8 or 12)",
+   "sources": [
+    "https://www.parks.ca.gov/?page_id=24893",
+    "https://en.wikipedia.org/wiki/La_Pur%C3%ADsima_Mission"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Shake-cut transition; say 'December 1812' to stay safe on the day."
+  },
+  {
+   "id": "mission-move",
+   "topic": "La Purísima",
+   "fact": "In 1813 Father Mariano Payeras moved the mission about four miles northeast across the river, to La Cañada de los Berros, where it stands today.",
+   "date_or_number": "1813",
+   "sources": [
+    "https://www.parks.ca.gov/?page_id=24893",
+    "https://www.nps.gov/nr/travel/ca/ca21.htm"
+   ],
+   "confidence": "verified",
+   "video_angle": "3D line drawn between the two sites (already in 5 People; go deeper)."
+  },
+  {
+   "id": "mission-ccc",
+   "topic": "La Purísima",
+   "fact": "The Civilian Conservation Corps rebuilt the ruined mission between 1934 and 1941, the largest restoration of any California mission, using original methods like hand-made adobe and tiles.",
+   "date_or_number": "1934-1941",
+   "sources": [
+    "https://oac.cdlib.org/findaid/ark:/13030/kt5779p6mw/admin/",
+    "https://www.parks.ca.gov/?page_id=24893"
+   ],
+   "confidence": "two sources",
+   "video_angle": "'Rebuilt by hand during the Depression': archive-style split screen ruin vs today (own footage today; public-domain NPS/LOC photos only)."
+  },
+  {
+   "id": "mission-park",
+   "topic": "La Purísima",
+   "fact": "La Purísima Mission State Historic Park is called the most completely restored mission in California and covers about 2,000 acres with miles of trails.",
+   "date_or_number": "State park; NRHP listed",
+   "sources": [
+    "https://www.parks.ca.gov/?page_id=24893"
+   ],
+   "confidence": "verified",
+   "video_angle": "'The most complete mission in California is 4 miles from your house.'"
+  },
+  {
+   "id": "founding-1874",
+   "topic": "Founding",
+   "fact": "The Lompoc Valley Land Company, tied to the California Immigrant Union, bought the old ranchos and laid out the town of Lompoc in 1874.",
+   "date_or_number": "1874",
+   "sources": [
+    "https://cityoflompoc.com/community/history-of-lompoc",
+    "https://www.independent.com/2016/08/03/founding-lompoc/"
+   ],
+   "confidence": "verified",
+   "video_angle": "Grid of the 1874 town plan drawn over today's streets."
+  },
+  {
+   "id": "temperance-colony",
+   "topic": "Founding",
+   "fact": "Lompoc was founded as a temperance colony: land deeds barred the making or selling of liquor in town.",
+   "date_or_number": "1874",
+   "sources": [
+    "https://www.independent.com/2016/08/03/founding-lompoc/",
+    "https://cityoflompoc.com/community/history-of-lompoc"
+   ],
+   "confidence": "two sources",
+   "video_angle": "History only. Hook: 'Lompoc was built as a town with one rule.' No alcohol promotion."
+  },
+  {
+   "id": "drugstore-raid-1875",
+   "topic": "Founding",
+   "fact": "In August 1875 a group of local women raided a drugstore said to be secretly selling liquor and smashed its stock.",
+   "date_or_number": "Aug 1875",
+   "sources": [
+    "https://oldmentalkinhistory.com/2021/07/09/lompoc-fought-demon-rum-and-lost-by-merle-blasjo",
+    "https://www.independent.com/2016/08/03/founding-lompoc/"
+   ],
+   "confidence": "needs check",
+   "video_angle": "Engraved-illustration scene marked artist's impression. Verify with Lompoc Valley Historical Society before use."
+  },
+  {
+   "id": "saloon-rope-1883",
+   "topic": "Founding",
+   "fact": "Town accounts tell of residents in the 1880s trying to pull a liquor-selling building off its foundation with ropes; dates (1883 vs 1885) and details differ between tellings.",
+   "date_or_number": "1883 or 1885",
+   "sources": [
+    "https://oldmentalkinhistory.com/2021/07/09/lompoc-fought-demon-rum-and-lost-by-merle-blasjo",
+    "https://www.independent.com/2018/01/20/lompoc-overturns-prohibition-again/"
+   ],
+   "confidence": "needs check",
+   "video_angle": "Tell it as 'the story the town still tells'; never as a dated fact until the Historical Society confirms."
+  },
+  {
+   "id": "incorporated-1888",
+   "topic": "Founding",
+   "fact": "The City of Lompoc incorporated on August 13, 1888.",
+   "date_or_number": "Aug 13, 1888",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lompoc,_California",
+    "https://cityoflompoc.com/community/history-of-lompoc"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Birthday hook every Aug 13."
+  },
+  {
+   "id": "bank-dick",
+   "topic": "Founding",
+   "fact": "W.C. Fields set his 1940 comedy 'The Bank Dick' in Lompoc, mispronouncing it 'Lom-poke' and playing a town drunk; residents objected to how the town was shown.",
+   "date_or_number": "1940",
+   "sources": [
+    "https://www.tcm.com/articles/87368/the-bank-dick",
+    "https://en.wikipedia.org/wiki/The_Bank_Dick"
+   ],
+   "confidence": "two sources",
+   "video_angle": "'Hollywood got our name wrong in 1940.' Pronunciation hook (LOM-poke is right, the joke was the tone). No film clips: title-card text only."
+  },
+  {
+   "id": "burpee-1909",
+   "topic": "Flowers & seeds",
+   "fact": "W. Atlee Burpee started Floradale Farms in Lompoc in 1909 to grow and test sweet peas.",
+   "date_or_number": "1909",
+   "sources": [
+    "https://www.santamariasun.com/news-2/seeds-of-hope-14787247/",
+    "https://www.burpee.com/company-history"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Sweet pea macro to 3D valley pull-out."
+  },
+  {
+   "id": "bodger-1920",
+   "topic": "Flowers & seeds",
+   "fact": "Bodger Seeds came to Lompoc in 1920 and was the valley's last big flower-seed company before closing its Lompoc operation.",
+   "date_or_number": "1920",
+   "sources": [
+    "https://www.santamariasun.com/news-2/seeds-of-hope-14787247/",
+    "https://pacifichorticulture.org/articles/sweet-peas-in-california-a-fragrant-but-fading-memory/"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Trails tie-in: Bodger name on the trail network."
+  },
+  {
+   "id": "world-seed-share",
+   "topic": "Flowers & seeds",
+   "fact": "At its peak the Lompoc Valley grew a large share of the world's flower seed; figures quoted range from half to 90 percent.",
+   "date_or_number": "peak mid-1900s",
+   "sources": [
+    "https://www.santamariasun.com/news-2/seeds-of-hope-14787247/"
+   ],
+   "confidence": "needs check",
+   "video_angle": "Say 'a huge share of the world's flower seed'; never a single percentage on screen."
+  },
+  {
+   "id": "sweet-pea-today",
+   "topic": "Flowers & seeds",
+   "fact": "Sweet pea seed is still grown in the lower valley; one ranch grows about 40 varieties on 60 acres.",
+   "date_or_number": "recent",
+   "sources": [
+    "https://www.santamariasun.com/news-2/seeds-of-hope-14787247/"
+   ],
+   "confidence": "needs check",
+   "video_angle": "'Still growing' closer. Check current status before use."
+  },
+  {
+   "id": "flower-festival",
+   "topic": "Flowers & seeds",
+   "fact": "The Lompoc Valley Flower Festival grew from a 1922 women's club flower show and became an annual festival in 1952; its parade floats must be built from flowers or natural materials.",
+   "date_or_number": "1922 / 1952; 73rd in June 2026",
+   "sources": [
+    "https://www.santamariasun.com/?p=17958",
+    "https://en.wikipedia.org/wiki/Lompoc_Valley_Flower_Festival",
+    "https://ksby.com/lompoc-valley/lompoc-valley-flower-festival-marks-73rd-year-with-america-in-bloom-250-years-celebration"
+   ],
+   "confidence": "two sources",
+   "video_angle": "June evergreen: 'Every float is made of flowers.'"
+  },
+  {
+   "id": "arts-flowers",
+   "topic": "Flowers & seeds",
+   "fact": "Lompoc calls itself the 'City of Arts and Flowers', after its murals and its flower-seed fields.",
+   "date_or_number": "city motto",
+   "sources": [
+    "https://cityoflompoc.com/community/history-of-lompoc"
+   ],
+   "confidence": "needs check",
+   "video_angle": "Series title card candidate."
+  },
+  {
+   "id": "diatomite-largest",
+   "topic": "Diatomite",
+   "fact": "The marine diatomite deposit south of Lompoc is described by the USGS as the world's largest producing diatomite district.",
+   "date_or_number": "USGS",
+   "sources": [
+    "https://webarchive.library.unt.edu/eot2008/20081006035304/http:/pubs.usgs.gov/bul/b2209-e/b2209e.pdf",
+    "https://thediggings.com/commodities/diatomite"
+   ],
+   "confidence": "two sources",
+   "video_angle": "3D flight over the white hills of Miguelito Canyon: 'the hills are made of fossils'."
+  },
+  {
+   "id": "diatomite-what",
+   "topic": "Diatomite",
+   "fact": "Diatomite is made of the fossil shells of microscopic algae called diatoms, laid down in an ancient sea.",
+   "date_or_number": "geology",
+   "sources": [
+    "https://ebsco.com/research-starters/earth-and-atmospheric-sciences/diatomite"
+   ],
+   "confidence": "verified",
+   "video_angle": "Macro zoom from hill to microscope (own animation)."
+  },
+  {
+   "id": "diatomite-mine-1893",
+   "topic": "Diatomite",
+   "fact": "Mining in the Lompoc hills began in the 1890s; the quarries passed from Celite to Johns-Manville, then World Minerals, and Imerys held them by the 2000s.",
+   "date_or_number": "1893 onward",
+   "sources": [
+    "https://zh.mindat.org/loc-92130.html",
+    "https://search.library.wisc.edu/digital/AEEHB2IT65SPOS8F/text/A7WWL6FYEMD2549E"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Timeline of owners. Confirm today's owner/operator before publishing."
+  },
+  {
+   "id": "diatomite-uses",
+   "topic": "Diatomite",
+   "fact": "Diatomite is used mainly as a filter aid (water, food and drinks), plus in fillers, absorbents and insulation.",
+   "date_or_number": "uses",
+   "sources": [
+    "https://ebsco.com/research-starters/earth-and-atmospheric-sciences/diatomite"
+   ],
+   "confidence": "verified",
+   "video_angle": "'Lompoc is in your pool filter and your kitchen.' Skip beer/wine filtering mention (no alcohol)."
+  },
+  {
+   "id": "camp-cooke-1941",
+   "topic": "Vandenberg",
+   "fact": "Vandenberg began as Camp Cooke, an Army training post opened in 1941 for armored and infantry divisions.",
+   "date_or_number": "1941",
+   "sources": [
+    "https://www.vandenberg.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/736798/vandenberg-space-force-base/"
+   ],
+   "confidence": "verified",
+   "video_angle": "Tanks-to-rockets arc."
+  },
+  {
+   "id": "camp-cooke-pow",
+   "topic": "Vandenberg",
+   "fact": "Camp Cooke held German and Italian prisoners of war during World War II.",
+   "date_or_number": "1940s",
+   "sources": [
+    "https://militarymuseum.org/VandenbergAFB.html"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Little-known history beat."
+  },
+  {
+   "id": "vandenberg-name-1958",
+   "topic": "Vandenberg",
+   "fact": "The base became Cooke Air Force Base in 1957 and was renamed Vandenberg Air Force Base on October 4, 1958, after Gen. Hoyt S. Vandenberg.",
+   "date_or_number": "Oct 4, 1958",
+   "sources": [
+    "https://www.vandenberg.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/736798/vandenberg-space-force-base/"
+   ],
+   "confidence": "verified",
+   "video_angle": "Name card."
+  },
+  {
+   "id": "first-launch-1958",
+   "topic": "Vandenberg",
+   "fact": "The first ballistic missile launch from Vandenberg was a Thor, nicknamed 'Tune Up', fired by an Air Force crew from Complex 75-1 on December 16, 1958.",
+   "date_or_number": "Dec 16, 1958",
+   "sources": [
+    "https://www.afnwc.af.mil/News/Article/1997642/dec-16-marks-60th-anniversary-of-vandenbergs-first-nuclear-capable-ballistic-mi/",
+    "https://www.vandenberg.spaceforce.mil/News/Features/Display/Article/737284/launch-legacy-58-years-of-liftoff"
+   ],
+   "confidence": "verified",
+   "video_angle": "Anniversary evergreen every Dec 16. 3D pin on the pad."
+  },
+  {
+   "id": "discoverer-1959",
+   "topic": "Vandenberg",
+   "fact": "Discoverer 1, launched from Vandenberg on February 28, 1959, was the first try at a polar-orbiting satellite and the cover for America's first spy-satellite program.",
+   "date_or_number": "Feb 28, 1959",
+   "sources": [
+    "https://www.space.com/34147-vandenberg-air-force-base.html",
+    "https://webarchive.library.unt.edu/eot2008/20080916072350/http://centennialofflight.gov/essay/SPACEFLIGHT/VAFB/SP47.htm"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Say 'first attempt'; whether it reached orbit is disputed."
+  },
+  {
+   "id": "slc6-shuttle",
+   "topic": "Vandenberg",
+   "fact": "Space Launch Complex 6, 'Slick Six', was rebuilt to launch the Space Shuttle, but the West Coast shuttle program was cancelled after Challenger and no shuttle ever flew from it.",
+   "date_or_number": "1980s",
+   "sources": [
+    "https://www.space.com/10644-california-launch-pad-history-shuttles-rockets.html",
+    "https://spaceflightnow.com/?p=12167"
+   ],
+   "confidence": "two sources",
+   "video_angle": "'The space shuttle that never left Lompoc.' 3D flight to the pad."
+  },
+  {
+   "id": "ussf-2021",
+   "topic": "Vandenberg",
+   "fact": "Vandenberg Air Force Base became Vandenberg Space Force Base on May 14, 2021.",
+   "date_or_number": "May 14, 2021",
+   "sources": [
+    "https://www.cbsnews.com/sanfrancisco/news/afb-renamed-vandenberg-space-force-base"
+   ],
+   "confidence": "verified",
+   "video_angle": "Short card."
+  },
+  {
+   "id": "launch-record-2025",
+   "topic": "Vandenberg",
+   "fact": "Vandenberg broke its yearly launch record in 2025, passing the 51 launches of 2024, a pace not seen since the 1970s, mostly SpaceX Falcon 9.",
+   "date_or_number": "2024: 51; 2025: record",
+   "sources": [
+    "https://spaceflightnow.com/2025/10/24/live-coverage-spacex-to-launch-28-starlink-satellites-on-falcon-9-rocket-from-vandenberg-sfb-3/",
+    "https://www.aol.com/articles/vandenberg-space-force-breaks-annual-165639761.html"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Year-in-launches recap. Pull the final 2025/2026 totals from the base before publishing."
+  },
+  {
+   "id": "honda-point",
+   "topic": "Honda Point 1923",
+   "fact": "On the night of September 8, 1923, seven Navy destroyers of Destroyer Squadron 11 ran aground at Honda Point on today's Vandenberg coast; 23 sailors died, the Navy's worst peacetime ship loss.",
+   "date_or_number": "Sep 8, 1923",
+   "sources": [
+    "https://history.navy.mil/today-in-history/september-8.html",
+    "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/h/honda-pedernales-point-california-disaster-8-september-1923/selected-naval-documents.html"
+   ],
+   "confidence": "verified",
+   "video_angle": "Covered by the Honda Point video in production."
+  },
+  {
+   "id": "prison-1959",
+   "topic": "Prison",
+   "fact": "The Army's disciplinary barracks at Camp Cooke (built 1946) went to the U.S. Bureau of Prisons in August 1959 and became the federal prison at Lompoc.",
+   "date_or_number": "1946 / 1959",
+   "sources": [
+    "https://militarymuseum.org/Lompoc.html",
+    "https://en.wikipedia.org/wiki/United_States_Penitentiary,_Lompoc"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Low priority for video (sensitive; no member payoff). Fact for completeness."
+  },
+  {
+   "id": "surf-beach-plover",
+   "topic": "Coast",
+   "fact": "Surf Beach, about 10 miles west of town on Vandenberg, is managed to protect the western snowy plover, listed as threatened in 1993; it closed most summers from 2012 to 2018.",
+   "date_or_number": "1993; 2012-2018",
+   "sources": [
+    "https://www.fws.gov/story/2020-07/surfs-celebrating-public-recreation-and-shorebird-conservation-surf-beach-santa"
+   ],
+   "confidence": "verified",
+   "video_angle": "Seasonal explainer each March: 'why part of our beach closes'."
+  },
+  {
+   "id": "surf-railroad",
+   "topic": "Coast",
+   "fact": "The Southern Pacific reached Surf in 1896; the Lompoc-Surf Amtrak stop opened in 2000 and is served by the Pacific Surfliner.",
+   "date_or_number": "1896 / 2000",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lompoc%E2%80%93Surf_station"
+   ],
+   "confidence": "two sources",
+   "video_angle": "'Lompoc's train station on the beach.'"
+  },
+  {
+   "id": "santa-ynez-river",
+   "topic": "Coast",
+   "fact": "The Santa Ynez River runs about 92 miles from the mountains above Santa Barbara to the Pacific at Surf, past Lompoc.",
+   "date_or_number": "~92 miles",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Santa_Ynez_River"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Source-to-sea 3D flyover in one take."
+  },
+  {
+   "id": "cachuma-1953",
+   "topic": "Coast",
+   "fact": "Bradbury Dam, finished in 1953, formed Lake Cachuma, the river's largest reservoir, about 49 river miles upstream from the ocean.",
+   "date_or_number": "1953",
+   "sources": [
+    "https://www.usbr.gov/projects/index.php?id=254",
+    "https://en.wikipedia.org/wiki/Bradbury_Dam"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Part of the river flyover."
+  },
+  {
+   "id": "jalama-park-1943",
+   "topic": "Coast",
+   "fact": "Jalama Beach became a county park after the Atlantic Richfield Oil Company donated the land to Santa Barbara County in 1943.",
+   "date_or_number": "1943",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jalama_Beach_County_Park"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Coast story. Do not feature the Jalama grill (not a member)."
+  },
+  {
+   "id": "murals-1988",
+   "topic": "Murals",
+   "fact": "The Lompoc Mural Project began after Gene and Judy Stevens visited the mural town of Chemainus, B.C.; the city council adopted it on September 20, 1988.",
+   "date_or_number": "Sep 20, 1988",
+   "sources": [
+    "https://www.lompocmurals.com/?p=34"
+   ],
+   "confidence": "verified",
+   "video_angle": "Origin story opener."
+  },
+  {
+   "id": "murals-count",
+   "topic": "Murals",
+   "fact": "The volunteer Lompoc Mural Society lists more than 30 commissioned murals, and some older ones have been retired.",
+   "date_or_number": "30+",
+   "sources": [
+    "https://lompocmurals.com/murals",
+    "https://explorelompoc.com/blog/the-stories-behind-lompocs-murals"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Walking-route video; members along the route as payoff."
+  },
+  {
+   "id": "carnegie-1910",
+   "topic": "Landmarks",
+   "fact": "The Lompoc Museum is in the 1910 Carnegie library at 200 South H Street, built with a $10,000 Carnegie grant; it is Lompoc Historical Landmark No. 1 and on the National Register (1990).",
+   "date_or_number": "1910; NRHP 1990",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lompoc_Museum",
+    "https://npgallery.nps.gov/AssetDetail/NRIS/90001818"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Building-story short."
+  },
+  {
+   "id": "museum-1969",
+   "topic": "Landmarks",
+   "fact": "The library became the Lompoc Museum in 1969, built around teacher Clarence 'Pop' Ruth's donated collection.",
+   "date_or_number": "1969",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lompoc_Museum"
+   ],
+   "confidence": "two sources",
+   "video_angle": "People-made-Lompoc beat."
+  },
+  {
+   "id": "braves-cif",
+   "topic": "Sports",
+   "fact": "Lompoc High football has won five CIF-Southern Section titles, the first in 1990 under coach Dick Barrett, then 2002, 2010 and 2011 among them.",
+   "date_or_number": "5 CIF-SS titles",
+   "sources": [
+    "https://www.calhisports.com/2015/07/30/lompoc-fb-history-highlights/",
+    "https://keyt.com/?p=72322"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Football hub tie-in; confirm full title years via MaxPreps history."
+  },
+  {
+   "id": "kaufman",
+   "topic": "Sports",
+   "fact": "Napoleon Kaufman led Lompoc High to its first CIF title in 1990, was Cal-Hi Sports state player of the year, and played six seasons as a Raiders running back after being a 1995 first-round pick.",
+   "date_or_number": "1990 / 1995-2000",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Napoleon_Kaufman",
+    "https://www.calhisports.com/2015/07/30/lompoc-fb-history-highlights/"
+   ],
+   "confidence": "two sources",
+   "video_angle": "'Lompoc legends' episode 1."
+  },
+  {
+   "id": "andrew-jones",
+   "topic": "Sports",
+   "fact": "Andrew Jones won a CIF title as a Lompoc player in 2002 and then coached the Braves to titles in 2010 and 2011.",
+   "date_or_number": "2002 / 2010 / 2011",
+   "sources": [
+    "https://keyt.com/?p=72322"
+   ],
+   "confidence": "needs check",
+   "video_angle": "Player-to-coach arc."
+  },
+  {
+   "id": "mlb-lompoc",
+   "topic": "Sports",
+   "fact": "Baseball records list five major leaguers born in Lompoc, including Casey Candaele and Roy Howell.",
+   "date_or_number": "5 MLB",
+   "sources": [
+    "https://www.thebaseballcube.com/content/city/3835/",
+    "https://www.baseball-reference.com/bullpen/Lompoc,_CA"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Quick 'Lompoc in the big leagues' carousel; no team logos."
+  },
+  {
+   "id": "lavon-coleman",
+   "topic": "Sports",
+   "fact": "Lompoc High graduate Lavon Coleman joined the Green Bay Packers' active roster in December 2018.",
+   "date_or_number": "Dec 2018",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lompoc_High_School"
+   ],
+   "confidence": "needs check",
+   "video_angle": "Legends series."
+  },
+  {
+   "id": "population",
+   "topic": "Big numbers",
+   "fact": "Lompoc had 44,444 residents in the 2020 Census; the 2023 estimate is 43,045.",
+   "date_or_number": "44,444 (2020)",
+   "sources": [
+    "https://www.census.gov/quickfacts/fact/table/lompoccitycalifornia/PST045224"
+   ],
+   "confidence": "verified",
+   "video_angle": "Numbers-board video."
+  },
+  {
+   "id": "area",
+   "topic": "Big numbers",
+   "fact": "The city covers about 11.6 square miles of land.",
+   "date_or_number": "11.62 sq mi",
+   "sources": [
+    "https://www.census.gov/quickfacts/fact/table/lompoccitycalifornia/PST045224"
+   ],
+   "confidence": "verified",
+   "video_angle": "Numbers board."
+  },
+  {
+   "id": "elevation",
+   "topic": "Big numbers",
+   "fact": "Downtown Lompoc sits about 105 feet above sea level, in the Santa Ynez River valley.",
+   "date_or_number": "~105 ft",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lompoc,_California"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Pairs with the 3D relief engine."
+  },
+  {
+   "id": "climate",
+   "topic": "Weather",
+   "fact": "Lompoc has a mild, cool-summer Mediterranean climate; average highs peak around 70-71°F in late summer and fall and December lows average about 43°F.",
+   "date_or_number": "~71°F / ~43°F",
+   "sources": [
+    "https://weatherspark.com/y/145285/Average-Weather-at-Lompoc-Airport-California-United-States-Year-Round"
+   ],
+   "confidence": "two sources",
+   "video_angle": "Weather newscast evergreen: 'why Lompoc never gets hot'. Ocean breeze explains the flower and seed fields."
+  }
+ ],
+ "stories": [
+  {
+   "rank": 1,
+   "title": "Honda Point, 1923: seven destroyers in one night",
+   "fact_ids": [
+    "honda-point"
+   ],
+   "look": "3D coast flight to the rocks",
+   "member_payoff": "IN PRODUCTION (other fork). Tragedy: no member payoff; end on the memorial + digest CTA",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 2,
+   "title": "The mission inside town nobody sees (1787 ruins, 1812 quake, 1813 move, CCC rebuild)",
+   "fact_ids": [
+    "mission-first-site",
+    "mission-quake",
+    "mission-move",
+    "mission-ccc",
+    "mission-park"
+   ],
+   "look": "3D line between both sites",
+   "member_payoff": "Builders then and now: Clark Builders, Arthur A. Wise Inc., West Coast Industries",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 3,
+   "title": "Seed capital of the world",
+   "fact_ids": [
+    "burpee-1909",
+    "bodger-1920",
+    "world-seed-share",
+    "sweet-pea-today",
+    "arts-flowers"
+   ],
+   "look": "3D over the fields, sweet pea macro",
+   "member_payoff": "Lompoc Valley Florist, The Garden Shoppe",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)",
+    "Growth $39.99/mo"
+   ]
+  },
+  {
+   "rank": 4,
+   "title": "The hills are made of fossils (diatomite)",
+   "fact_ids": [
+    "diatomite-largest",
+    "diatomite-what",
+    "diatomite-mine-1893",
+    "diatomite-uses"
+   ],
+   "look": "3D over the white hills + microscope zoom",
+   "member_payoff": "Wm Rieck Plumbing (water), West Coast Industries",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 5,
+   "title": "Dec 16, 1958: Lompoc's first rocket / tanks to rockets",
+   "fact_ids": [
+    "camp-cooke-1941",
+    "vandenberg-name-1958",
+    "first-launch-1958",
+    "discoverer-1959"
+   ],
+   "look": "3D pin on Complex 75-1",
+   "member_payoff": "Empire Real Estate / Maressa (Plus: base families moving in); launch-night eats Toro Loco, Eddie's Grill",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 6,
+   "title": "The space shuttle that never left (Slick Six)",
+   "fact_ids": [
+    "slc6-shuttle"
+   ],
+   "look": "3D flight to SLC-6",
+   "member_payoff": "Maressa (Plus)",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 7,
+   "title": "The town with one rule (temperance colony, history only)",
+   "fact_ids": [
+    "founding-1874",
+    "temperance-colony",
+    "drugstore-raid-1875",
+    "saloon-rope-1883",
+    "incorporated-1888"
+   ],
+   "look": "1874 town grid over today's streets",
+   "member_payoff": "Sweet treats on the old main street: Sweet Baking Co., Panadería Don Tacho",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 8,
+   "title": "Hollywood got Lompoc wrong (1940)",
+   "fact_ids": [
+    "bank-dick",
+    "name-origin"
+   ],
+   "look": "Title cards, no film clips",
+   "member_payoff": "Santa Robin - Lompoc, Live & Love Dance Productions",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 9,
+   "title": "One river, 92 miles, source to sea",
+   "fact_ids": [
+    "santa-ynez-river",
+    "cachuma-1953",
+    "name-origin"
+   ],
+   "look": "Single-take 3D river flyover",
+   "member_payoff": "Wm Rieck Plumbing, PrimeShield Pest Solutions",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 10,
+   "title": "The Western Gate (Point Conception & Jalama)",
+   "fact_ids": [
+    "western-gate",
+    "chumash-xalam",
+    "jalama-park-1943"
+   ],
+   "look": "Sunset 3D flight; respectful tone",
+   "member_payoff": "Road-trip stop on the way back: Taqueria Don Tacho, Toro Loco",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 11,
+   "title": "Lompoc murals walking route",
+   "fact_ids": [
+    "murals-1988",
+    "murals-count",
+    "mural-chumash"
+   ],
+   "look": "Walking route + map pins",
+   "member_payoff": "Downtown members along the route: Paisano's Family Barbershop, Vargas Jewelers, Sweet Baking Co.",
+   "cta": [
+    "Claim your page",
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 12,
+   "title": "Lompoc legends: Napoleon Kaufman and the 1990 Braves",
+   "fact_ids": [
+    "kaufman",
+    "braves-cif"
+   ],
+   "look": "Archive-style cards (no team logos/photos)",
+   "member_payoff": "Paisano's Family Barbershop, Vargas Jewelers Trophies & Awards, In&Out Tires",
+   "cta": [
+    "Football alerts",
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 13,
+   "title": "Camp Cooke: the Army town before the rockets (incl. WWII POWs)",
+   "fact_ids": [
+    "camp-cooke-1941",
+    "camp-cooke-pow",
+    "prison-1959"
+   ],
+   "look": "3D over the old Camp Cooke footprint",
+   "member_payoff": "In&Out Tires, Clark Builders",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 14,
+   "title": "Every float is made of flowers (Flower Festival, June)",
+   "fact_ids": [
+    "flower-festival",
+    "arts-flowers"
+   ],
+   "look": "Parade-route map",
+   "member_payoff": "Lompoc Valley Florist, The Garden Shoppe, Live & Love Dance Productions",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)",
+    "Growth $39.99/mo"
+   ]
+  },
+  {
+   "rank": 15,
+   "title": "Lompoc's train station on the beach (Surf, plovers)",
+   "fact_ids": [
+    "surf-railroad",
+    "surf-beach-plover"
+   ],
+   "look": "3D down to Surf",
+   "member_payoff": "Maressa (Plus)",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 16,
+   "title": "Lompoc Landmark No. 1 (Carnegie library to museum)",
+   "fact_ids": [
+    "carnegie-1910",
+    "museum-1969"
+   ],
+   "look": "Building push-ins",
+   "member_payoff": "Sweet Baking Co., Vargas Jewelers",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 17,
+   "title": "Lompoc by the numbers",
+   "fact_ids": [
+    "population",
+    "area",
+    "elevation",
+    "incorporated-1888"
+   ],
+   "look": "Animated number board",
+   "member_payoff": "Maressa (Plus); pitch line for owners: '44,444 neighbors'",
+   "cta": [
+    "Growth $39.99/mo",
+    "Claim your page"
+   ]
+  },
+  {
+   "rank": 18,
+   "title": "The record launch year at Vandenberg",
+   "fact_ids": [
+    "launch-record-2025",
+    "ussf-2021"
+   ],
+   "look": "Launch-count ticker",
+   "member_payoff": "Launch-night eats: Toro Loco, Eddie's Grill, Taqueria Don Tacho",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 19,
+   "title": "Why Lompoc never gets hot",
+   "fact_ids": [
+    "climate",
+    "elevation"
+   ],
+   "look": "Weather newscast format, Maeve",
+   "member_payoff": "The Garden Shoppe, PrimeShield Pest Solutions, The Waxed Honey",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  },
+  {
+   "rank": 20,
+   "title": "Lompoc in the big leagues",
+   "fact_ids": [
+    "mlb-lompoc",
+    "lavon-coleman",
+    "kaufman"
+   ],
+   "look": "Player-card carousel (no logos)",
+   "member_payoff": "Vargas Jewelers Trophies & Awards, Paisano's Family Barbershop",
+   "cta": [
+    "Monday email signup (?src=story-<slug>)"
+   ]
+  }
+ ]
+}
