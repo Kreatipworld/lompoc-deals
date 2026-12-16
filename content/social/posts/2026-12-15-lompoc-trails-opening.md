@@ -28,7 +28,11 @@ Drone pass-by SFX replaced with a clean cinematic whoosh. Build: `v4/`.
 **V5 (Andres 5:06 PM PT: 'Too much effect, I like more combination' / 'of less aerial'):** same mix, calmed: no flashes/rings/counters, crossfades instead of whips,
 slower camera; aerial cut to one 5.7 s sunrise shot; sign-off over the topo map; sound = voice + score + birds + one soft whoosh. Build: `v5/`.
 
-**Status:** v5 rendered + sound checked, preview sent Dec 15 5:42 PM PT (v4/v3/v2 kept); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+**V6 (Andres 6:33 PM PT: contour map 'confusing, make it clearer'):** the topo contours become a flat labelled satellite map (Lompoc, Trailhead pin, gold Bodger Trail),
+sharp at start, blurred behind the graphic/poster/sign-off scenes. Build: `v6/`.
+
+**Status:** v6 rendering (v5…v2 kept); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+(cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
