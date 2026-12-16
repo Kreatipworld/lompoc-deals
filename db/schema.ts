@@ -927,3 +927,45 @@ export const trackedKeywords = pgTable("tracked_keywords", {
   note: text("note"),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 })
+
+// ---------- likes ----------
+// One-tap hearts on businesses and deals, no account needed. A like belongs to
+// a device (random id kept in the browser), so the count is a community signal,
+// not a strict vote. ip_hash exists only to rate-limit; the raw IP is never stored.
+export const likes = pgTable(
+  "likes",
+  {
+    id: serial("id").primaryKey(),
+    targetType: text("target_type").notNull(), // "business" | "deal"
+    targetId: integer("target_id").notNull(),
+    deviceId: varchar("device_id", { length: 36 }).notNull(),
+    ipHash: varchar("ip_hash", { length: 64 }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => ({
+    likesTargetDeviceIdx: uniqueIndex("likes_target_device_idx").on(t.targetType, t.targetId, t.deviceId),
+    likesTargetCreatedIdx: index("likes_target_created_idx").on(t.targetType, t.targetId, t.createdAt),
+    likesIpCreatedIdx: index("likes_ip_created_idx").on(t.ipHash, t.createdAt),
+  })
+)
+
+// ---------- search requests ("Can't find it? Ask Lompoc") ----------
+// A search came back empty or thin and the person asked us to find it. One row per ask;
+// the admin Requests page groups them by lower(query). ip_hash is sha256(ip + AUTH_SECRET),
+// never the raw IP. Migration: 0034_search_requests.sql.
+export const searchRequests = pgTable(
+  "search_requests",
+  {
+    id: serial("id").primaryKey(),
+    query: text("query").notNull(),
+    locale: text("locale").notNull().default("en"),
+    contact: text("contact"), // optional email the person left
+    sessionId: varchar("session_id", { length: 36 }),
+    ipHash: varchar("ip_hash", { length: 64 }),
+    status: text("status").notNull().default("open"), // 'open' | 'answered' | 'dismissed'
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => ({
+    searchRequestsStatusCreatedIdx: index("search_requests_status_created_idx").on(t.status, t.createdAt),
+  })
+)

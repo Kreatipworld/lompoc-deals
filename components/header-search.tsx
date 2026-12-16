@@ -54,11 +54,13 @@ export function HeaderSearch() {
 
       {open && isPhone && (
         <div className="fixed inset-0 z-[60] flex flex-col bg-background" role="dialog" aria-modal="true" aria-label={t("search")}>
-          <div className="flex items-center gap-2 border-b px-3 py-2 pt-[max(0.5rem,env(safe-area-inset-top))]">
-            <div className="flex-1">
+          {/* items-start + min-w-0: the suggestions/results render inside the left column, so Cancel
+              stays level with the field and long names truncate instead of pushing it off screen. */}
+          <div className="flex items-start gap-2 border-b px-3 py-2 pt-[max(0.5rem,env(safe-area-inset-top))]">
+            <div className="min-w-0 flex-1">
               <SearchBar size="lg" autoFocus mobileSheet onNavigate={() => setOpen(false)} />
             </div>
-            <button type="button" onClick={() => setOpen(false)} className="flex-shrink-0 px-2 py-2 text-sm font-semibold text-primary">
+            <button type="button" onClick={() => setOpen(false)} className="flex h-14 flex-shrink-0 items-center px-2 text-sm font-semibold text-primary">
               {tb("cancel")}
             </button>
           </div>

@@ -1,5 +1,6 @@
 "use client"
 
+import { LikeButton } from "@/components/like-button"
 import { useEffect, useMemo, useState } from "react"
 import { Link } from "@/i18n/navigation"
 import { Store, Search, Tag, ArrowRight } from "lucide-react"
@@ -174,7 +175,8 @@ export function CategoryList({
                     )}
                   </div>
                 </div>
-                <ArrowRight className="h-4 w-4 flex-shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
+                <LikeButton type="business" id={b.id} variant="inline" />
+                <ArrowRight className="hidden h-4 w-4 flex-shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary sm:block" />
               </Link>
             </li>
           ))}

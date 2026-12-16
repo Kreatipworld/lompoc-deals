@@ -1,4 +1,5 @@
 import { Link } from "@/i18n/navigation"
+import { LikeButton } from "@/components/like-button"
 import { Store, ArrowRight, Clock, Sparkles, Search } from "lucide-react"
 import {
   getDirectoryBusinesses,
@@ -223,6 +224,7 @@ export default async function BusinessesPage({ params }: { params: { locale: str
                     <span className="absolute left-2 top-2 rounded-full bg-primary px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-primary-foreground">
                       {t("memberBadge")}
                     </span>
+                    <LikeButton type="business" id={b.id} variant="overlay" className="absolute right-2 top-2" />
                   </div>
                   <div className="p-3">
                     <p className="truncate text-sm font-bold leading-tight">{b.name}</p>

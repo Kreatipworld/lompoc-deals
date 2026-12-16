@@ -990,6 +990,8 @@
       "searchWordsEmpty": "No searches recorded yet.",
       "kpiBugs": "Open bugs",
       "kpiBugsSub": "reports from the Report-a-bug button",
+      "kpiRequests": "Open requests",
+      "kpiRequestsSub": "searches people asked us to add",
       "kpiSeo": "Google clicks",
       "kpiSeoSub": "last 28 days · {count} keywords tracked",
       "kpiSeoNoData": "Search Console not connected"
@@ -1553,6 +1555,15 @@
     "validation": {
       "invalidInput": "Invalid input"
     }
+  },
+  "likes": {
+    "like": "Like",
+    "unlike": "Remove like",
+    "count": "{count, plural, one {# local likes this} other {# locals like this}}",
+    "beFirst": "Like this place",
+    "mostLikedTitle": "Most liked this week",
+    "mostLikedSubtitle": "Picked by your neighbors, one tap at a time.",
+    "likesShort": "{count, plural, one {# like} other {# likes}}"
   },
   "dealCard": {
     "expired": "Expired",
@@ -2581,6 +2592,15 @@
     "sampleItem3Title": "New in town",
     "sampleItem3Category": "Openings & launches",
     "sampleItem3Body": "Places that just opened, and anything going up over the base."
+  },
+  "searchSuggest": {
+    "question": "What are you looking for?",
+    "placeholder": "What are you looking for?",
+    "popularTitle": "Popular this week",
+    "openNowTitle": "Open now",
+    "mostLikedTitle": "Most liked",
+    "fallbackQueries": ["tacos", "coffee", "pizza", "haircut", "plumber", "auto repair", "breakfast", "flowers"],
+    "examples": ["tacos…", "a good plumber…", "coffee…", "a haircut…", "pizza tonight…", "auto repair…", "fresh flowers…", "breakfast…"]
   },
   "searchBar": {
     "placeholder": "Search deals or businesses…",
@@ -3906,6 +3926,21 @@
       "postQ": "How do I sell something?",
       "postA": "Tap Post a sale, add photos, a price and a short description, and choose the shelf it belongs on. Once it is approved, neighbors can find it here and message you."
     }
+  },
+  "askLompoc": {
+    "title": "Can't find it? Ask Lompoc",
+    "body": "Tell us you're looking for “{query}”. We'll look for it around town and add it.",
+    "button": "Ask Lompoc to find it",
+    "sending": "Sending…",
+    "sentTitle": "Got it — we're on it",
+    "sentBody": "We'll look for “{query}” in Lompoc and add what we find.",
+    "emailLabel": "Want to hear back? Leave your email (optional)",
+    "emailPlaceholder": "you@example.com",
+    "emailSend": "Send",
+    "emailSaved": "Thanks. If we find it, we'll let you know.",
+    "badEmail": "That email doesn't look right. Check it and try again.",
+    "tooMany": "That's a lot of requests for now. Try again in a little while.",
+    "error": "We couldn't send that just now. Please try again."
   },
   "thisWeekend": {
     "metaTitle": "Things to Do in Lompoc This Weekend ({dates})",

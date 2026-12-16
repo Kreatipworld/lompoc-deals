@@ -11,6 +11,11 @@ import { EventsSection } from "@/components/events-section"
 import { SponsorShowcase } from "@/components/sponsor-showcase"
 import { FeaturedBusinessesMarquee } from "@/components/featured-businesses-marquee"
 import { SearchBar } from "@/components/search-bar"
+import { PopularChips } from "@/components/search/popular-chips"
+import { MostLikedRail } from "@/components/search/most-liked-rail"
+import { getSearchIndex } from "@/lib/search/build-index"
+import { withFallback } from "@/lib/search/suggest"
+import { getMostLikedBusinesses } from "@/lib/likes"
 import { SafeImage } from "@/components/safe-image"
 import { AnimeReveal } from "@/components/anime-reveal"
 import { Reveal as MotionReveal } from "@/components/motion/reveal"
@@ -127,7 +132,7 @@ const siteJsonLd = {
 
 export default async function HomePage({ params }: { params: { locale: string } }) {
   setRequestLocale(params.locale)
-  const [categories, stats, activeDeals, categoryCovers, curatedById, foodSpots, t, latestNews, latestHomes, th, nextGames] = await Promise.all([
+  const [categories, stats, activeDeals, categoryCovers, curatedById, foodSpots, t, latestNews, latestHomes, th, nextGames, searchIndex, mostLiked, ts, tl] = await Promise.all([
     getAllCategories(),
     getSiteStats(),
     getActiveDeals(12, params.locale),
@@ -139,7 +144,15 @@ export default async function HomePage({ params }: { params: { locale: string } 
     getAllRealEstateListings(undefined, 3).catch(() => []),
     getTranslations({ locale: params.locale, namespace: "homes" }),
     getNextFootballGames(),
+    // Popular searches ride in the (server-cached) search index; a failure just means curated words.
+    getSearchIndex().catch(() => null),
+    // The likes table may be missing or empty — either way the section simply does not render.
+    getMostLikedBusinesses(7, 10).catch(() => []),
+    getTranslations({ locale: params.locale, namespace: "searchSuggest" }),
+    getTranslations({ locale: params.locale, namespace: "likes" }),
   ])
+  // "Popular this week": real searches first, curated everyday words when there are too few.
+  const popularQueries = withFallback(searchIndex?.sg?.q ?? [], ts.raw("fallbackQueries") as string[])
   const tc = await getTranslations({ locale: params.locale, namespace: "categoryLabels" })
   const curatedCovers: Record<string, string> = {}
   for (const [slug, id] of Object.entries(CURATED_CATEGORY_COVER_BIZ)) if (curatedById[id]) curatedCovers[slug] = curatedById[id]
@@ -210,23 +223,17 @@ export default async function HomePage({ params }: { params: { locale: string } 
             {t("heroSubheadline")}
           </p>
 
+          {/* The question the whole page is built around — it labels the search box. */}
           <div data-hero="cta" className="mx-auto mt-8 max-w-xl">
-            <SearchBar size="lg" scrim />
+            <h2 className="mb-3 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              {ts("question")}
+            </h2>
+            <SearchBar size="lg" scrim initialPopular={popularQueries} />
           </div>
 
-          {/* Quick-intent chips — food dominates our search analytics, so the
-              top cravings are one tap away before anyone has to type. */}
-          <div data-hero="cta" className="mt-4 flex flex-wrap items-center justify-center gap-2">
-            {(t.raw("quickChips") as { label: string; href: string }[]).map((chip) => (
-              <Link
-                key={chip.href}
-                href={chip.href}
-                className="rounded-full border border-white/30 bg-white/15 px-3.5 py-1.5 text-xs font-semibold text-white backdrop-blur-sm [transition:background_180ms_ease] hover:bg-white/30"
-              >
-                {chip.label}
-              </Link>
-            ))}
-          </div>
+          {/* Popular this week — what neighbors actually searched, one tap away and
+              in the HTML (no focus, no fetch). Chips stagger in after the hero copy. */}
+          <PopularChips label={ts("popularTitle")} queries={popularQueries} baseDelay={1000} />
 
           <div data-hero="cta" className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs font-medium text-white/70">
             <span className="inline-flex items-center gap-1.5">
@@ -272,6 +279,23 @@ export default async function HomePage({ params }: { params: { locale: string } 
           THIS WEEK'S DEALS — single deals section (purple flyer)
          ───────────────────────────────────────────────── */}
       <DealsDigest deals={activeDeals} />
+
+      {/* ─────────────────────────────────────────────────
+          MOST LIKED THIS WEEK — renders nothing with fewer than 3 liked places
+         ───────────────────────────────────────────────── */}
+      <MostLikedRail
+        title={tl("mostLikedTitle")}
+        subtitle={tl("mostLikedSubtitle")}
+        cards={mostLiked.map((b) => ({
+          id: b.id,
+          name: b.name,
+          slug: b.slug,
+          photoUrl: b.photoUrl,
+          logoUrl: b.logoUrl,
+          category: categoryLabel(tc, b.categorySlug, b.categoryName),
+          likesLabel: tl("likesShort", { count: b.likes }),
+        }))}
+      />
 
       {/* ─────────────────────────────────────────────────
           FRIDAY NIGHT FOOTBALL — in season only (Aug 15–Dec 15): the next game per school

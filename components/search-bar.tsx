@@ -2,34 +2,24 @@
 
 import { useLocale, useTranslations } from "next-intl"
 import { useRouter } from "@/i18n/navigation"
-import { Search, Building2, Tag, LayoutGrid, BookOpen, Clock, X } from "lucide-react"
+import { Search, Building2, Tag, LayoutGrid, BookOpen, Clock, X, Heart } from "lucide-react"
 import { SafeImage } from "@/components/safe-image"
+import { LikeButton } from "@/components/like-button"
 import { useEffect, useRef, useState, useCallback, useMemo } from "react"
 import { createPortal } from "react-dom"
-import { instantSearch, type SearchIndex, type InstantResults } from "@/lib/search/instant"
+import { instantSearch, logoUrl, type SearchIndex, type InstantResults } from "@/lib/search/instant"
+import { mostLikedFromIndex, openNowFromIndex, withFallback } from "@/lib/search/suggest"
+import { categoryLabel } from "@/lib/category-label"
+import { AskLompoc } from "@/components/ask-lompoc"
+import { CHIP_IN, CHIP_PRESS, clearRecent, pushRecent, readRecent, trackPick } from "@/lib/search/client"
 
-// Example queries that cycle through the typewriter animation
-const EXAMPLE_QUERIES = [
-  "pizza near downtown…",
-  "wine tasting deals…",
-  "hair salon specials…",
-  "auto repair coupons…",
-  "coffee shops…",
-  "yoga classes…",
-  "fresh flowers…",
-  "local restaurants…",
-]
-
-/** The words people actually type most (search_run data, 60 days). */
-const POPULAR_QUERIES = ["pizza", "tacos", "coffee", "plumbing", "hair", "wine"]
-const RECENT_KEY = "ll_recent_searches"
 const INDEX_KEY = "ll_search_index_v1"
 
 type DealHit = { id: number; title: string; discountText: string | null; bizId: number; bizName: string; bizSlug: string }
 type Suggestion =
   | { type: "wordPage"; slug: string; label: string }
   | { type: "category"; slug: string; label: string; count: number }
-  | { type: "biz"; slug: string; label: string; sub?: string; logoUrl: string | null; member: boolean }
+  | { type: "biz"; id: number; slug: string; label: string; sub?: string; logoUrl: string | null; member: boolean }
   | { type: "deal"; slug: string; label: string; sub: string; discount: string | null }
 
 // ─── Index: fetched once per page load, kept for the session ─────────────────
@@ -56,32 +46,6 @@ function loadIndex(): Promise<SearchIndex | null> {
     }
   })()
   return indexPromise
-}
-
-function readRecent(): string[] {
-  try {
-    const raw = localStorage.getItem(RECENT_KEY)
-    const arr = raw ? (JSON.parse(raw) as unknown) : []
-    return Array.isArray(arr) ? arr.filter((x): x is string => typeof x === "string").slice(0, 5) : []
-  } catch { return [] }
-}
-function pushRecent(q: string) {
-  try {
-    const next = [q, ...readRecent().filter((x) => x.toLowerCase() !== q.toLowerCase())].slice(0, 5)
-    localStorage.setItem(RECENT_KEY, JSON.stringify(next))
-  } catch { /* ignore */ }
-}
-
-/** Fire-and-forget: which suggestion a person picked for which query. */
-function trackPick(query: string, kind: "business" | "category" | "wordPage" | "deal" | "query", target: string) {
-  try {
-    const body = JSON.stringify({ name: "search_pick", props: { query: query.slice(0, 120), kind, target: target.slice(0, 200) } })
-    if (typeof navigator !== "undefined" && navigator.sendBeacon) {
-      navigator.sendBeacon("/api/track/event", new Blob([body], { type: "application/json" }))
-    } else {
-      void fetch("/api/track/event", { method: "POST", headers: { "content-type": "application/json" }, body, keepalive: true }).catch(() => {})
-    }
-  } catch { /* analytics never breaks search */ }
 }
 
 function useTypewriter(examples: string[], active: boolean) {
@@ -127,6 +91,7 @@ export function SearchBar({
   scrim = false,
   onNavigate,
   mobileSheet = false,
+  initialPopular,
 }: {
   defaultValue?: string
   size?: "default" | "lg"
@@ -139,9 +104,15 @@ export function SearchBar({
   onNavigate?: () => void
   /** Full-screen phone mode: the panel renders inline under the input instead of floating. */
   mobileSheet?: boolean
+  /** Real popular searches already rendered with the page (homepage hero), so the
+   *  empty box shows the same words at once instead of waiting for the index. */
+  initialPopular?: string[]
 }) {
   const locale = useLocale()
   const t = useTranslations("searchBar")
+  const ts = useTranslations("searchSuggest")
+  const tl = useTranslations("likes")
+  const tcat = useTranslations("categoryLabels")
   const router = useRouter()
   const isLarge = size === "lg"
   const inputRef = useRef<HTMLInputElement>(null)
@@ -152,6 +123,8 @@ export function SearchBar({
   const [value, setValue] = useState(defaultValue)
   const [focused, setFocused] = useState(false)
   const [index, setIndex] = useState<SearchIndex | null>(null)
+  /** True once the index has arrived or failed — until then the suggestions show placeholders. */
+  const [indexSettled, setIndexSettled] = useState(false)
   const [local, setLocal] = useState<InstantResults | null>(null)
   const [deals, setDeals] = useState<DealHit[]>([])
   const [recent, setRecent] = useState<string[]>([])
@@ -164,7 +137,9 @@ export function SearchBar({
   useEffect(() => setMounted(true), [])
 
   const showTypewriter = focused === false && value === ""
-  const typedPlaceholder = useTypewriter(EXAMPLE_QUERIES, showTypewriter)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const examples = useMemo(() => ts.raw("examples") as string[], [locale])
+  const typedPlaceholder = useTypewriter(examples, showTypewriter)
 
   useEffect(() => {
     if (autoFocus) inputRef.current?.focus()
@@ -173,7 +148,7 @@ export function SearchBar({
   // The index arrives once; until then, typing still works (Enter searches the server).
   const ensureIndex = useCallback(() => {
     if (index) return
-    void loadIndex().then((ix) => { if (ix) setIndex(ix) })
+    void loadIndex().then((ix) => { if (ix) setIndex(ix); setIndexSettled(true) })
   }, [index])
 
   // Instant local matching on every keystroke — no debounce, no network.
@@ -257,11 +232,11 @@ export function SearchBar({
     const title = (w: { en: string; es: string }) => (locale === "es" ? w.es : w.en)
     return [
       ...local.wordPages.map((w) => ({ type: "wordPage" as const, slug: w.s, label: title(w) })),
-      ...local.categories.map((c) => ({ type: "category" as const, slug: c.s, label: c.n, count: c.c })),
-      ...local.businesses.map((b) => ({ type: "biz" as const, slug: b.s, label: b.n, sub: index?.c.find((c) => c.s === b.c)?.n, logoUrl: b.logoUrl, member: b.t > 0 })),
+      ...local.categories.map((c) => ({ type: "category" as const, slug: c.s, label: categoryLabel(tcat, c.s, c.n), count: c.c })),
+      ...local.businesses.map((b) => ({ type: "biz" as const, id: b.i, slug: b.s, label: b.n, sub: b.c ? categoryLabel(tcat, b.c, index?.c.find((c) => c.s === b.c)?.n) : undefined, logoUrl: b.logoUrl, member: b.t > 0 })),
       ...deals.map((d) => ({ type: "deal" as const, slug: d.bizSlug, label: d.title, sub: d.bizName, discount: d.discountText })),
     ]
-  }, [local, deals, locale, index])
+  }, [local, deals, locale, index, tcat])
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Escape") { close(); inputRef.current?.blur(); return }
@@ -311,17 +286,35 @@ export function SearchBar({
   }
 
   const panelShell = mobileSheet
-    ? "overflow-y-auto rounded-2xl border border-border bg-background shadow-sm"
+    ? "max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-border bg-background shadow-sm"
     : "max-h-[min(70vh,32rem)] overflow-y-auto rounded-b-2xl border border-t-0 border-border bg-background shadow-xl motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-top-1 motion-safe:duration-150"
   const row = `flex w-full items-center gap-3 px-4 text-left transition-colors hover:bg-accent ${mobileSheet ? "min-h-[48px] py-3" : "min-h-[44px] py-2.5"}`
   const heading = "px-4 pt-2 pb-1 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground"
   const iconBox = "flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"
 
-  const popularChips = useMemo(() => {
-    const pages = (index?.w ?? []).slice(0, 4).map((w) => ({ label: locale === "es" ? w.es.replace(/ en Lompoc$/i, "") : w.en.replace(/ in Lompoc$/i, ""), href: `/find/${w.s}`, kind: "wordPage" as const, slug: w.s }))
-    const words = POPULAR_QUERIES.filter((q) => !pages.some((p) => p.slug === q)).slice(0, 4).map((q) => ({ label: q, href: `/search?q=${encodeURIComponent(q)}`, kind: "query" as const, slug: q }))
-    return [...pages, ...words]
-  }, [index, locale])
+  // ─── "What are you looking for?" — what the empty box offers ───────────────
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const fallbackQueries = useMemo(() => ts.raw("fallbackQueries") as string[], [locale])
+  // Words rendered with the page win (no reshuffle when the index lands); otherwise the index's.
+  const popularReady = !!initialPopular || indexSettled
+  const popularQueries = useMemo(
+    () => withFallback(initialPopular ?? index?.sg?.q ?? [], fallbackQueries),
+    [initialPopular, index, fallbackQueries]
+  )
+  // Recomputed on every focus so "open now" is true at the moment of asking.
+  const openNow = useMemo(() => (index && focused ? openNowFromIndex(index, 4) : []), [index, focused])
+  const mostLiked = useMemo(() => (index ? mostLikedFromIndex(index, 4) : []), [index])
+  const catName = (slug: string | null) => (slug ? categoryLabel(tcat, slug, index?.c.find((c) => c.s === slug)?.n) : undefined)
+
+  const chip = `flex min-h-[40px] max-w-full items-center gap-1.5 rounded-full border border-border bg-background px-3 py-1.5 text-sm hover:border-primary hover:bg-accent ${CHIP_PRESS} ${CHIP_IN}`
+  const chipRow = "flex flex-wrap gap-2 px-4 pb-3 pt-1"
+  /** Stagger: 28 ms per chip across the whole panel, capped so the last group never lags. */
+  const delay = (n: number) => ({ animationDelay: `${Math.min(n, 14) * 28}ms` })
+  const bizLogo = (l: string | null, name: string) => {
+    const src = index ? logoUrl(index, l) : null
+    const blank = <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary"><Building2 className="h-3 w-3" /></span>
+    return src ? <SafeImage src={src} alt={name} optWidth={64} className="h-6 w-6 flex-shrink-0 rounded-full object-cover" fallback={blank} /> : blank
+  }
 
   return (
     <div ref={containerRef} className={`relative w-full ${panelOpen && !mobileSheet ? "z-[101]" : ""}`}>
@@ -356,8 +349,9 @@ export function SearchBar({
           onChange={handleChange}
           onFocus={() => { setFocused(true); ensureIndex(); setRecent(readRecent()) }}
           onKeyDown={handleKeyDown}
-          placeholder={showTypewriter ? "" : t("placeholder")}
-          className={`w-full rounded-full border border-border bg-background pl-12 pr-10 shadow-sm outline-none ring-primary/20 transition focus:border-primary focus:ring-4 ${isLarge ? "h-14 text-base" : "h-11 text-sm"} ${panelOpen && !mobileSheet ? "rounded-b-none rounded-t-full ring-4" : ""}`}
+          aria-label={ts("placeholder")}
+          placeholder={showTypewriter ? "" : ts("placeholder")}
+          className={`w-full rounded-full border border-border bg-background pl-12 pr-10 shadow-sm outline-none [&::-webkit-search-cancel-button]:hidden ring-primary/20 transition focus:border-primary focus:ring-4 ${isLarge ? "h-14 text-base" : "h-11 text-sm"} ${panelOpen && !mobileSheet ? "rounded-b-none rounded-t-full ring-4" : ""}`}
         />
         {value && (
           <button
@@ -410,7 +404,7 @@ export function SearchBar({
                   <div>
                     <div className={heading}>{t("businesses")}</div>
                     {bizs.map((s) => { const n = idx(); return s.type === "biz" && (
-                      <button key={`b-${s.slug}`} type="button" role="option" aria-selected={activeIdx === n} onMouseDown={() => pick(s)} className={`${row} ${activeIdx === n ? "bg-accent" : ""}`}>
+                      <div key={`b-${s.slug}`} role="option" aria-selected={activeIdx === n} onMouseDown={() => pick(s)} className={`${row} cursor-pointer ${activeIdx === n ? "bg-accent" : ""}`}>
                         {s.logoUrl ? (
                           <SafeImage src={s.logoUrl} alt={s.label} className="h-8 w-8 flex-shrink-0 rounded-lg object-cover" fallback={<div className={iconBox}><Building2 className="h-3.5 w-3.5" /></div>} />
                         ) : (
@@ -421,7 +415,12 @@ export function SearchBar({
                           {s.sub && <p className="truncate text-xs text-muted-foreground">{s.sub}</p>}
                         </div>
                         {s.member && <span className="flex-shrink-0 rounded-full bg-primary/10 px-2 py-0.5 text-[10px] font-bold text-primary">{t("member")}</span>}
-                      </button>
+                        {/* The heart must not pick the row: rows navigate on mousedown, so swallow it here
+                            (preventDefault also keeps the caret in the search field). */}
+                        <span className="flex-shrink-0" onMouseDown={(e) => { e.preventDefault(); e.stopPropagation() }}>
+                          <LikeButton type="business" id={s.id} variant="inline" />
+                        </span>
+                      </div>
                     ) })}
                   </div>
                 )}
@@ -440,7 +439,18 @@ export function SearchBar({
                     ) })}
                   </div>
                 )}
-                {!hasResults && <div className="px-4 py-3 text-sm text-muted-foreground">{t("noMatch")}</div>}
+                {/* ── NO-RESULTS STATE ─────────────────────────────────────────────
+                    Shown when the typed query matches nothing in the index (and no deals).
+                    `value.trim()` is the query. Add anything else for this state inside
+                    this block, e.g. <AskLompoc query={value.trim()} /> under the message. */}
+                {!hasResults && (
+                  <div data-search-state="no-results">
+                    <div className="px-4 py-3 text-sm text-muted-foreground">{t("noMatch")}</div>
+                    <div className="px-3 pb-3">
+                      <AskLompoc query={value.trim()} variant="quiet" />
+                    </div>
+                  </div>
+                )}
                 <div className="border-t px-4 py-2">
                   <button type="button" onMouseDown={() => navigateToSearch(value)} className="flex min-h-[40px] w-full items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-foreground">
                     <Search className="h-3 w-3" />
@@ -453,44 +463,93 @@ export function SearchBar({
         </div>
       )}
 
+      {/* ── EMPTY BOX: "What are you looking for?" — recent, popular this week, open now, most liked ── */}
       {showIdle && portal(
-        <div className={`${panelShell} overflow-hidden`}>
+        <div className={panelShell} data-search-state="suggestions">
           {recent.length > 0 && (
             <div>
               <div className={`${heading} flex items-center justify-between`}>
                 <span>{t("recent")}</span>
-                <button type="button" onMouseDown={(e) => { e.preventDefault(); try { localStorage.removeItem(RECENT_KEY) } catch { /* ignore */ } setRecent([]) }} className="normal-case tracking-normal hover:text-foreground">{t("clearRecent")}</button>
+                <button type="button" onMouseDown={(e) => { e.preventDefault(); clearRecent(); setRecent([]) }} className="normal-case tracking-normal hover:text-foreground">{t("clearRecent")}</button>
               </div>
               {recent.map((q) => (
-                <button key={q} type="button" onMouseDown={() => navigateToSearch(q)} className={row}>
+                <button key={q} type="button" onClick={() => navigateToSearch(q)} className={row}>
                   <div className={iconBox}><Clock className="h-3.5 w-3.5" /></div>
                   <p className="min-w-0 flex-1 truncate text-sm">{q}</p>
                 </button>
               ))}
             </div>
           )}
-          <div className={heading}>{t("popular")}</div>
-          <div className="flex flex-wrap gap-2 px-4 pb-3 pt-1">
-            {popularChips.map((c) => (
-              <button
-                key={c.href}
-                type="button"
-                onMouseDown={() => { trackPick("", c.kind, c.slug); if (c.kind === "query") navigateToSearch(c.slug); else go(c.href) }}
-                className="flex min-h-[40px] items-center gap-1.5 rounded-full border border-border bg-background px-3 py-1.5 text-sm transition-colors hover:border-primary hover:bg-accent"
-              >
-                {c.kind === "wordPage" ? <BookOpen className="h-3.5 w-3.5 text-primary" /> : <Search className="h-3.5 w-3.5 text-primary" />}
-                {c.label}
-              </button>
-            ))}
-          </div>
-          {index && (
+
+          <div className={heading}>{ts("popularTitle")}</div>
+          {popularReady ? (
+            <div className={chipRow}>
+              {popularQueries.map((q, n) => (
+                <button key={q} type="button" onClick={() => navigateToSearch(q)} style={delay(n)} className={chip}>
+                  <Search className="h-3.5 w-3.5 flex-shrink-0 text-primary" />
+                  <span className="truncate">{q}</span>
+                </button>
+              ))}
+            </div>
+          ) : (
+            // Same height as the real row, so nothing jumps when the words arrive.
+            <div className={chipRow} aria-hidden>
+              {[72, 88, 64, 96, 80].map((w, n) => (
+                <span key={n} className="h-10 rounded-full bg-muted motion-safe:animate-pulse" style={{ width: w }} />
+              ))}
+            </div>
+          )}
+
+          {openNow.length > 0 && (
+            <>
+              <div className={`${heading} flex items-center gap-1.5`}>
+                <span className="relative flex h-2 w-2">
+                  <span className="absolute inline-flex h-full w-full rounded-full bg-success opacity-60 motion-safe:animate-ping" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-success" />
+                </span>
+                {ts("openNowTitle")}
+              </div>
+              <div className={chipRow}>
+                {openNow.map((b, n) => (
+                  <button key={b.i} type="button" title={catName(b.c)} onClick={() => { trackPick("", "business", b.s); go(`/biz/${b.s}`) }} style={delay(popularQueries.length + n)} className={`${chip} pl-1.5`}>
+                    {bizLogo(b.l, b.n)}
+                    <span className="truncate">{b.n}</span>
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+
+          {mostLiked.length > 0 && (
+            <>
+              <div className={`${heading} flex items-center gap-1.5`}>
+                <Heart className="h-3 w-3 fill-rose-500 text-rose-500" />
+                {ts("mostLikedTitle")}
+              </div>
+              <div className={chipRow}>
+                {mostLiked.map((b, n) => (
+                  <button key={b.i} type="button" title={catName(b.c)} onClick={() => { trackPick("", "business", b.s); go(`/biz/${b.s}`) }} style={delay(popularQueries.length + openNow.length + n)} className={`${chip} pl-1.5`}>
+                    {bizLogo(b.l, b.n)}
+                    <span className="truncate">{b.n}</span>
+                    <span className="flex flex-shrink-0 items-center gap-0.5 text-xs font-semibold tabular-nums text-rose-600" aria-label={tl("likesShort", { count: b.likes })}>
+                      <Heart className="h-3 w-3 fill-rose-500 text-rose-500" aria-hidden />
+                      {b.likes}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+
+          {/* Categories keep the panel useful while the two groups above are still empty. */}
+          {index && openNow.length === 0 && mostLiked.length === 0 && (
             <>
               <div className={heading}>{t("discover")}</div>
-              <div className="flex flex-wrap gap-2 px-4 pb-3 pt-1">
-                {index.c.filter((c) => c.c > 0 && c.s !== "other").sort((a, b) => b.c - a.c).slice(0, 6).map((c) => (
-                  <button key={c.s} type="button" onMouseDown={() => { trackPick("", "category", c.s); go(`/category/${c.s}`) }} className="flex min-h-[40px] items-center gap-1.5 rounded-full border border-border bg-background px-3 py-1.5 text-sm transition-colors hover:border-primary hover:bg-accent">
-                    <LayoutGrid className="h-3.5 w-3.5 text-primary" />
-                    {c.n}
+              <div className={chipRow}>
+                {index.c.filter((c) => c.c > 0 && c.s !== "other").sort((a, b) => b.c - a.c).slice(0, 6).map((c, n) => (
+                  <button key={c.s} type="button" onClick={() => { trackPick("", "category", c.s); go(`/category/${c.s}`) }} style={delay(popularQueries.length + n)} className={chip}>
+                    <LayoutGrid className="h-3.5 w-3.5 flex-shrink-0 text-primary" />
+                    <span className="truncate">{categoryLabel(tcat, c.s, c.n)}</span>
                   </button>
                 ))}
               </div>

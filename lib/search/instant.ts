@@ -26,7 +26,16 @@ export type IndexBiz = {
 }
 export type IndexWordPage = { s: string; en: string; es: string; a: string[] }
 export type IndexCategory = { s: string; n: string; c: number; k: string }
-export type SearchIndex = { v: 1; lb: string; b: IndexBiz[]; w: IndexWordPage[]; c: IndexCategory[] }
+/** "What are you looking for?" data for the empty search box (built in build-index.ts, read via suggest.ts). */
+export type IndexSuggest = {
+  /** real popular queries of the last two weeks, most searched first */
+  q: string[]
+  /** most liked this week: business id + likes */
+  l: { i: number; n: number }[]
+  /** open-now candidates: business id + one hours string per day, Mon..Sun ("09:00-17:00", "" = closed/unknown) */
+  o: { i: number; h: string[] }[]
+}
+export type SearchIndex = { v: 1; lb: string; b: IndexBiz[]; w: IndexWordPage[]; c: IndexCategory[]; sg?: IndexSuggest }
 
 export type BizHit = IndexBiz & { rank: number; logoUrl: string | null }
 export type InstantResults = {

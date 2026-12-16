@@ -1,7 +1,6 @@
 import { Link } from "@/i18n/navigation"
 import { dealImage } from "@/lib/deal-image"
 import {
-  Heart,
   ArrowRight,
   Clock,
   Tag,
@@ -17,7 +16,7 @@ import { es } from "date-fns/locale"
 import { categoryLabel } from "@/lib/category-label"
 import { Button } from "@/components/ui/button"
 import { adminSoftDeleteDealAction } from "@/lib/admin-actions"
-import { toggleFavoriteAction } from "@/lib/favorite-actions"
+import { LikeButton } from "@/components/like-button"
 import { trackClaimAction } from "@/lib/tracking-actions"
 import type { DealCardData } from "@/lib/queries"
 import type { Viewer } from "@/lib/viewer"
@@ -50,7 +49,6 @@ function gradientFor(id: number) {
 export async function DealCard({
   deal,
   viewer,
-  fromPath,
   variant = "default",
   staggerIndex = 0,
 }: {
@@ -68,7 +66,6 @@ export async function DealCard({
   const dateLocale = locale === "es" ? es : undefined
   const catLabel = categoryLabel(tc, deal.business.categorySlug, deal.business.categoryName)
   const tf = await getTranslations("featured")
-  const isFavorited = viewer.favoritedDealIds.has(deal.id)
   const expired = isPast(deal.expiresAt)
   const hoursLeft = differenceInHours(deal.expiresAt, new Date())
   const expiresSoon = !expired && hoursLeft < 72
@@ -134,42 +131,9 @@ export async function DealCard({
             </div>
           )}
 
-          {/* Heart */}
-          {viewer.isLocal && !expired && (
-            <form action={toggleFavoriteAction} className="absolute right-2.5 bottom-2.5">
-              <input type="hidden" name="dealId" value={deal.id} />
-              {fromPath && <input type="hidden" name="from" value={fromPath} />}
-              <button
-                type="submit"
-                aria-label={isFavorited ? t("unsaveDeal") : t("saveDeal")}
-                className="flex h-8 w-8 items-center justify-center rounded-full bg-background/95 shadow [transition:transform_160ms_cubic-bezier(0.23,1,0.32,1)] hover:scale-110"
-              >
-                <Heart
-                  className={
-                    isFavorited
-                      ? "h-3.5 w-3.5 fill-primary text-primary"
-                      : "h-3.5 w-3.5 text-muted-foreground"
-                  }
-                />
-              </button>
-            </form>
-          )}
-          {/* Heart (logged out) — a <form method="get"> instead of <Link> because this
-              sits inside the image <Link> above; nesting an <a> inside an <a> is invalid
-              HTML, but a <form> (like the logged-in heart above) nests fine. Submitting
-              navigates to /login?from=... exactly like a link would. */}
-          {!viewer.isAuthed && !expired && (
-            <form action="/login" method="get" className="absolute right-2.5 bottom-2.5">
-              <input type="hidden" name="from" value={fromPath ?? `/biz/${deal.business.slug}`} />
-              <button
-                type="submit"
-                aria-label={t("signInToSave")}
-                title={t("signInToSave")}
-                className="flex h-8 w-8 items-center justify-center rounded-full bg-background/95 shadow [transition:transform_160ms_cubic-bezier(0.23,1,0.32,1)] hover:scale-110"
-              >
-                <Heart className="h-3.5 w-3.5 text-muted-foreground" />
-              </button>
-            </form>
+          {/* Like — one tap, no account. The button swallows the tap, so it is safe inside the image link. */}
+          {!expired && (
+            <LikeButton type="deal" id={deal.id} variant="overlay" className="absolute right-2.5 bottom-2.5" />
           )}
         </Link>
 
@@ -352,35 +316,9 @@ export async function DealCard({
           </div>
         )}
 
-        {/* Heart (top-right, circular white) */}
-        {viewer.isLocal && !expired && (
-          <form action={toggleFavoriteAction} className="absolute right-3 top-3">
-            <input type="hidden" name="dealId" value={deal.id} />
-            {fromPath && <input type="hidden" name="from" value={fromPath} />}
-            <button
-              type="submit"
-              aria-label={isFavorited ? t("unsaveDeal") : t("saveDeal")}
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-background/95 shadow-md [transition:transform_160ms_cubic-bezier(0.23,1,0.32,1),background-color_160ms_ease] hover:scale-110 hover:bg-background"
-            >
-              <Heart
-                className={
-                  isFavorited
-                    ? "h-4 w-4 fill-primary text-primary"
-                    : "h-4 w-4 text-muted-foreground"
-                }
-              />
-            </button>
-          </form>
-        )}
-        {!viewer.isAuthed && !expired && (
-          <Link
-            href={`/login?from=${encodeURIComponent(fromPath ?? `/biz/${deal.business.slug}`)}`}
-            aria-label={t("signInToSave")}
-            title={t("signInToSave")}
-            className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-background/95 shadow-md [transition:transform_160ms_cubic-bezier(0.23,1,0.32,1)] hover:scale-110"
-          >
-            <Heart className="h-4 w-4 text-muted-foreground" />
-          </Link>
+        {/* Like (top-right) — one tap, no account */}
+        {!expired && (
+          <LikeButton type="deal" id={deal.id} variant="overlay" className="absolute right-3 top-3 h-9 min-w-9 shadow-md" />
         )}
       </div>
 

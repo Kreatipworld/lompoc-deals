@@ -10,6 +10,7 @@ import { Link, redirect } from "@/i18n/navigation"
 import { track } from "@/lib/analytics/track"
 import { getSessionId } from "@/lib/analytics/session"
 import { SponsorRow } from "@/components/sponsor-row"
+import { AskLompoc } from "@/components/ask-lompoc"
 import { categoryLabel } from "@/lib/category-label"
 import { findTermForQuery, FIND_TERMS, hubForQuery } from "@/lib/find-terms"
 import { memberTiers } from "@/lib/member-tier"
@@ -252,6 +253,8 @@ export default async function SearchPage({
             {count === 0 && (
               <div className="space-y-4">
                 <p className="text-sm text-muted-foreground">{t("nothingTry", { query: q })}</p>
+                {/* Nothing matched: let them leave the request in one tap (admin → Requests). */}
+                <AskLompoc query={q} />
                 {didYouMean.length > 0 && (
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                     {didYouMean.map((b) => (
@@ -290,6 +293,9 @@ export default async function SearchPage({
                 </div>
               </div>
             )}
+
+            {/* Only a few matches: the answer may still be missing — a quieter ask below them. */}
+            {count >= 1 && count <= 3 && <AskLompoc query={q} variant="quiet" className="mt-8 max-w-xl" />}
           </>
         ) : (
           <p className="text-sm text-muted-foreground">

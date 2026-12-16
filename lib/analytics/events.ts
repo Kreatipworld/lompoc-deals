@@ -7,6 +7,7 @@ export type EventName =
   | "local_signup"
   | "digest_subscribed"
   | "favorite_added"
+  | "like_added"
   | "business_signup"
   | "business_profile_saved"
   | "business_claim_submitted"
@@ -32,6 +33,8 @@ export type EventName =
   | "client_error"
   // A visitor filed a "Report a bug" (error page, 404, or footer).
   | "bug_report"
+  // A search had no answer and the visitor tapped "Ask Lompoc" to request it.
+  | "search_request"
 
 /** Every outbound action, so a listing's real-world referrals can be counted in one query. */
 export const OUTBOUND_EVENTS = [
@@ -54,6 +57,8 @@ export interface EventProps {
   local_signup: { via: "email" | "google" }
   digest_subscribed: { doubleOptIn: boolean }
   favorite_added: Record<string, never>
+  /** A one-tap heart on a business or deal (no account needed). */
+  like_added: Record<string, never>
   business_signup: { via: "email" | "google" }
   business_profile_saved: { firstSave: boolean }
   business_claim_submitted: Record<string, never>
@@ -74,6 +79,8 @@ export interface EventProps {
   football_connect: { action: "alerts" | "follow" | "share" | "photos" | "calendar"; detail?: string }
   client_error: { route: string; message: string; digest?: string | null }
   bug_report: { route: string; source: "error" | "not_found" | "footer"; reportId: number }
+  /** "Can't find it? Ask Lompoc" — the search that had no answer, as the person typed it. */
+  search_request: { query: string; locale: "en" | "es" }
 }
 
 export type EventPropsFor<N extends EventName> = EventProps[N]

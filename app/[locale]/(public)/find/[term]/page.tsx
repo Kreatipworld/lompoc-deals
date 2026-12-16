@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { LikeButton } from "@/components/like-button"
 import { getTranslations, setRequestLocale } from "next-intl/server"
 import type { Metadata } from "next"
 import { Link } from "@/i18n/navigation"
@@ -206,7 +207,7 @@ export default async function FindTermPage({ params }: { params: Params }) {
                   </div>
                   {b.description && <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{b.description}</p>}
                 </div>
-                <ArrowRight className="h-4 w-4 flex-shrink-0 text-muted-foreground/50 group-hover:text-primary" />
+                <LikeButton type="business" id={b.id} variant="inline" className="-mr-1 -mt-1" />
               </Link>
             </li>
           )

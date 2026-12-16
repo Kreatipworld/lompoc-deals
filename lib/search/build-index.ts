@@ -5,6 +5,7 @@ import { eq, sql } from "drizzle-orm"
 import { CATEGORY_SYNONYMS } from "@/lib/search"
 import { FIND_TERMS } from "@/lib/find-terms"
 import type { SearchIndex, IndexBiz } from "@/lib/search/instant"
+import { buildSuggest } from "@/lib/search/suggestions"
 
 /**
  * Builds the compact search index (every approved business + word pages +
@@ -45,6 +46,7 @@ export async function buildSearchIndex(): Promise<SearchIndex> {
       categoryName: categories.name,
       logoUrl: businesses.logoUrl,
       description: businesses.description,
+      hoursJson: businesses.hoursJson,
       tier: sql<number>`coalesce(max(case
         when ${businesses.planOverride} = 'premium' then 2
         when ${businesses.planOverride} = 'standard' then 1
@@ -76,13 +78,22 @@ export async function buildSearchIndex(): Promise<SearchIndex> {
     }
   })
   const cats = await db.select({ slug: categories.slug, name: categories.name }).from(categories)
-  return {
+  const index: SearchIndex = {
     v: 1,
     lb: BLOB_BASE,
     b,
     w: FIND_TERMS.map((t) => ({ s: t.slug, en: t.title.en, es: t.title.es, a: t.aliases })),
     c: cats.map((c) => ({ s: c.slug, n: c.name, c: counts.get(c.slug) ?? 0, k: (CATEGORY_SYNONYMS[c.slug] ?? []).join(" ") })),
   }
+  // "What are you looking for?" — popular searches, most liked, open-now candidates.
+  // Rides in the same document so the empty search box costs no extra request.
+  try {
+    index.sg = await buildSuggest(
+      index,
+      rows.map((r) => ({ id: r.id, tier: Number(r.tier), categorySlug: r.categorySlug, hasLogo: Boolean(r.logoUrl), hoursJson: r.hoursJson }))
+    )
+  } catch { /* suggestions are optional; search itself never waits on them */ }
+  return index
 }
 
 /** Ten-minute server cache for pages that need the index during render. */

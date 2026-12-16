@@ -1,4 +1,5 @@
 import { notFound, permanentRedirect } from "next/navigation"
+import { LikeButton } from "@/components/like-button"
 import { FeaturedDeals } from "@/components/featured-deals"
 import { Link } from "@/i18n/navigation"
 import { format } from "date-fns"
@@ -391,6 +392,10 @@ export default async function BusinessPage({
                     )}
                   </p>
 
+                  <div className="mt-3">
+                    <LikeButton type="business" id={business.id} variant="pill" />
+                  </div>
+
                   {/* Contact row */}
                   <div className="mt-5 flex flex-wrap items-center gap-2">
                     {/* Contact = a counted lead (emailed to the agent, hello@ copied), not a bare mailto. */}
@@ -502,6 +507,9 @@ export default async function BusinessPage({
                       {categoryName}
                     </Link>
                   )}
+                  <div className="mt-3">
+                    <LikeButton type="business" id={business.id} variant="pill" />
+                  </div>
                 </div>
 
                 {business.description && (

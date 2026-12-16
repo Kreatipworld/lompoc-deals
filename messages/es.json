@@ -990,6 +990,8 @@
       "searchWordsEmpty": "Aún no hay búsquedas registradas.",
       "kpiBugs": "Errores abiertos",
       "kpiBugsSub": "reportes del botón Reportar un error",
+      "kpiRequests": "Solicitudes abiertas",
+      "kpiRequestsSub": "búsquedas que nos pidieron agregar",
       "kpiSeo": "Clics de Google",
       "kpiSeoSub": "últimos 28 días · {count} palabras clave",
       "kpiSeoNoData": "Search Console sin conectar"
@@ -1553,6 +1555,15 @@
     "validation": {
       "invalidInput": "Entrada no válida"
     }
+  },
+  "likes": {
+    "like": "Me gusta",
+    "unlike": "Quitar me gusta",
+    "count": "{count, plural, one {A # vecino le gusta} other {A # vecinos les gusta}}",
+    "beFirst": "Dale me gusta",
+    "mostLikedTitle": "Lo más querido esta semana",
+    "mostLikedSubtitle": "Elegido por tus vecinos, un toque a la vez.",
+    "likesShort": "{count, plural, one {# me gusta} other {# me gusta}}"
   },
   "dealCard": {
     "expired": "Vencida",
@@ -2581,6 +2592,15 @@
     "sampleItem3Title": "Nuevo en el pueblo",
     "sampleItem3Category": "Aperturas y lanzamientos",
     "sampleItem3Body": "Lo que acaba de abrir y lo que despega desde la base."
+  },
+  "searchSuggest": {
+    "question": "¿Qué estás buscando?",
+    "placeholder": "¿Qué estás buscando?",
+    "popularTitle": "Lo más buscado esta semana",
+    "openNowTitle": "Abierto ahora",
+    "mostLikedTitle": "Lo más querido",
+    "fallbackQueries": ["tacos", "café", "pizza", "corte de pelo", "plomero", "taller mecánico", "desayuno", "flores"],
+    "examples": ["tacos…", "un buen plomero…", "café…", "un corte de pelo…", "pizza para hoy…", "taller mecánico…", "flores frescas…", "desayuno…"]
   },
   "searchBar": {
     "placeholder": "Buscar ofertas o negocios…",
@@ -3906,6 +3926,21 @@
       "postQ": "¿Cómo vendo algo?",
       "postA": "Toca Publicar una venta, agrega fotos, precio y una descripción corta, y elige la sección que le corresponde. Cuando se aprueba, los vecinos lo encuentran aquí y te escriben."
     }
+  },
+  "askLompoc": {
+    "title": "¿No lo encuentras? Pregúntale a Lompoc",
+    "body": "Dinos que buscas “{query}”. Lo buscamos por la ciudad y lo agregamos.",
+    "button": "Pedir que lo busquen",
+    "sending": "Enviando…",
+    "sentTitle": "Listo, ya estamos en eso",
+    "sentBody": "Vamos a buscar “{query}” en Lompoc y agregar lo que encontremos.",
+    "emailLabel": "¿Quieres que te avisemos? Deja tu correo (opcional)",
+    "emailPlaceholder": "tu@correo.com",
+    "emailSend": "Enviar",
+    "emailSaved": "Gracias. Si lo encontramos, te avisamos.",
+    "badEmail": "Ese correo no se ve bien. Revísalo e intenta de nuevo.",
+    "tooMany": "Son muchas solicitudes por ahora. Intenta de nuevo en un rato.",
+    "error": "No pudimos enviarlo en este momento. Intenta de nuevo."
   },
   "thisWeekend": {
     "metaTitle": "Qué hacer en Lompoc este fin de semana ({dates})",
