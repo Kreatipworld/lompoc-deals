@@ -18,7 +18,7 @@ export type Category = { id: number; name: string; slug: string }
 export default async function BusinessSignupPage({
   searchParams,
 }: {
-  searchParams: { step?: string; canceled?: string; plan?: string }
+  searchParams: { step?: string; canceled?: string; plan?: string; interval?: string }
 }) {
   const t = await getTranslations("signupBusiness")
 
@@ -39,6 +39,8 @@ export default async function BusinessSignupPage({
       : searchParams.plan === "growth" || searchParams.plan === "standard"
         ? "standard"
         : undefined
+  // ?interval=year preselects annual billing (2 months free); default monthly.
+  const initialInterval = searchParams.interval === "year" ? ("year" as const) : undefined
 
   return (
     <>
@@ -79,6 +81,7 @@ export default async function BusinessSignupPage({
           categories={categories}
           initialStep={initialStep}
           initialPlan={initialPlan}
+          initialInterval={initialInterval}
           showCanceled={showCanceled}
         />
       </div>

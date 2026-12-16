@@ -10,6 +10,8 @@ export const dynamic = "force-dynamic"
  * account, so "$99.99 for Plus" can only be verified here, against production.
  * Gated like the crons (bearer CRON_SECRET); scripts/check-production.mjs
  * calls it and goes red when a price drifts from the display amount.
+ * Yearly prices (`standard_year`, `premium_year`) appear only once their env
+ * ids are set — absent means "annual not configured", not an error.
  */
 export async function GET(request: Request) {
   unstable_noStore()
@@ -35,12 +37,16 @@ export async function GET(request: Request) {
     }
   }
 
-  const [standard, premium] = await Promise.all([
+  const [standard, premium, standardYear, premiumYear] = await Promise.all([
     read(TIERS.standard.priceId),
     read(TIERS.premium.priceId),
+    TIERS.standard.yearPriceId ? read(TIERS.standard.yearPriceId) : null,
+    TIERS.premium.yearPriceId ? read(TIERS.premium.yearPriceId) : null,
   ])
   return NextResponse.json({
     standard: { ...standard, display: TIERS.standard.price },
     premium: { ...premium, display: TIERS.premium.price },
+    ...(standardYear ? { standard_year: { ...standardYear, display: TIERS.standard.yearPrice } } : {}),
+    ...(premiumYear ? { premium_year: { ...premiumYear, display: TIERS.premium.yearPrice } } : {}),
   })
 }

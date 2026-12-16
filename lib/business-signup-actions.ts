@@ -10,7 +10,7 @@ import { db } from "@/db/client"
 import { ensureDigestSubscription } from "@/lib/digest-subscribe"
 import { users, businesses, subscriptions } from "@/db/schema"
 import { signIn } from "@/auth"
-import { stripe, validStripeCustomerId, TIERS } from "@/lib/stripe"
+import { stripe, validStripeCustomerId, TIERS, priceIdFor, resolveInterval } from "@/lib/stripe"
 import type { TierKey } from "@/lib/stripe"
 import { getEffectiveTierForUser } from "@/lib/entitlement"
 import { uploadImage } from "@/lib/blob"
@@ -87,6 +87,8 @@ const finalSchema = z.object({
   address: z.string().min(5).optional().or(z.literal("")),
   phone: z.string().optional(),
   plan: z.enum(["free", "standard", "premium"]),
+  // Annual = pay 10 months, get 12. Missing/garbage → monthly.
+  interval: z.enum(["month", "year"]).catch("month"),
 })
 
 export async function businessSignupSubmitAction(
@@ -109,6 +111,7 @@ export async function businessSignupSubmitAction(
     address: formData.get("address") ?? "",
     phone: formData.get("phone") || undefined,
     plan: formData.get("plan") ?? "",
+    interval: formData.get("interval") ?? "month",
   })
 
   if (!parsed.success) {
@@ -117,6 +120,9 @@ export async function businessSignupSubmitAction(
 
   const { ownerFullName, businessName, email, password, categoryId, phone, plan } =
     parsed.data
+  // Only "year" when that tier's yearly price is configured — metadata must
+  // describe what Stripe actually bills.
+  const interval = plan === "free" ? "month" : resolveInterval(plan as TierKey, parsed.data.interval)
   let address = parsed.data.address
 
   if (address) {
@@ -140,7 +146,7 @@ export async function businessSignupSubmitAction(
         // Resume: create a new Stripe checkout for the existing customer
         const baseUrl = process.env.AUTH_URL ?? "http://localhost:3000"
         const tierKey = plan as TierKey
-        const priceId = TIERS[tierKey].priceId
+        const priceId = priceIdFor(tierKey, interval)
         if (priceId) {
           try {
             // Reuse the stored customer only if it exists in the current
@@ -169,8 +175,8 @@ export async function businessSignupSubmitAction(
               line_items: [{ price: priceId, quantity: 1 }],
               success_url: `${baseUrl}/signup/business/profile?userId=${existing.id}&session_id={CHECKOUT_SESSION_ID}`,
               cancel_url: `${baseUrl}/signup/business?step=3&canceled=1`,
-              metadata: { userId: String(existing.id), tier: plan },
-              subscription_data: { metadata: { userId: String(existing.id), tier: plan } },
+              metadata: { userId: String(existing.id), tier: plan, interval },
+              subscription_data: { metadata: { userId: String(existing.id), tier: plan, interval } },
             })
 
             if (!checkoutSession.url) {
@@ -328,7 +334,7 @@ export async function businessSignupSubmitAction(
   }
 
   // Paid plan — Stripe checkout
-  const priceId = TIERS[tierKey].priceId
+  const priceId = priceIdFor(tierKey, interval)
   if (!priceId) {
     // Stripe not configured — create free sub, skip to profile with a notice
     await db.insert(subscriptions).values({
@@ -360,8 +366,8 @@ export async function businessSignupSubmitAction(
       line_items: [{ price: priceId, quantity: 1 }],
       success_url: `${baseUrl}/signup/business/profile?userId=${userId}&session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${baseUrl}/signup/business?step=3&canceled=1`,
-      metadata: { userId: String(userId), tier: plan },
-      subscription_data: { metadata: { userId: String(userId), tier: plan } },
+      metadata: { userId: String(userId), tier: plan, interval },
+      subscription_data: { metadata: { userId: String(userId), tier: plan, interval } },
     })
 
     if (!checkoutSession.url) {

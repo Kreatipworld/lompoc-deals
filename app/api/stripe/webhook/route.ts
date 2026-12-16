@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server"
-import { stripe, TIERS } from "@/lib/stripe"
+import { stripe, TIERS, tierFromAnyPriceId } from "@/lib/stripe"
 import { db } from "@/db/client"
 import { subscriptions, businesses, users } from "@/db/schema"
 import { eq } from "drizzle-orm"
@@ -40,14 +40,6 @@ async function resolveMember(opts: {
   ])
   if (!u?.email) return null
   return { email: u.email, name: (b?.ownerFullName?.trim() || b?.name || "").trim() }
-}
-
-/** Map a Stripe price ID back to the tier key it represents. */
-function tierFromPriceId(priceId: string): TierKey | null {
-  for (const [key, config] of Object.entries(TIERS) as [TierKey, (typeof TIERS)[TierKey]][]) {
-    if (config.priceId && config.priceId === priceId) return key
-  }
-  return null
 }
 
 // Owner, Oct 21 2026: no daily card retries. Stripe retries a failed card every 5 days
@@ -217,9 +209,10 @@ export async function POST(request: Request) {
       if (!byUserId && !customerId) break
 
       // Prefer deriving tier from the active price (handles portal upgrades/downgrades
-      // where metadata.tier may still reflect the original plan).
+      // where metadata.tier may still reflect the original plan). Monthly and
+      // yearly prices both map back to their tier.
       const activePriceId = sub.items?.data?.[0]?.price?.id
-      const tierFromPrice = activePriceId ? tierFromPriceId(activePriceId) : null
+      const tierFromPrice = activePriceId ? tierFromAnyPriceId(activePriceId) : null
       const tier = tierFromPrice ?? ((sub.metadata?.tier ?? "free") as TierKey)
       const periodEnd = getPeriodEnd(sub)
 

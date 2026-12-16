@@ -26,6 +26,7 @@ function SubmitButton({ label, pendingLabel }: { label: string; pendingLabel: st
 export function SignupForm({
   claimSlug,
   defaultPlan,
+  defaultInterval,
   defaultEmail,
   showCanceled,
   submitLabel,
@@ -33,6 +34,8 @@ export function SignupForm({
 }: {
   claimSlug?: string | null
   defaultPlan?: string | null
+  /** ?interval=year sends a paid-plan signup to the annual price (2 months free). */
+  defaultInterval?: string | null
   /** Invite links pre-associate the owner's email — they only pick a password. */
   defaultEmail?: string | null
   showCanceled?: boolean
@@ -58,6 +61,7 @@ export function SignupForm({
       {(defaultPlan === "standard" || defaultPlan === "premium") && (
         <input type="hidden" name="checkoutPlan" value={defaultPlan} />
       )}
+      {defaultInterval === "year" && <input type="hidden" name="checkoutInterval" value="year" />}
 
       {showCanceled && (
         <p className="rounded-lg bg-amber-50 border border-amber-200 px-3 py-2 text-sm text-amber-800">

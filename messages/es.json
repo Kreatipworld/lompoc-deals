@@ -795,7 +795,8 @@
       "body": "Por unos {perDay} al día, Growth te pone frente a los locales — destacado en el correo del lunes, visible en la búsqueda local, tus vistas y clics en un panel, y cupones reales cuando los quieras.",
       "freeNote": "Miembros como Eddie's Grill, Wm Rieck Plumbing, Lompoc Valley Florist y Vargas Jewelers ya están dentro.",
       "ctaLabel": "Reclama tu página y hazte miembro",
-      "realEstateLink": "¿Agente de bienes raíces? Mira el plan Plus para publicar casas →"
+      "realEstateLink": "¿Agente de bienes raíces? Mira el plan Plus para publicar casas →",
+      "annualLine": "o ${price}/año — {count} meses gratis"
     },
     "finalCta": {
       "h2": "¿Listo para que te",
@@ -1164,7 +1165,12 @@
       "back": "Atrás",
       "plusContact": "Hablemos",
       "plusContactCta": "Contáctanos →",
-      "plusTagline": "Para inmobiliarias, agentes y negocios que quieren el primer lugar."
+      "plusTagline": "Para inmobiliarias, agentes y negocios que quieren el primer lugar.",
+      "monthly": "Mensual",
+      "annual": "Anual",
+      "monthsFree": "{count} meses gratis",
+      "perYear": "/año",
+      "annualNote": "Paga 10 meses y recibe 12 · unos ${monthly}/mes"
     },
     "step3": {
       "canceledBanner": "El pago fue cancelado. Elige un plan e inténtalo de nuevo.",
@@ -1174,7 +1180,8 @@
       "stripeComingSoonBody": "El procesamiento de pagos aún no está completamente configurado. Tu cuenta se creará en el plan Free y se actualizará automáticamente una vez que se habilite la facturación.",
       "paidPlanBody": "Te redirigiremos de forma segura a Stripe para completar el pago. Cancela en cualquier momento.",
       "back": "Atrás",
-      "signInLink": "Iniciar sesión"
+      "signInLink": "Iniciar sesión",
+      "annualSummary": "se cobra una vez al año — {count} meses gratis"
     },
     "successMoment": {
       "accountCreated": "Cuenta creada",
@@ -2019,7 +2026,18 @@
     "paid": "Pagado",
     "view": "Ver",
     "historyHint": "Tus facturas recientes. Usa Gestionar suscripción para el historial completo, actualizar tu tarjeta o cancelar.",
-    "keepPlan": "Conserva {name} — agrega tu tarjeta"
+    "keepPlan": "Conserva {name} — agrega tu tarjeta",
+    "switchedBanner": "Plan actualizado — tu nuevo precio empieza hoy.",
+    "billingCadence": "Frecuencia de pago",
+    "monthly": "Mensual",
+    "annual": "Anual",
+    "monthsFree": "{count} meses gratis",
+    "perYear": "/año",
+    "annualNote": "Paga 10 meses y recibe 12 · unos ${monthly}/mes",
+    "switchToAnnual": "Cambiar a anual — {count} meses gratis",
+    "updating": "Actualizando tu plan…",
+    "paymentFailed": "No pudimos hacer el cobro a tu tarjeta. Actualízala en Gestionar suscripción y vuelve a intentarlo.",
+    "alreadyOnPlan": "Ya estás en este plan."
   },
   "dashboardStats": {
     "title": "Estadísticas",

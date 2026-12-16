@@ -1,12 +1,13 @@
 import { auth } from "@/auth"
 import { db } from "@/db/client"
 import { subscriptions, deals } from "@/db/schema"
-import { TIERS, stripe } from "@/lib/stripe"
+import { TIERS, stripe, ANNUAL_MONTHS_FREE, type BillingInterval, type TierKey } from "@/lib/stripe"
 import { getPlanFeatures } from "@/lib/plan-features"
 import { getEffectiveTierForUser } from "@/lib/entitlement"
 import { eq, and, gt, sql } from "drizzle-orm"
 import { CreditCard, Check, AlertCircle, CheckCircle2, BarChart2, ExternalLink, Star, Zap, FileText } from "lucide-react"
 import BillingActions from "./billing-actions"
+import PlanGrid, { type PlanCard } from "./plan-grid"
 import { getTranslations } from "next-intl/server"
 
 export const metadata = { title: "Billing" }
@@ -14,7 +15,7 @@ export const metadata = { title: "Billing" }
 export default async function BillingPage({
   searchParams,
 }: {
-  searchParams: { success?: string; canceled?: string }
+  searchParams: { success?: string; canceled?: string; switched?: string }
 }) {
   const [session, t] = await Promise.all([auth(), getTranslations("dashboardBilling")])
   const userId = Number(session!.user!.id)
@@ -47,6 +48,19 @@ export default async function BillingPage({
     }
   }
 
+  // Monthly or annual? Only the live Stripe subscription knows (the row has no
+  // interval column). Fail soft: unknown → the card shows the monthly price.
+  let currentInterval: BillingInterval | null = null
+  if (sub?.stripeSubscriptionId) {
+    try {
+      const live = await stripe.subscriptions.retrieve(sub.stripeSubscriptionId)
+      const recurring = live.items.data[0]?.price?.recurring?.interval
+      if (recurring === "year" || recurring === "month") currentInterval = recurring
+    } catch (err) {
+      console.error("[billing] subscription retrieve failed:", err)
+    }
+  }
+
   const isActive = sub?.status === "active" || sub?.status === "trialing"
   const isTrialing = sub?.status === "trialing"
   // Base entitlements on the effective tier so comps, trials, and grace-period
@@ -68,6 +82,15 @@ export default async function BillingPage({
       .where(and(eq(deals.businessId, biz.id), gt(deals.expiresAt, now)))
     activeDealCount = result[0]?.count ?? 0
   }
+
+  // Serializable slice of TIERS for the client grid (no env-backed price ids).
+  const plans: PlanCard[] = (Object.keys(TIERS) as TierKey[]).map((key) => ({
+    key,
+    name: TIERS[key].name,
+    price: TIERS[key].price,
+    yearPrice: TIERS[key].yearPrice,
+    features: TIERS[key].features,
+  }))
 
   const dealLimit = tierConfig.dealLimit
   const usagePct = dealLimit === Infinity ? 0 : Math.min((activeDealCount / dealLimit) * 100, 100)
@@ -94,6 +117,13 @@ export default async function BillingPage({
         <div className="flex items-center gap-2.5 rounded-2xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-800 dark:border-green-900 dark:bg-green-950/30 dark:text-green-300">
           <CheckCircle2 className="h-4 w-4 shrink-0" />
           {t("successBanner")}
+        </div>
+      )}
+
+      {searchParams.switched && (
+        <div className="flex items-center gap-2.5 rounded-2xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-800 dark:border-green-900 dark:bg-green-950/30 dark:text-green-300">
+          <CheckCircle2 className="h-4 w-4 shrink-0" />
+          {t("switchedBanner")}
         </div>
       )}
 
@@ -127,7 +157,11 @@ export default async function BillingPage({
             <h2 className="mt-1 font-display text-2xl font-semibold tracking-tight">
               {tierConfig.name}
               <span className="ml-2 text-base font-normal text-muted-foreground">
-                {tierConfig.price === 0 ? "" : `$${tierConfig.price}/mo`}
+                {tierConfig.price === 0
+                  ? ""
+                  : currentInterval === "year"
+                    ? `$${tierConfig.yearPrice.toFixed(2)}${t("perYear")}`
+                    : `$${tierConfig.price}/mo`}
               </span>
             </h2>
             {sub?.currentPeriodEnd && (
@@ -271,88 +305,16 @@ export default async function BillingPage({
         </div>
       )}
 
-      {/* Pricing tiers */}
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        {(Object.entries(TIERS) as [keyof typeof TIERS, (typeof TIERS)[keyof typeof TIERS]][]).map(
-          ([key, tier]) => (
-            <div
-              key={key}
-              className={`relative flex flex-col rounded-3xl border bg-card p-6 shadow-sm transition ${
-                currentTier === key ? "border-primary ring-1 ring-primary/30" : ""
-              }`}
-            >
-              {key === "standard" && (
-                <div className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full border border-primary/30 bg-primary px-3 py-0.5 text-xs font-semibold text-primary-foreground">
-                  {t("mostPopular")}
-                </div>
-              )}
-              <div className="flex-1">
-                <div className="font-display text-lg font-semibold">{tier.name}</div>
-                <div className="mt-1">
-                  {tier.price === 0 ? (
-                    <span className="font-display text-3xl font-bold">{tier.price === 0 ? "Free" : ""}</span>
-                  ) : (
-                    <>
-                      <span className="font-display text-3xl font-bold">${tier.price}</span>
-                      <span className="text-sm text-muted-foreground">/mo</span>
-                    </>
-                  )}
-                </div>
-                {(key === "standard" || key === "premium") && (
-                  <p className="mt-1.5 text-xs font-semibold text-primary">
-                    {t("trial", { price: tier.price.toFixed(2) })}
-                  </p>
-                )}
-                <ul className="mt-4 space-y-2">
-                  {tier.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2 text-sm">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="mt-6">
-                {currentTier === key ? (
-                  compedNoSub && key !== "free" ? (
-                    // Their plan is a courtesy override — one button to make it
-                    // permanent by adding a card. Checkout carries no trial.
-                    <BillingActions
-                      hasSubscription={false}
-                      mode="subscribe"
-                      tier={key}
-                      label={t("keepPlan", { name: tier.name })}
-                    />
-                  ) : (
-                    <div className="w-full rounded-xl bg-primary/10 py-2 text-center text-sm font-medium text-primary">
-                      {t("currentPlanLabel")}
-                    </div>
-                  )
-                ) : key === "free" ? (
-                  // Reached only when the effective tier is paid (the current-plan
-                  // branch handles free). A downgrade must go through Stripe's
-                  // cancel flow, so route to the billing portal instead of firing a
-                  // subscribe(free) checkout. Comps have no sub to manage.
-                  sub ? <BillingActions hasSubscription mode="manage" /> : null
-                ) : (
-                  <BillingActions
-                    hasSubscription={!!sub}
-                    mode="subscribe"
-                    tier={key}
-                    label={
-                      sub && sub.tier !== "free"
-                        ? t("switchTo", { name: tier.name })
-                        : key === "premium"
-                          ? t("getPlus")
-                          : t("getStarted")
-                    }
-                  />
-                )}
-              </div>
-            </div>
-          )
-        )}
-      </div>
+      {/* Pricing tiers — Monthly / Annual toggle lives in the client grid */}
+      <PlanGrid
+        plans={plans}
+        currentTier={currentTier}
+        hasSub={!!sub}
+        subTier={(sub?.tier as TierKey | undefined) ?? null}
+        currentInterval={currentInterval}
+        compedNoSub={compedNoSub}
+        monthsFree={ANNUAL_MONTHS_FREE}
+      />
     </div>
   )
 }

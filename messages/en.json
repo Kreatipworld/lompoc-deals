@@ -795,7 +795,8 @@
       "body": "For about {perDay} a day, Growth puts you in front of locals — featured in the Monday email, showcased in local search, your views and clicks in a dashboard, plus real coupons whenever you want them.",
       "freeNote": "Members like Eddie's Grill, Wm Rieck Plumbing, Lompoc Valley Florist, and Vargas Jewelers are already in.",
       "ctaLabel": "Claim your page & become a member",
-      "realEstateLink": "Real estate agent? See the Plus plan for home listings →"
+      "realEstateLink": "Real estate agent? See the Plus plan for home listings →",
+      "annualLine": "or ${price}/year — {count} months free"
     },
     "finalCta": {
       "h2": "Ready to be found",
@@ -1164,7 +1165,12 @@
       "back": "Back",
       "plusContact": "Let's talk",
       "plusContactCta": "Contact us →",
-      "plusTagline": "For brokerages, agents, and businesses that want top placement."
+      "plusTagline": "For brokerages, agents, and businesses that want top placement.",
+      "monthly": "Monthly",
+      "annual": "Annual",
+      "monthsFree": "{count} months free",
+      "perYear": "/yr",
+      "annualNote": "Pay for 10 months, get 12 · about ${monthly}/mo"
     },
     "step3": {
       "canceledBanner": "Payment was cancelled. Choose a plan and try again.",
@@ -1174,7 +1180,8 @@
       "stripeComingSoonBody": "Payment processing isn't fully configured yet. Your account will be created on the Free plan and upgraded automatically once billing is enabled.",
       "paidPlanBody": "You'll be securely redirected to Stripe to complete payment. Cancel anytime.",
       "back": "Back",
-      "signInLink": "Sign in"
+      "signInLink": "Sign in",
+      "annualSummary": "billed yearly — {count} months free"
     },
     "successMoment": {
       "accountCreated": "Account created",
@@ -2019,7 +2026,18 @@
     "paid": "Paid",
     "view": "View",
     "historyHint": "Your recent invoices. Use Manage subscription for the full history, to update your card, or to cancel.",
-    "keepPlan": "Keep {name} — add your card"
+    "keepPlan": "Keep {name} — add your card",
+    "switchedBanner": "Plan updated — your new price starts today.",
+    "billingCadence": "Billing cadence",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "monthsFree": "{count} months free",
+    "perYear": "/yr",
+    "annualNote": "Pay for 10 months, get 12 · about ${monthly}/mo",
+    "switchToAnnual": "Switch to annual — {count} months free",
+    "updating": "Updating your plan…",
+    "paymentFailed": "We couldn't charge your card. Update it under Manage subscription, then try again.",
+    "alreadyOnPlan": "You're already on this plan."
   },
   "dashboardStats": {
     "title": "Stats",

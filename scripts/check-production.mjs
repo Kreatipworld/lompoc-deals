@@ -352,6 +352,20 @@ if (!process.env.CRON_SECRET) {
       else if (p.interval !== "month") fail(`${label} price ${p.id} bills per ${p.interval}, not monthly`)
       else pass(`${label} charges $${cents / 100}/month (live, ${p.id})`)
     }
+    // Annual prices (pay 10 months, get 12) are optional: the route only returns
+    // them once STRIPE_PRICE_*_YEAR is set. Absent = skip; present = must match.
+    const expectYear = { standard_year: 39990, premium_year: 99990 }
+    for (const [key, cents] of Object.entries(expectYear)) {
+      const p = prices[key]
+      const label = key === "standard_year" ? "Growth annual" : "Plus annual"
+      if (!p) { console.log(`  – ${label}: not configured (skipped)`); continue }
+      if (p.error) fail(`${label}: ${p.error}`)
+      else if (p.unit_amount !== cents) fail(`${label} charges $${(p.unit_amount ?? 0) / 100} but the page says $${cents / 100}`)
+      else if (!p.active) fail(`${label} price ${p.id} is inactive in Stripe`)
+      else if (!p.livemode) fail(`${label} price ${p.id} is a TEST price`)
+      else if (p.interval !== "year") fail(`${label} price ${p.id} bills per ${p.interval}, not yearly`)
+      else pass(`${label} charges $${cents / 100}/year (live, ${p.id})`)
+    }
   } catch (err) {
     fail(`stripe price check failed: ${err.message}`)
   }

@@ -14,7 +14,7 @@ import { ensureDigestSubscription } from "@/lib/digest-subscribe"
 import { users, businessClaims, subscriptions, passwordResetTokens } from "@/db/schema"
 import { isUnclaimedBusiness } from "@/lib/business-ownership"
 import { signIn, signOut } from "@/auth"
-import { stripe, TIERS } from "@/lib/stripe"
+import { stripe, priceIdFor, resolveInterval } from "@/lib/stripe"
 import { sendPasswordResetEmail, notifyPlatform, sendWelcomeEmail } from "@/lib/email"
 import { getCurrentLocale } from "@/lib/i18n-helpers"
 import { track } from "@/lib/analytics/track"
@@ -172,7 +172,12 @@ export async function signupAction(
         ? checkoutPlanRaw
         : null
   if (checkoutTier && newUserId && dbRole === "business") {
-    const priceId = TIERS[checkoutTier].priceId
+    // checkoutInterval=year → annual price (2 months free) when it is configured.
+    const interval = resolveInterval(
+      checkoutTier,
+      formData.get("checkoutInterval")?.toString() === "year" ? "year" : "month"
+    )
+    const priceId = priceIdFor(checkoutTier, interval)
     const baseUrl = process.env.AUTH_URL ?? "http://localhost:3000"
 
     if (priceId) {
@@ -198,9 +203,9 @@ export async function signupAction(
           cancel_url: claimSlug
             ? `${baseUrl}/dashboard/billing?canceled=1`
             : `${baseUrl}/signup?plan=${checkoutTier}&canceled=1`,
-          metadata: { userId: String(newUserId), tier: checkoutTier },
+          metadata: { userId: String(newUserId), tier: checkoutTier, interval },
           subscription_data: {
-            metadata: { userId: String(newUserId), tier: checkoutTier },
+            metadata: { userId: String(newUserId), tier: checkoutTier, interval },
           },
         })
         if (!checkoutSession.url) {

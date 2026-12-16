@@ -22,7 +22,7 @@ import {
   businessSignupSubmitAction,
   type BizSignupState,
 } from "@/lib/business-signup-actions"
-import { TIERS } from "@/lib/stripe"
+import { TIERS, ANNUAL_MONTHS_FREE, type BillingInterval } from "@/lib/stripe"
 import { DURATION, EASE, usePrefersReducedMotion } from "@/lib/motion"
 import type { Category } from "./page"
 import { SuccessCheck } from "@/components/motion/success-check"
@@ -277,10 +277,12 @@ function Step2({
   onNext,
   onBack,
   defaultPlan,
+  defaultInterval,
 }: {
-  onNext: (plan: "free" | "standard" | "premium") => void
+  onNext: (plan: "free" | "standard" | "premium", interval: BillingInterval) => void
   onBack: () => void
   defaultPlan: "free" | "standard" | "premium"
+  defaultInterval: BillingInterval
 }) {
   const t = useTranslations("signupBusiness")
   // Growth is the default; Plus is the self-serve listings tier (?plan=plus).
@@ -288,6 +290,30 @@ function Step2({
   const [selected, setSelected] = useState<"standard" | "premium">(
     defaultPlan === "premium" ? "premium" : "standard"
   )
+  // Monthly by default; ?interval=year preselects annual (pay 10, get 12).
+  const [interval, setCadence] = useState<BillingInterval>(defaultInterval)
+  const annual = interval === "year"
+
+  // Price block shared by both cards: big number + cadence + the one-liner.
+  const priceBlock = (tier: "standard" | "premium") => {
+    const cfg = TIERS[tier]
+    const price = annual ? cfg.yearPrice : cfg.price
+    return (
+      <>
+        <div className="mt-1 flex items-baseline gap-1">
+          <span className="font-display text-4xl font-bold tracking-tight">${price.toFixed(2)}</span>
+          <span className="text-sm text-muted-foreground">
+            {annual ? t("step2.perYear") : t("step2.perMonth")}
+          </span>
+        </div>
+        <p className="mt-1.5 text-xs font-semibold text-success">
+          {annual
+            ? t("step2.annualNote", { monthly: (cfg.yearPrice / 12).toFixed(2) })
+            : t("step2.trial", { price: cfg.price.toFixed(2) })}
+        </p>
+      </>
+    )
+  }
 
   // Reusable selected-state indicator: an empty circle that fills with a check.
   const selectDot = (active: boolean) => (
@@ -323,6 +349,34 @@ function Step2({
   // while this step is mounted (see app/[locale]/(auth)/layout.tsx).
   return (
     <div data-wide-step className="space-y-6">
+      {/* Monthly / Annual toggle */}
+      <div className="flex justify-center">
+        <div role="group" className="inline-flex rounded-full border border-border bg-card p-1 shadow-sm">
+          {(["month", "year"] as const).map((i) => (
+            <button
+              key={i}
+              type="button"
+              aria-pressed={interval === i}
+              onClick={() => setCadence(i)}
+              className={`rounded-full px-4 py-1.5 text-sm font-medium transition ${
+                interval === i ? "bg-primary text-primary-foreground shadow" : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              {i === "month" ? t("step2.monthly") : t("step2.annual")}
+              {i === "year" && (
+                <span
+                  className={`ml-2 rounded-full px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${
+                    interval === i ? "bg-primary-foreground/20" : "bg-success/15 text-success"
+                  }`}
+                >
+                  {t("step2.monthsFree", { count: ANNUAL_MONTHS_FREE })}
+                </span>
+              )}
+            </button>
+          ))}
+        </div>
+      </div>
+
       {/* pt-3 keeps the floating "most popular" badge from crowding the step bar */}
       <div className="grid grid-cols-1 gap-4 pt-3 md:grid-cols-2">
         {/* Free is no longer offered self-serve — Growth is the membership. The "free" plan
@@ -345,15 +399,7 @@ function Step2({
           <div className="font-display text-lg font-semibold text-primary">
             {TIERS.standard.name}
           </div>
-          <div className="mt-1 flex items-baseline gap-1">
-            <span className="font-display text-4xl font-bold tracking-tight">
-              ${TIERS.standard.price}
-            </span>
-            <span className="text-sm text-muted-foreground">{t("step2.perMonth")}</span>
-          </div>
-          <p className="mt-1.5 text-xs font-semibold text-success">
-            {t("step2.trial", { price: TIERS.standard.price.toFixed(2) })}
-          </p>
+          {priceBlock("standard")}
           {featureList(TIERS.standard.features, false)}
         </button>
 
@@ -371,15 +417,7 @@ function Step2({
           <Crown className="absolute left-6 -top-3 h-6 w-6 rounded-full bg-card p-1 text-gold" />
           {selectDot(selected === "premium")}
           <div className="font-display text-lg font-semibold">{TIERS.premium.name}</div>
-          <div className="mt-1 flex items-baseline gap-1">
-            <span className="font-display text-4xl font-bold tracking-tight">
-              ${TIERS.premium.price}
-            </span>
-            <span className="text-sm text-muted-foreground">{t("step2.perMonth")}</span>
-          </div>
-          <p className="mt-1.5 text-xs font-semibold text-success">
-            {t("step2.trial", { price: TIERS.premium.price.toFixed(2) })}
-          </p>
+          {priceBlock("premium")}
           <p className="mt-1 text-xs font-medium text-muted-foreground">{t("step2.plusTagline")}</p>
           {featureList(TIERS.premium.features, false)}
         </button>
@@ -396,7 +434,7 @@ function Step2({
         </button>
         <button
           type="button"
-          onClick={() => onNext(selected)}
+          onClick={() => onNext(selected, interval)}
           className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-full bg-primary text-sm font-medium text-primary-foreground shadow-sm transition hover:bg-primary/90"
         >
           {t("step2.continueWith", { planName: TIERS[selected].name })}
@@ -411,11 +449,13 @@ function Step2({
 
 function Step3({
   plan,
+  interval,
   step1Data,
   onBack,
   showCanceled,
 }: {
   plan: "free" | "standard" | "premium"
+  interval: BillingInterval
   step1Data: Record<string, string>
   onBack: () => void
   showCanceled: boolean
@@ -442,6 +482,7 @@ function Step3({
           <input key={k} type="hidden" name={k} value={v} />
         ))}
         <input type="hidden" name="plan" value={plan} />
+        <input type="hidden" name="interval" value={interval} />
 
         {showCanceled && (
           <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
@@ -466,8 +507,16 @@ function Step3({
         ) : (
           <div className="rounded-2xl border border-border bg-card p-5 text-sm">
             <p className="font-semibold">
-              {TIERS[plan].name} — ${TIERS[plan].price}/mo
+              {TIERS[plan].name} —{" "}
+              {interval === "year"
+                ? `$${TIERS[plan].yearPrice.toFixed(2)}${t("step2.perYear")}`
+                : `$${TIERS[plan].price}/mo`}
             </p>
+            {interval === "year" && (
+              <p className="mt-0.5 text-xs font-medium text-success">
+                {t("step3.annualSummary", { count: ANNUAL_MONTHS_FREE })}
+              </p>
+            )}
             <p className="mt-1 text-muted-foreground">
               {t("step3.paidPlanBody")}
             </p>
@@ -583,12 +632,15 @@ export function BusinessSignupWizard({
   categories,
   initialStep,
   initialPlan,
+  initialInterval,
   showCanceled,
 }: {
   categories: Category[]
   initialStep: number
   /** Plan named in the URL (?plan=plus). Undefined = Growth default, remembered selection allowed. */
   initialPlan?: "standard" | "premium"
+  /** Cadence named in the URL (?interval=year). Undefined = monthly, remembered selection allowed. */
+  initialInterval?: BillingInterval
   showCanceled: boolean
 }) {
   const t = useTranslations("signupBusiness")
@@ -596,6 +648,7 @@ export function BusinessSignupWizard({
   const [step, setStep] = useState(initialStep)
   const [step1Data, setStep1Data] = useState<Record<string, string>>({})
   const [plan, setPlan] = useState<"free" | "standard" | "premium">(initialPlan ?? "standard")
+  const [interval, setCadence] = useState<BillingInterval>(initialInterval ?? "month")
 
   const stepContainerRef = useRef<HTMLDivElement>(null)
   const prevStepRef = useRef(step)
@@ -638,6 +691,8 @@ export function BusinessSignupWizard({
       // A plan named in the URL wins over a remembered selection (the realtor
       // link must land on Plus even after an earlier Growth visit).
       if (savedPlan && !initialPlan) setPlan(savedPlan)
+      const savedInterval = sessionStorage.getItem("bizSignupInterval")
+      if ((savedInterval === "month" || savedInterval === "year") && !initialInterval) setCadence(savedInterval)
     } catch {
       // ignore – sessionStorage unavailable (private mode, etc.)
     }
@@ -653,6 +708,10 @@ export function BusinessSignupWizard({
   useEffect(() => {
     try { sessionStorage.setItem("bizSignupPlan", plan) } catch {}
   }, [plan])
+
+  useEffect(() => {
+    try { sessionStorage.setItem("bizSignupInterval", interval) } catch {}
+  }, [interval])
 
   const STEP_LABELS = [
     t("stepLabels.accountInfo"),
@@ -690,8 +749,10 @@ export function BusinessSignupWizard({
         {step === 1 && (
           <Step2
             defaultPlan={plan}
-            onNext={(p) => {
+            defaultInterval={interval}
+            onNext={(p, i) => {
               setPlan(p)
+              setCadence(i)
               goToStep(2)
             }}
             onBack={() => goToStep(0)}
@@ -700,6 +761,7 @@ export function BusinessSignupWizard({
         {step === 2 && (
           <Step3
             plan={plan}
+            interval={interval}
             step1Data={step1Data}
             showCanceled={showCanceled}
             onBack={() => goToStep(1)}
