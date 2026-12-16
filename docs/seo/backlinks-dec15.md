@@ -28,3 +28,21 @@ Links we already control: IG/TikTok/FB bios, the reel captions (link in bio), FB
 
 ## Measure
 Weekly scoreboard (scripts/scoreboard.mjs): GSC clicks/impressions for both URLs; referring domains from GSC Links report; `?src=lompoc-locals-w51` sessions.
+
+## The four notes (Andres sends these from his own email or as an IG/FB DM; hello@ is limited to business emails)
+
+**1. Lompoc Trails** (info@ via lompochikeandbike.com contact form, or IG @lompoc_trails DM)
+> Subject: A 3D flyover of the new trails, yours to use
+> Hi Lompoc Trails team. Congratulations on Saturday. Lompoc Locals made a 30-second 3D flyover of the Bodger Trail network from the real elevation data, plus a bilingual story with the opening details and how to volunteer: lompoclocals.com/blog/lompoc-trails-grand-opening-bodger-trail-2026. Feel free to embed the video and link the story from your site or newsletter; I can send the 4K file. See you at the ribbon cutting. — Andres, Lompoc Locals
+
+**2. Supervisor Hartmann's office** (Third District office email / newsletter editor)
+> Subject: Lompoc Trails opening: a story and video for the District newsletter
+> Hello. Lompoc Locals, the local directory and events site for Lompoc, published a bilingual story on Saturday's Bodger Trail grand opening, with a 3D flyover of the new trails: lompoclocals.com/blog/lompoc-trails-grand-opening-bodger-trail-2026 (Spanish: lompoclocals.com/es/blog/…). If it is useful for the District newsletter or site, please link or embed it; happy to provide the video file. Thank you for backing the project. — Andres, Lompoc Locals
+
+**3. Noozhawk / Lompoc Record** (community contributions desk)
+> Subject: Community video: the new Lompoc trails in 3D
+> Hi. For your Lompoc Trails coverage: Lompoc Locals built a 30-second 3D flyover of the expanded Bodger Trail network from public elevation and trail data, and a story with the climb numbers and the volunteer history: lompoclocals.com/blog/lompoc-trails-grand-opening-bodger-trail-2026. You are welcome to embed or link it with credit to Lompoc Locals; the 4K file is available. — Andres, Lompoc Locals
+
+**4. Lompoc Valley Historical Society** (lompochistory.org contact)
+> Subject: We credited you in "Five People Who Made Lompoc"
+> Hello. Lompoc Locals published a bilingual piece on five people who shaped the town (Payeras, Pacomio, Broughton, Burpee, Mary Ryon), sourced in part from the Society's materials and credited: lompoclocals.com/blog/five-people-who-made-lompoc. If you keep a page of local history resources, a link would help Lompoc residents find it, and corrections are welcome. — Andres, Lompoc Locals
