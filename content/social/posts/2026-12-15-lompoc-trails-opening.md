@@ -31,7 +31,7 @@ slower camera; aerial cut to one 5.7 s sunrise shot; sign-off over the topo map;
 **V6 (Andres 6:33 PM PT: contour map 'confusing, make it clearer'):** the topo contours become a flat labelled satellite map (Lompoc, Trailhead pin, gold Bodger Trail),
 sharp at start, blurred behind the graphic/poster/sign-off scenes. Build: `v6/`.
 
-**Status:** v6 rendering (v5…v2 kept); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+**Status:** v6 rendered + sound checked, preview sent Dec 15 7:12 PM PT (v5…v2 kept); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
