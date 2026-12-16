@@ -278,11 +278,13 @@ function Step2({
   onBack,
   defaultPlan,
   defaultInterval,
+  annualAvailable,
 }: {
   onNext: (plan: "free" | "standard" | "premium", interval: BillingInterval) => void
   onBack: () => void
   defaultPlan: "free" | "standard" | "premium"
   defaultInterval: BillingInterval
+  annualAvailable: boolean
 }) {
   const t = useTranslations("signupBusiness")
   // Growth is the default; Plus is the self-serve listings tier (?plan=plus).
@@ -291,8 +293,8 @@ function Step2({
     defaultPlan === "premium" ? "premium" : "standard"
   )
   // Monthly by default; ?interval=year preselects annual (pay 10, get 12).
-  const [interval, setCadence] = useState<BillingInterval>(defaultInterval)
-  const annual = interval === "year"
+  const [interval, setCadence] = useState<BillingInterval>(annualAvailable ? defaultInterval : "month")
+  const annual = annualAvailable && interval === "year"
 
   // Price block shared by both cards: big number + cadence + the one-liner.
   const priceBlock = (tier: "standard" | "premium") => {
@@ -350,6 +352,7 @@ function Step2({
   return (
     <div data-wide-step className="space-y-6">
       {/* Monthly / Annual toggle */}
+      {annualAvailable && (
       <div className="flex justify-center">
         <div role="group" className="inline-flex rounded-full border border-border bg-card p-1 shadow-sm">
           {(["month", "year"] as const).map((i) => (
@@ -376,6 +379,7 @@ function Step2({
           ))}
         </div>
       </div>
+      )}
 
       {/* pt-3 keeps the floating "most popular" badge from crowding the step bar */}
       <div className="grid grid-cols-1 gap-4 pt-3 md:grid-cols-2">
@@ -633,6 +637,7 @@ export function BusinessSignupWizard({
   initialStep,
   initialPlan,
   initialInterval,
+  annualAvailable = false,
   showCanceled,
 }: {
   categories: Category[]
@@ -641,6 +646,8 @@ export function BusinessSignupWizard({
   initialPlan?: "standard" | "premium"
   /** Cadence named in the URL (?interval=year). Undefined = monthly, remembered selection allowed. */
   initialInterval?: BillingInterval
+  /** Yearly Stripe prices exist; false keeps the wizard monthly-only. */
+  annualAvailable?: boolean
   showCanceled: boolean
 }) {
   const t = useTranslations("signupBusiness")
@@ -750,6 +757,7 @@ export function BusinessSignupWizard({
           <Step2
             defaultPlan={plan}
             defaultInterval={interval}
+            annualAvailable={annualAvailable}
             onNext={(p, i) => {
               setPlan(p)
               setCadence(i)

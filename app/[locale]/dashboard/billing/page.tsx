@@ -1,7 +1,7 @@
 import { auth } from "@/auth"
 import { db } from "@/db/client"
 import { subscriptions, deals } from "@/db/schema"
-import { TIERS, stripe, ANNUAL_MONTHS_FREE, type BillingInterval, type TierKey } from "@/lib/stripe"
+import { TIERS, stripe, ANNUAL_MONTHS_FREE, type BillingInterval, type TierKey, annualAvailable } from "@/lib/stripe"
 import { getPlanFeatures } from "@/lib/plan-features"
 import { getEffectiveTierForUser } from "@/lib/entitlement"
 import { eq, and, gt, sql } from "drizzle-orm"
@@ -314,6 +314,7 @@ export default async function BillingPage({
         currentInterval={currentInterval}
         compedNoSub={compedNoSub}
         monthsFree={ANNUAL_MONTHS_FREE}
+        annualAvailable={annualAvailable()}
       />
     </div>
   )

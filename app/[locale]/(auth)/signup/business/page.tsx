@@ -1,3 +1,4 @@
+import { annualAvailable } from "@/lib/stripe"
 import { db } from "@/db/client"
 import { Store } from "lucide-react"
 import { Link } from "@/i18n/navigation"
@@ -82,6 +83,7 @@ export default async function BusinessSignupPage({
           initialStep={initialStep}
           initialPlan={initialPlan}
           initialInterval={initialInterval}
+          annualAvailable={annualAvailable()}
           showCanceled={showCanceled}
         />
       </div>

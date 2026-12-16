@@ -21,7 +21,7 @@ import { events } from "@/db/schema"
 import { rawPageViews } from "@/lib/analytics/engaged"
 import { getSiteStats } from "@/lib/queries"
 import { getDigestPartners } from "@/lib/digest"
-import { TIERS, ANNUAL_MONTHS_FREE } from "@/lib/stripe"
+import { TIERS, ANNUAL_MONTHS_FREE, annualAvailable } from "@/lib/stripe"
 import { pageAlternates } from "@/lib/seo"
 import { BrandLogo } from "@/components/brand-logo"
 import { SafeImage } from "@/components/safe-image"
@@ -433,12 +433,14 @@ export default async function PartnersPage({
             {t("pricing.trial", { price: growthPrice.toFixed(2) })}
           </p>
           {/* Annual: pay 10 months, get 12. The link lands step 2 on the yearly price. */}
+          {annualAvailable() && (
           <Link
             href="/signup/business?plan=growth&interval=year"
             className="mt-1 inline-block text-sm font-medium text-muted-foreground underline-offset-4 hover:text-primary hover:underline"
           >
             {t("pricing.annualLine", { price: TIERS.standard.yearPrice.toFixed(2), count: ANNUAL_MONTHS_FREE })}
           </Link>
+          )}
           <p className="mt-5 text-sm leading-relaxed text-muted-foreground sm:text-base">
             {t("pricing.body", { perDay })}
           </p>

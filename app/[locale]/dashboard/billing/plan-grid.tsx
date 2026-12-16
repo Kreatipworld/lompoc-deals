@@ -26,6 +26,8 @@ type Props = {
   /** Paid tier by courtesy override, no subscription row. */
   compedNoSub: boolean
   monthsFree: number
+  /** Yearly prices exist in Stripe; false hides the Annual option entirely. */
+  annualAvailable: boolean
 }
 
 /**
@@ -40,15 +42,17 @@ export default function PlanGrid({
   currentInterval,
   compedNoSub,
   monthsFree,
+  annualAvailable,
 }: Props) {
   const t = useTranslations("dashboardBilling")
   const [interval, setCadence] = useState<BillingInterval>(currentInterval === "year" ? "year" : "month")
-  const annual = interval === "year"
-  const payingMonthly = hasSub && subTier !== null && subTier !== "free" && currentInterval === "month"
+  const annual = annualAvailable && interval === "year"
+  const payingMonthly = annualAvailable && hasSub && subTier !== null && subTier !== "free" && currentInterval === "month"
 
   return (
     <div className="space-y-5">
       {/* Monthly / Annual toggle */}
+      {annualAvailable && (
       <div className="flex flex-col items-center gap-2">
         <div role="group" aria-label={t("billingCadence")} className="inline-flex rounded-full border bg-card p-1 shadow-sm">
           {(["month", "year"] as const).map((i) => (
@@ -75,6 +79,7 @@ export default function PlanGrid({
           ))}
         </div>
       </div>
+      )}
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         {plans.map((tier) => {

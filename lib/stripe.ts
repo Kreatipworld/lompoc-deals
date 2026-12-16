@@ -126,6 +126,11 @@ export function isBillingInterval(v: unknown): v is BillingInterval {
  * Stripe price is configured, otherwise monthly. Callers record THIS in
  * metadata so it never claims an annual charge that didn't happen.
  */
+/** Annual is offered only once both yearly Stripe prices are configured (env). Server-side only. */
+export function annualAvailable(): boolean {
+  return !!(TIERS.standard.yearPriceId && TIERS.premium.yearPriceId)
+}
+
 export function resolveInterval(tier: TierKey, interval: BillingInterval): BillingInterval {
   return interval === "year" && TIERS[tier].yearPriceId ? "year" : "month"
 }
