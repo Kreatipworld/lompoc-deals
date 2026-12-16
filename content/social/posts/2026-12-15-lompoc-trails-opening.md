@@ -25,6 +25,6 @@ New script (Maeve, natural pace), new cinematic sunrise bed, 4 Epidemic SFX. Bui
 trail → "The climb" (real elevation profile of the mapped Bodger section, +427 ft) with date / 4+ miles / names → the official poster as a tilted card → golden 3D sign-off.
 Drone pass-by SFX replaced with a clean cinematic whoosh. Build: `v4/`.
 
-**Status:** v4 rendering (v3/v2 kept as fallbacks); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+**Status:** v4 rendered + sound checked, preview sent Dec 15 5:06 PM PT (v3/v2 kept as fallbacks); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
