@@ -42,3 +42,5 @@ Post Bridge IG Reel (tag @livelovedanceproductions, @maressatherealtor if tags a
 over 60 s) → save-post.sh.
 
 **Caption:** `content/social/video/out/history-five-dec14-v2/caption.txt` (links lompoclocals.com/biz/live-love-dance-productions?src=lompoc-locals-w51).
+
+**Blog twin (Dec 15 10:05 PM PT, Andres: "blog for the 5 people", "use the graphic we have"):** /blog/five-people-who-made-lompoc (post 262, EN/ES, the video's scenes + portraits, sources, member links). Script scripts/blog/five-people-who-made-lompoc.mjs; web-size figures in history-five-dec14-v2/web/.

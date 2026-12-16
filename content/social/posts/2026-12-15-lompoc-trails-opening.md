@@ -40,3 +40,5 @@ IG media 18122344928102316, succeeded). Saved to Dropbox/Orchestra/Lompoc Locals
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
+
+**Blog twin (Dec 15 8:40 PM PT):** /blog/lompoc-trails-grand-opening-bodger-trail-2026 (post 261, EN/ES, own 3D cover, lead box). Script scripts/blog/lompoc-trails-grand-opening-2026.mjs.
