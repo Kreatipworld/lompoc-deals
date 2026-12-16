@@ -31,7 +31,11 @@ slower camera; aerial cut to one 5.7 s sunrise shot; sign-off over the topo map;
 **V6 (Andres 6:33 PM PT: contour map 'confusing, make it clearer'):** the topo contours become a flat labelled satellite map (Lompoc, Trailhead pin, gold Bodger Trail),
 sharp at start, blurred behind the graphic/poster/sign-off scenes. Build: `v6/`.
 
-**Status:** v6 rendered + sound checked, preview sent Dec 15 7:12 PM PT (v5…v2 kept); preview + sound check → Andres → "post it" → IG Reel (tag @lompoc_trails, @joanhartmann3d) + FB (first-comment link) + TikTok + IG Story
+**Published (Andres Dec 15 7:06 PM PT: "Post and collaborate with Lompoc Trails"):** v6 posted Dec 15 7:08 PM PT via Post Bridge, post f8c4b07d (IG Reel 106585 with
+collaborator invite @lompoc_trails + designed cover, TikTok 106584 cover frame 0, FB 106000 with cover thumbnail + first-comment link) and IG Story 1479db8b (cover image,
+IG media 18122344928102316, succeeded). Saved to Dropbox/Orchestra/Lompoc Locals/Media/Posts/2026-12-15 Lompoc Trails grand opening promo. Live: IG reel https://www.instagram.com/reel/Dg_mozVMyQr/ · FB https://facebook.com/1898952607093480/videos/1145429794769278 · TikTok @lompoclocals (v_pub_file~v2-1.7719733527700424717). All three succeeded 7:11 PM PT.
+
+**Status:** published; v2–v5 kept in the build folder as alternates. Watch replies/collab acceptance; report views in the Monday scoreboard (src=lompoc-locals-w51).
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
 (cover, link sticker to lompoclocals.com/events?src=lompoc-locals-w51). Planned slot: Thu Dec 17 6 PM PT unless Andres wants it sooner.
