@@ -1496,6 +1496,40 @@ export async function getRecentBlogPosts(limit = 3, locale?: string): Promise<Bl
   return getPublishedBlogPosts(limit, 0, undefined, undefined, locale)
 }
 
+/**
+ * Homepage "Lompoc News" rail: the newest news-desk stories plus the
+ * "Learning from Lompoc" history pieces, newest first. Both are sourced,
+ * Lompoc-only stories from the blog engine; guides and listicles stay off it.
+ */
+export const HOME_NEWS_CATEGORIES = ["local-news", "local-history"] as const
+
+export async function getHomeNewsStories(limit = 5, locale?: string): Promise<BlogPostCard[]> {
+  const rows = await db
+    .select({
+      id: blogPosts.id,
+      slug: blogPosts.slug,
+      title: esOr(locale, blogPosts.title, blogPosts.titleEs),
+      titleEn: blogPosts.title,
+      excerpt: esOr(locale, blogPosts.excerpt, blogPosts.excerptEs),
+      imageUrl: blogPosts.imageUrl,
+      category: blogPosts.category,
+      tags: blogPosts.tags,
+      authorName: blogPosts.authorName,
+      publishedAt: blogPosts.publishedAt,
+    })
+    .from(blogPosts)
+    .where(
+      and(
+        eq(blogPosts.status, "published"),
+        notInArray(blogPosts.slug, REDIRECTED_BLOG_SLUGS),
+        inArray(blogPosts.category, [...HOME_NEWS_CATEGORIES])
+      )
+    )
+    .orderBy(desc(blogPosts.publishedAt))
+    .limit(limit)
+  return rows as BlogPostCard[]
+}
+
 export type RelatedBusinessCard = {
   name: string
   slug: string

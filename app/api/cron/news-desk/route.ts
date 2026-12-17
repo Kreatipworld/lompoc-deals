@@ -187,7 +187,7 @@ export async function GET(request: Request) {
     await db.update(newsLeads).set({ status: "dismissed" }).where(inArray(newsLeads.id, dismissed))
   }
   if (!dry && published.length) {
-    for (const p of ["", "/en", "/es"]) { revalidatePath(`${p}/news`); revalidatePath(`${p}/`) }
+    for (const p of ["", "/en", "/es"]) { revalidatePath(`${p}/news`); revalidatePath(p || "/") } // "/en", not "/en/" — the homepage carries the Lompoc News front page
     revalidatePath("/news-sitemap.xml"); revalidatePath("/sitemap.xml")
     try {
       const resend = new Resend(process.env.RESEND_API_KEY)

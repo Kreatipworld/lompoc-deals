@@ -3,9 +3,9 @@ import {
   ArrowRight, MapPin, Mail, Sparkles
 } from "lucide-react"
 import { getNextFootballGames } from "@/lib/football"
-import { getAllCategories, getSiteStats, getActiveDeals, getCategoryCoverImages, getBusinessCoverUrls, getFoodSpots, getRecentBlogPosts, getAllRealEstateListings } from "@/lib/queries"
+import { getAllCategories, getSiteStats, getActiveDeals, getCategoryCoverImages, getBusinessCoverUrls, getFoodSpots, getHomeNewsStories, getAllRealEstateListings } from "@/lib/queries"
 import { PropertyListingCard } from "@/components/property-listing-card"
-import { newsCoverUrl } from "@/lib/news-cover"
+import { HomeNewsSection } from "@/components/home-news-section"
 import { DealsDigest } from "@/components/deals-digest"
 import { EventsSection } from "@/components/events-section"
 import { SponsorShowcase } from "@/components/sponsor-showcase"
@@ -140,7 +140,8 @@ export default async function HomePage({ params }: { params: { locale: string } 
     getBusinessCoverUrls(Object.values(CURATED_CATEGORY_COVER_BIZ)),
     getFoodSpots(10, params.locale),
     getTranslations({ locale: params.locale, namespace: "home" }),
-    getRecentBlogPosts(3, params.locale),
+    // Lead + 4 more for the Lompoc News front page; a failure just hides the section.
+    getHomeNewsStories(5, params.locale).catch(() => []),
     getAllRealEstateListings(undefined, 3).catch(() => []),
     getTranslations({ locale: params.locale, namespace: "homes" }),
     getNextFootballGames(),
@@ -253,6 +254,12 @@ export default async function HomePage({ params }: { params: { locale: string } 
           (Plus / Category-Exclusive sponsors). Renders null when none.
          ───────────────────────────────────────────────── */}
       <SponsorShowcase />
+
+      {/* ─────────────────────────────────────────────────
+          LOMPOC NEWS — magazine front page (lead story + 4 newest), third section
+          by request; renders nothing with fewer than two stories
+         ───────────────────────────────────────────────── */}
+      <HomeNewsSection stories={latestNews} locale={params.locale} />
 
       {/* ─────────────────────────────────────────────────
           HUNGRY RIGHT NOW — food is the #1 search intent; feed it first
@@ -414,43 +421,6 @@ export default async function HomePage({ params }: { params: { locale: string } 
           })}
         </MotionReveal>
       </section>
-
-      {/* ─────────────────────────────────────────────────
-          LOMPOC NEWS — the three newest stories from the news desk
-         ───────────────────────────────────────────────── */}
-      {latestNews.length > 0 && (
-        <section className="border-t py-8 sm:py-14">
-          <div className="mx-auto max-w-7xl px-4">
-            <div className="mb-6 flex items-end justify-between sm:mb-8">
-              <div>
-                <h2 className="font-display text-3xl font-bold tracking-tight">{t("newsHeading")}</h2>
-                <p className="mt-1 text-muted-foreground">{t("newsSubheading")}</p>
-              </div>
-              <Link href="/news" className="hidden items-center gap-1 text-sm font-medium text-primary hover:underline sm:inline-flex">
-                {t("newsSeeAll")} <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
-            <div className="grid gap-5 sm:grid-cols-3">
-              {latestNews.map((post) => (
-                <Link key={post.slug} href={`/blog/${post.slug}`} className="group overflow-hidden rounded-2xl border bg-card transition-shadow hover:shadow-md">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={newsCoverUrl({ ...post, title: post.titleEn })} alt="" loading="lazy" className="aspect-[16/9] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]" />
-                  <div className="p-4">
-                    <p className="text-xs font-semibold uppercase tracking-wide text-primary">
-                      {post.publishedAt ? new Date(post.publishedAt).toLocaleDateString(params.locale === "es" ? "es-US" : "en-US", { month: "short", day: "numeric", timeZone: "America/Los_Angeles" }) : ""}
-                    </p>
-                    <h3 className="mt-1 font-display text-lg font-bold leading-snug group-hover:text-primary">{post.title}</h3>
-                    {post.excerpt && <p className="mt-1 line-clamp-2 text-sm text-muted-foreground">{post.excerpt}</p>}
-                  </div>
-                </Link>
-              ))}
-            </div>
-            <Link href="/news" className="mt-5 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline sm:hidden">
-              {t("newsSeeAll")} <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-        </section>
-      )}
 
       {/* ─────────────────────────────────────────────────
           BUSINESS CTA
