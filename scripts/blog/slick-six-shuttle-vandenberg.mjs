@@ -67,7 +67,8 @@ ${fig("empty", "The empty pad, with the coast behind it. " + VID)}
 <p>Other rockets later flew from the pad, and today the base launches more often than it has in decades. For more on the base next door, see our <a href="/blog/history-of-lompoc-california">history of Lompoc</a>.</p>
 
 <h2>New to the base?</h2>
-<p>The video ended with a member of Lompoc Locals who helps families settle in: <a href="/biz/empire-real-estate-group-maressa-the-realtor">Dr. Maressa Martinez of Empire Real Estate Group</a>, a Lompoc realtor. If your orders just brought you to Vandenberg, start there.</p>
+<p>The video ended with Lompoc Locals members, starting with one who helps families settle in: <a href="/biz/empire-real-estate-group-maressa-the-realtor">Dr. Maressa Martinez of Empire Real Estate Group</a>, a Lompoc realtor. If your orders just brought you to Vandenberg, start there.</p>
+<p>Fixing up the new place? <a href="/biz/clark-builders-inc">Clark Builders, Inc.</a> remodels kitchens, baths and whole homes in Lompoc. And for every job site, <a href="/biz/west-coast-industries">West Coast Industries</a> rents and services portable restrooms from its yard on North 8th Street.</p>
 
 ${faqHtml("Quick answers", qa)}${ld(faqLd(qa))}
 
@@ -100,7 +101,8 @@ ${fig("empty", "La plataforma vacía, con la costa detrás. " + VID_ES)}
 <p>Más tarde otros cohetes volaron desde la plataforma, y hoy la base lanza más seguido que en décadas. Para saber más del pueblo junto a la base, lee nuestra <a href="/es/blog/history-of-lompoc-california">historia de Lompoc</a>.</p>
 
 <h2>¿Recién llegado a la base?</h2>
-<p>El video terminó con una miembro de Lompoc Locals que ayuda a las familias a instalarse: <a href="/es/biz/empire-real-estate-group-maressa-the-realtor">la Dra. Maressa Martinez de Empire Real Estate Group</a>, agente de bienes raíces en Lompoc. Si tus órdenes te acaban de traer a Vandenberg, empieza ahí.</p>
+<p>El video terminó con miembros de Lompoc Locals, empezando por una que ayuda a las familias a instalarse: <a href="/es/biz/empire-real-estate-group-maressa-the-realtor">la Dra. Maressa Martinez de Empire Real Estate Group</a>, agente de bienes raíces en Lompoc. Si tus órdenes te acaban de traer a Vandenberg, empieza ahí.</p>
+<p>¿Arreglando la casa nueva? <a href="/es/biz/clark-builders-inc">Clark Builders, Inc.</a> remodela cocinas, baños y casas completas en Lompoc. Y para cada obra, <a href="/es/biz/west-coast-industries">West Coast Industries</a> renta y da servicio a baños portátiles desde su patio en la calle North 8th.</p>
 
 ${faqHtml("Respuestas rápidas", qaEs)}${ld(faqLd(qaEs))}
 
