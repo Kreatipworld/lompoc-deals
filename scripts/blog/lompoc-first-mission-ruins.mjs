@@ -69,7 +69,7 @@ ${fig("today", "La Purísima today, in its canyon off Purisima Road. " + VID)}
 ${fig("wide", "The mission grounds at golden hour. " + VID)}
 
 <h2>Builders then, builders now</h2>
-<p>The video ended with two Lompoc builders who are members of Lompoc Locals: <a href="/biz/clark-builders-inc">Clark Builders, Inc.</a>, a locally owned remodeling contractor, and <a href="/biz/arthur-a-wise-inc">Arthur A. Wise, Inc.</a>, a general and plumbing contractor. The adobe is someone else's job now; the kitchens and the pipes are theirs.</p>
+<p>The video ended with three Lompoc businesses that still make things by hand, all members of Lompoc Locals: <a href="/biz/js-glass-co">J's Glass Co</a>, a glass company for homes and storefronts; <a href="/biz/the-morning-stop">The Morning Stop</a>, a breakfast and lunch spot on North V Street; and <a href="/biz/hangar-7-social-house">Hangar 7 Social House</a>, with wood-fired pizza downtown.</p>
 
 ${faqHtml("Quick answers", qa)}${ld(faqLd(qa))}
 
@@ -104,7 +104,7 @@ ${fig("today", "La Purísima hoy, en su cañada junto a Purisima Road. " + VID_E
 ${fig("wide", "Los terrenos de la misión a la hora dorada. " + VID_ES)}
 
 <h2>Constructores de antes, constructores de hoy</h2>
-<p>El video terminó con dos constructores de Lompoc que son miembros de Lompoc Locals: <a href="/es/biz/clark-builders-inc">Clark Builders, Inc.</a>, contratista local de remodelaciones, y <a href="/es/biz/arthur-a-wise-inc">Arthur A. Wise, Inc.</a>, contratista general y de plomería. El adobe ya es trabajo de otros; las cocinas y la plomería son de ellos.</p>
+<p>El video terminó con tres negocios de Lompoc que todavía hacen las cosas a mano, todos miembros de Lompoc Locals: <a href="/es/biz/js-glass-co">J's Glass Co</a>, vidriería para casas y locales; <a href="/es/biz/the-morning-stop">The Morning Stop</a>, desayunos y almuerzos en North V Street; y <a href="/es/biz/hangar-7-social-house">Hangar 7 Social House</a>, con pizza al horno de leña en el centro.</p>
 
 ${faqHtml("Respuestas rápidas", qaEs)}${ld(faqLd(qaEs))}
 
