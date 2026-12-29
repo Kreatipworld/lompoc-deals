@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl"
 import { MapPin, Star } from "lucide-react"
 import type { POI } from "@/lib/map-pois"
-import { CATEGORIES, CATEGORY_MAP } from "@/lib/map-categories"
+import { CATEGORY_DISPLAY_ORDER, CATEGORY_MAP } from "@/lib/map-categories"
 import type { CategoryId } from "@/lib/map-categories"
 import { formatDistance } from "@/lib/map-utils"
 
@@ -26,7 +26,7 @@ export function Sidebar({
 }: SidebarProps) {
   const t = useTranslations("mapUi")
   // Group by category maintaining order
-  const grouped = CATEGORIES.reduce<Record<CategoryId, POI[]>>((acc, cat) => {
+  const grouped = CATEGORY_DISPLAY_ORDER.reduce<Record<CategoryId, POI[]>>((acc, cat) => {
     const items = pois.filter((p) => p.category === cat.id)
     if (items.length > 0) acc[cat.id] = items
     return acc

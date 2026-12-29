@@ -3217,7 +3217,8 @@
       "viewHome": "View home",
       "listedBy": "Listed by {agent}",
       "rentTag": "RENT",
-      "forSaleTag": "FOR SALE"
+      "forSaleTag": "FOR SALE",
+      "member": "Lompoc Locals member"
     },
     "skeleton": {
       "loading": "Loading Lompoc…"
@@ -3231,9 +3232,9 @@
           "label": "Welcome to Lompoc",
           "sublabel": "California's hidden gem valley"
         },
-        "wineGhetto": {
-          "label": "The Wine Ghetto",
-          "sublabel": "17+ tasting rooms, one world-class block"
+        "oldTown": {
+          "label": "Old Town Lompoc",
+          "sublabel": "Murals, local shops and family restaurants"
         },
         "mission": {
           "label": "La Purisima Mission",

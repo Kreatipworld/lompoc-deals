@@ -3217,7 +3217,8 @@
       "viewHome": "Ver casa",
       "listedBy": "Publicada por {agent}",
       "rentTag": "RENTA",
-      "forSaleTag": "EN VENTA"
+      "forSaleTag": "EN VENTA",
+      "member": "Miembro de Lompoc Locals"
     },
     "skeleton": {
       "loading": "Cargando Lompoc…"
@@ -3231,9 +3232,9 @@
           "label": "Bienvenido a Lompoc",
           "sublabel": "El valle escondido de California"
         },
-        "wineGhetto": {
-          "label": "El Wine Ghetto",
-          "sublabel": "Más de 17 salas de cata en una cuadra de clase mundial"
+        "oldTown": {
+          "label": "Centro histórico de Lompoc",
+          "sublabel": "Murales, tiendas locales y restaurantes familiares"
         },
         "mission": {
           "label": "Misión La Purísima",

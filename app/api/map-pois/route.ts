@@ -5,6 +5,7 @@ import { businesses, categories, subscriptions, propertyListings } from "@/db/sc
 import { eq, and, isNotNull, sql, or, gt } from "drizzle-orm"
 import type { CategoryId } from "@/lib/map-categories"
 import type { POI } from "@/lib/map-pois"
+import { isAlcoholBusiness } from "@/lib/map-pois"
 import { pick } from "@/lib/localize"
 import { hasStreetAddress, inLompocArea, formatListingFacts, formatListingPriceShort } from "@/lib/listing-utils"
 
@@ -51,6 +52,8 @@ export async function GET(req: NextRequest) {
         description: businesses.description,
         descriptionEs: businesses.descriptionEs,
         categorySlug: categories.slug,
+        // Pin card photo: the cover, else the first gallery photo (same rule as the directory cards).
+        imageUrl: sql<string | null>`coalesce(${businesses.coverUrl}, ${businesses.photosJson}->>0)`,
         // Every paying member (Growth or Plus, override or live subscription)
         // is an Official Partner and gets the prominent marker.
         isPartner: sql<boolean>`(
@@ -66,7 +69,15 @@ export async function GET(req: NextRequest) {
       .where(and(eq(businesses.status, "approved"), isNotNull(businesses.lat), isNotNull(businesses.lng)))
       .orderBy(businesses.name)
 
-    const pois: POI[] = rows.map((row) => ({
+    // An owner with more than one subscription row would otherwise appear twice
+    // (duplicate pins, duplicate React keys); keep one row, partner if any row is.
+    const byId = new Map<number, (typeof rows)[number]>()
+    for (const row of rows) {
+      const prev = byId.get(row.id)
+      if (!prev || (!prev.isPartner && row.isPartner)) byId.set(row.id, row)
+    }
+
+    const pois: POI[] = Array.from(byId.values()).map((row) => ({
       id: String(row.id),
       name: row.name,
       slug: row.slug,
@@ -75,6 +86,8 @@ export async function GET(req: NextRequest) {
       category: toMapCategory(row.categorySlug ?? null),
       highlight: pick(locale, row.description, row.descriptionEs)?.slice(0, 120) ?? row.name,
       partner: Boolean(row.isPartner),
+      alcohol: isAlcoholBusiness(row.name, row.categorySlug, row.description),
+      imageUrl: row.imageUrl,
       kind: "business" as const,
     }))
 

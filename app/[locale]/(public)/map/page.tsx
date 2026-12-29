@@ -30,8 +30,10 @@ export default async function MapPage({ params }: { params: { locale: string } }
 
   return (
     <main>
-      {/* Header — title, context, and quick jumps into the journey */}
-      <section className="border-b bg-gradient-to-b from-accent/30 to-transparent">
+      {/* Header — title, context, and quick jumps into the journey.
+          Phones: visually collapsed (still the page's h1 for SEO and screen readers)
+          so the map gets the whole screen between the site header and the bottom bar. */}
+      <section className="sr-only border-b bg-gradient-to-b from-accent/30 to-transparent sm:not-sr-only sm:block">
         <div className="mx-auto max-w-7xl px-4 py-3 sm:py-8">
           <div className="mb-1 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.14em] text-primary">
             <MapPin className="h-3.5 w-3.5" />
@@ -63,9 +65,10 @@ export default async function MapPage({ params }: { params: { locale: string } }
       </section>
 
       {/* The interactive map */}
-      {/* Phones: the map owns the screen between the site header (4rem), the page title (~4.5rem) and the bottom bar (4rem)
-          so all of Lompoc is visible without scrolling. Larger screens keep the 72vh stage. */}
-      <div className="h-[calc(100dvh-12.5rem)] min-h-[420px] overflow-hidden sm:h-[72vh] sm:min-h-[460px]">
+      {/* Phones: the map owns the whole screen between the site header (4rem) and the bottom bar (4rem),
+          so the page never has to scroll (and the header never turns to frosted glass over the chips).
+          Larger screens keep the 72vh stage. */}
+      <div className="h-[calc(100dvh-8rem)] min-h-[420px] overflow-hidden sm:h-[72vh] sm:min-h-[460px]">
         <LompocInteractiveMapLoader />
       </div>
 

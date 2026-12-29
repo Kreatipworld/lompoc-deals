@@ -1,0 +1,210 @@
+[
+  [
+    "iphone14pro viewport",
+    {
+      "width": 393,
+      "height": 660
+    }
+  ],
+  [
+    "iphone14pro map box",
+    {
+      "x": 0,
+      "y": 64,
+      "width": 393,
+      "height": 532
+    }
+  ],
+  [
+    "iphone14pro chips (last 2)",
+    [
+      "Other",
+      "Wine & Wineries"
+    ]
+  ],
+  [
+    "iphone14pro tour pill visible (first visit)",
+    true
+  ],
+  [
+    "iphone14pro chat FAB visible",
+    0
+  ],
+  [
+    "iphone14pro cluster found",
+    {
+      "n": 6326,
+      "x": 210.61566023817053,
+      "y": 324.7388555169143
+    }
+  ],
+  [
+    "iphone14pro cluster tap url unchanged",
+    true
+  ],
+  [
+    "iphone14pro tour pill visible after dismiss",
+    false
+  ],
+  [
+    "iphone14pro card visible",
+    true
+  ],
+  [
+    "iphone14pro card text",
+    "★\nLompoc Locals member\nFood & Drink\nPanadería Don Tacho\n\nTraditional Mexican bakery on N H St: pan dulce, conchas and fr"
+  ],
+  [
+    "iphone14pro card photo loaded",
+    [
+      true
+    ]
+  ],
+  [
+    "iphone14pro card inside map",
+    true
+  ],
+  [
+    "iphone14pro ?poi=689 card",
+    "★\nLompoc Locals member\nFood & Drink\nPanadería Don Tacho\n\nTra"
+  ],
+  [
+    "iphone14pro errors",
+    [
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ]
+  ],
+  [
+    "desktop1440 viewport",
+    {
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  [
+    "desktop1440 map box",
+    {
+      "x": 320,
+      "y": 271,
+      "width": 1120,
+      "height": 648
+    }
+  ],
+  [
+    "desktop1440 chips (last 2)",
+    [
+      "Other",
+      "Wine & Wineries"
+    ]
+  ],
+  [
+    "desktop1440 tour pill visible (first visit)",
+    true
+  ],
+  [
+    "desktop1440 chat FAB visible",
+    0
+  ],
+  [
+    "desktop1440 cluster found",
+    {
+      "n": 669,
+      "x": 893.713004484305,
+      "y": 589.4783258594917
+    }
+  ],
+  [
+    "desktop1440 cluster tap url unchanged",
+    true
+  ],
+  [
+    "desktop1440 tour pill visible after dismiss",
+    true
+  ],
+  [
+    "desktop1440 card visible",
+    true
+  ],
+  [
+    "desktop1440 card text",
+    "★\nLompoc Locals member\nFood & Drink\nPanadería Don Tacho\n\nTraditional Mexican bakery on N H St: pan dulce, conchas and fr"
+  ],
+  [
+    "desktop1440 card photo loaded",
+    [
+      true
+    ]
+  ],
+  [
+    "desktop1440 card inside map",
+    true
+  ],
+  [
+    "desktop1440 ?poi=689 card",
+    "★\nLompoc Locals member\nFood & Drink\nPanadería Don Tacho\n\nTra"
+  ],
+  [
+    "desktop1440 errors",
+    [
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #418; visit https://react.dev/errors/418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+      "pageerror: Minified React error #423; visit https://react.dev/errors/423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ]
+  ]
+]

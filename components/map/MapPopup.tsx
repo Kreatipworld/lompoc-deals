@@ -6,24 +6,28 @@ import { X, Star, Navigation, ExternalLink } from "lucide-react"
 import type { POI } from "@/lib/map-pois"
 import type { Category } from "@/lib/map-categories"
 import { formatDistance } from "@/lib/map-utils"
+import { SafeImage } from "@/components/safe-image"
 
 interface MapPopupProps {
   poi: POI
   category: Category
   distanceMiles?: number
   onClose: () => void
+  /** Phone bottom sheet: fill the sheet width instead of the fixed 18rem card. */
+  wide?: boolean
 }
 
-export function MapPopup({ poi, category, distanceMiles, onClose }: MapPopupProps) {
+export function MapPopup({ poi, category, distanceMiles, onClose, wide = false }: MapPopupProps) {
   const t = useTranslations("mapUi")
   const Icon = category.icon
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${poi.lat},${poi.lng}`
+  const width = wide ? "w-full" : "w-72"
 
   // Home pins: a Zillow-style card — photo, bold price, facts, address, agent, "View home".
   if (poi.kind === "home" && poi.listingId != null) {
     return (
       <div
-        className="relative w-72 overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/5"
+        className={`relative ${width} overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/5`}
         style={{ animation: "popupEnter 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards" }}
       >
         <div className="relative h-32 w-full bg-[#F1E6F4]">
@@ -84,24 +88,46 @@ export function MapPopup({ poi, category, distanceMiles, onClose }: MapPopupProp
 
   return (
     <div
-      className="relative w-72 overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/5"
+      className={`relative ${width} overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/5`}
       style={{
         animation: "popupEnter 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards",
       }}
     >
-      {/* Category color bar */}
-      <div className="h-1.5 w-full" style={{ backgroundColor: category.color }} />
+      {/* Cover photo (cover_url, else the first gallery photo); a category tile when there is none or it fails */}
+      <div className={`relative w-full ${wide ? "h-28" : "h-32"}`} style={{ backgroundColor: `${category.color}1F` }}>
+        <SafeImage
+          key={poi.id}
+          src={poi.imageUrl ?? undefined}
+          alt=""
+          optWidth={640}
+          loading="eager"
+          className="h-full w-full object-cover"
+          fallback={
+            <div className="flex h-full w-full items-center justify-center">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full" style={{ backgroundColor: category.color }}>
+                <Icon className="h-6 w-6 text-white" />
+              </div>
+            </div>
+          }
+        />
+        <div className="absolute inset-x-0 bottom-0 h-1.5" style={{ backgroundColor: category.color }} />
+        {poi.partner && (
+          <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-[#650C75] px-2 py-0.5 text-[10px] font-bold tracking-wide text-white shadow">
+            <span className="text-[#EFC618]" aria-hidden>★</span>
+            {t("popup.member")}
+          </span>
+        )}
+        {/* Close button */}
+        <button
+          onClick={onClose}
+          className="absolute right-3 top-3 flex h-7 w-7 items-center justify-center rounded-full bg-white/95 text-gray-600 shadow transition-colors hover:bg-white"
+          aria-label={t("popup.close")}
+        >
+          <X className="h-4 w-4" />
+        </button>
+      </div>
 
-      {/* Close button */}
-      <button
-        onClick={onClose}
-        className="absolute right-3 top-3 flex h-7 w-7 items-center justify-center rounded-full bg-gray-100 text-gray-500 transition-colors hover:bg-gray-200"
-        aria-label={t("popup.close")}
-      >
-        <X className="h-4 w-4" />
-      </button>
-
-      <div className="p-4">
+      <div className={wide ? "p-3.5" : "p-4"}>
         {/* Category badge */}
         <div className="flex items-center gap-1.5">
           <div
@@ -112,7 +138,7 @@ export function MapPopup({ poi, category, distanceMiles, onClose }: MapPopupProp
             {t(category.labelKey)}
           </div>
           {poi.rating && (
-            <div className="ml-auto flex items-center gap-1 pr-8">
+            <div className="ml-auto flex items-center gap-1">
               <Star className="h-3.5 w-3.5 fill-gold text-gold" />
               <span className="text-sm font-semibold text-gray-700">{poi.rating}</span>
             </div>
@@ -125,7 +151,7 @@ export function MapPopup({ poi, category, distanceMiles, onClose }: MapPopupProp
         </h3>
 
         {/* Highlight */}
-        <p className="mt-1.5 text-sm leading-relaxed text-gray-500">{poi.highlight}</p>
+        <p className="mt-1 line-clamp-2 text-sm leading-snug text-gray-500">{poi.highlight}</p>
 
         {/* Meta row */}
         <div className="mt-3 flex items-center gap-3 text-sm text-gray-500">
@@ -145,7 +171,7 @@ export function MapPopup({ poi, category, distanceMiles, onClose }: MapPopupProp
         </div>
 
         {/* Action buttons */}
-        <div className="mt-4 flex gap-2">
+        <div className="mt-3 flex gap-2">
           <a
             href={directionsUrl}
             target="_blank"

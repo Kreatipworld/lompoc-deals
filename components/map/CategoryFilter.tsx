@@ -1,7 +1,7 @@
 "use client"
 
 import { useTranslations } from "next-intl"
-import { CATEGORIES } from "@/lib/map-categories"
+import { CATEGORIES, CATEGORY_DISPLAY_ORDER } from "@/lib/map-categories"
 import type { CategoryId } from "@/lib/map-categories"
 
 interface CategoryFilterProps {
@@ -19,7 +19,7 @@ export function CategoryFilter({
   const allActive = activeCategories.size === CATEGORIES.length
 
   return (
-    <div className="absolute left-3 right-3 top-3 z-10 flex items-center gap-1.5 overflow-x-auto rounded-2xl bg-white/85 p-2 shadow-lg backdrop-blur-md">
+    <div className="absolute left-2 right-2 top-2 z-10 flex items-center gap-1.5 overflow-x-auto rounded-2xl bg-white/95 p-1.5 shadow-lg ring-1 ring-black/5 sm:left-3 sm:right-3 sm:top-3 sm:p-2">
       <button
         onClick={onSelectAll}
         className={`flex-shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-all whitespace-nowrap ${
@@ -30,7 +30,8 @@ export function CategoryFilter({
       >
         {t("filter.all")}
       </button>
-      {CATEGORIES.map((cat) => {
+      {/* Wine & Wineries sits last: listed, never featured first (no alcohol promotion). */}
+      {CATEGORY_DISPLAY_ORDER.map((cat) => {
         const active = activeCategories.has(cat.id)
         const Icon = cat.icon
         return (

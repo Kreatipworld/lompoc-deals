@@ -130,3 +130,12 @@ export const CATEGORIES: Category[] = [
 export const CATEGORY_MAP = Object.fromEntries(
   CATEGORIES.map((c) => [c.id, c])
 ) as Record<CategoryId, Category>
+
+/**
+ * Order for chip bars and grouped lists. Same set as CATEGORIES, but alcohol
+ * (Wine & Wineries) goes last: still browsable, never featured first.
+ */
+export const CATEGORY_DISPLAY_ORDER: Category[] = [
+  ...CATEGORIES.filter((c) => c.id !== "wineries"),
+  ...CATEGORIES.filter((c) => c.id === "wineries"),
+]

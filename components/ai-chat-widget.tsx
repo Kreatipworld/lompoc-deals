@@ -7,6 +7,7 @@ import { MessageCircle, X, Send, Loader2, ChevronDown } from "lucide-react"
 import { cn } from "@/lib/utils"
 import type { UIMessage } from "ai"
 import { useTranslations } from "next-intl"
+import { usePathname } from "next/navigation"
 
 // ─── Design tokens ────────────────────────────────────────────────────────────
 const T = {
@@ -228,6 +229,9 @@ const transport = new DefaultChatTransport({ api: "/api/chat" })
 
 export function AIChatWidget() {
   const t = useTranslations("chat")
+  // The full-screen phone map owns the bottom-right corner (pin card buttons,
+  // map controls); the launcher would sit on top of them there.
+  const onMapPage = /\/map\/?$/.test(usePathname() ?? "")
   const [open, setOpen] = useState(false)
   const [input, setInput] = useState("")
   const [showScrollFab, setShowScrollFab] = useState(false)
@@ -548,7 +552,8 @@ export function AIChatWidget() {
         onClick={() => setOpen((v) => !v)}
         className={cn(
           "fixed bottom-[4.5rem] right-3 sm:bottom-6 sm:right-4 z-50 w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center transition-all hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2",
-          open && "hidden"
+          open && "hidden",
+          onMapPage && "max-sm:hidden"
         )}
         style={{
           background: T.brand,
