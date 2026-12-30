@@ -1476,7 +1476,10 @@
       "faqPhoneA": "You can call {name} at {phone}.",
       "faqDeals": "Does {name} have any deals right now?",
       "faqDealsA": "Yes. {name} has {count} current deal(s) on Lompoc Locals: {deals}.",
-      "guideLink": "Guide: {title}"
+      "guideLink": "Guide: {title}",
+      "barLabel": "Quick actions",
+      "barOpenUntil": "Open now · until {time}",
+      "barLiveDeal": "Live deal"
     },
     "amenities": {
       "wheelchair_accessible": "Wheelchair accessible",

@@ -31,6 +31,7 @@ import { DealGrid } from "@/components/deal-card"
 import { PropertyListingGrid } from "@/components/property-listing-card"
 import { BusinessSocialLinks } from "@/components/business-social-links"
 import { BusinessHours } from "@/components/business-hours"
+import { BusinessActionBar } from "@/components/business-action-bar"
 import { BusinessMapLoader } from "@/components/business-map-loader"
 import { BusinessClaimCta } from "@/components/business-claim-cta"
 import { FollowBusinessButton } from "@/components/follow-business-button"
@@ -724,6 +725,7 @@ export default async function BusinessPage({
           </div>
         </div>
       </section>
+      <div id="biz-action-sentinel" aria-hidden="true" />
 
       {/* ─────────────────────────────────────────────────
           ABOUT THIS PLACE — long-form copy + amenities
@@ -1049,6 +1051,16 @@ export default async function BusinessPage({
         </section>
       )}
       <FeaturedDeals excludeBusinessId={business.id} />
+      <BusinessActionBar
+        slug={business.slug}
+        businessId={business.id}
+        category={business.category?.name}
+        phone={business.phone}
+        address={isRealEstate ? null : business.address}
+        website={business.website}
+        hoursJson={isRealEstate ? null : business.hoursJson}
+        hasLiveDeal={!isRealEstate && activeDeals.some((d) => !isAlcoholDeal(d.title))}
+      />
     </>
   )
 }

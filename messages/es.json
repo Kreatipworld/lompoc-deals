@@ -1476,7 +1476,10 @@
       "faqPhoneA": "Puedes llamar a {name} al {phone}.",
       "faqDeals": "¿{name} tiene ofertas ahora?",
       "faqDealsA": "Sí. {name} tiene {count} oferta(s) vigente(s) en Lompoc Locals: {deals}.",
-      "guideLink": "Guía: {title}"
+      "guideLink": "Guía: {title}",
+      "barLabel": "Acciones rápidas",
+      "barOpenUntil": "Abierto · hasta {time}",
+      "barLiveDeal": "Oferta activa"
     },
     "amenities": {
       "wheelchair_accessible": "Accesible para sillas de ruedas",

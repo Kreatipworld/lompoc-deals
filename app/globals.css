@@ -108,6 +108,13 @@
   }
 }
 
+/* ── Business page action bar: on phones it takes the chat bubble's spot (components/business-action-bar.tsx) ── */
+@media (max-width: 639px) {
+  html[data-action-bar] [data-chat-fab] {
+    display: none;
+  }
+}
+
 /* ── Motion design tokens (Emil Kowalski philosophy) ── */
 :root {
   /* Strong ease-out: immediate movement, then smooth deceleration */

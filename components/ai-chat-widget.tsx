@@ -549,6 +549,7 @@ export function AIChatWidget() {
 
       {/* ── Launch FAB ──────────────────────────────────────────────────── */}
       <button
+        data-chat-fab
         onClick={() => setOpen((v) => !v)}
         className={cn(
           "fixed bottom-[4.5rem] right-3 sm:bottom-6 sm:right-4 z-50 w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center transition-all hover:scale-105 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2",
