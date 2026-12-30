@@ -233,6 +233,18 @@ const focusLayer: LayerProps = {
   },
 }
 
+/** A pin tap is the first real-world signal on the map; counted per business like the old map did. */
+function trackPinClick(poi: POI) {
+  const id = Number(poi.id)
+  if (poi.kind === "home" || !id) return
+  try {
+    const body = JSON.stringify({ name: "map_pin_clicked", targetType: "business", targetId: id, props: { from: "map" } })
+    fetch("/api/track/event", { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {})
+  } catch {
+    // best-effort
+  }
+}
+
 export function LompocInteractiveMap() {
   const t = useTranslations("mapUi")
   const locale = useLocale()
@@ -341,6 +353,7 @@ export function LompocInteractiveMap() {
 
   const handleMarkerClick = useCallback((poi: POI, opts?: { keepView?: boolean }) => {
     setSelectedPoi(poi)
+    trackPinClick(poi)
     const map = mapRef.current?.getMap()
     // Phone: the pin rides above the bottom sheet. Desktop: the pin sits low
     // enough that the card above it stays clear of the chip bar.

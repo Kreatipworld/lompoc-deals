@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { X, Star, Navigation, ExternalLink } from "lucide-react"
+import { OutboundLink } from "@/components/outbound-link"
 import type { POI } from "@/lib/map-pois"
 import type { Category } from "@/lib/map-categories"
 import { formatDistance } from "@/lib/map-utils"
@@ -172,7 +173,12 @@ export function MapPopup({ poi, category, distanceMiles, onClose, wide = false }
 
         {/* Action buttons */}
         <div className="mt-3 flex gap-2">
-          <a
+          <OutboundLink
+            action="directions_click"
+            slug={poi.slug}
+            businessId={Number(poi.id) || undefined}
+            category={poi.category}
+            detail="map"
             href={directionsUrl}
             target="_blank"
             rel="noopener noreferrer"
@@ -180,7 +186,7 @@ export function MapPopup({ poi, category, distanceMiles, onClose, wide = false }
           >
             <Navigation className="h-3.5 w-3.5" />
             {t("popup.directions")}
-          </a>
+          </OutboundLink>
           <Link
             href={`/biz/${poi.slug}`}
             className="flex flex-1 items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-90"
