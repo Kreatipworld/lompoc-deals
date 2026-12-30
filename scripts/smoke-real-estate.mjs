@@ -198,7 +198,10 @@ async function road(context, deviceLabel) {
   const cards = page.locator('a[href*="/listings/"]')
   const cardHrefs = [...new Set((await cards.evaluateAll((as) => as.map((a) => a.getAttribute("href")))).filter(Boolean))]
   log("listing links on /homes:", cardHrefs.length)
-  if (cardHrefs.length === 0) fail(label(), "no listing cards on /homes")
+  // Dec 30 2026: every listing on the platform can be expired at once (Maressa's Nov 12, Phillip's Dec 18).
+  // An empty /homes is then data, not a bug — warn, and skip the "agent must show cards" check below.
+  const noLiveListings = cardHrefs.length === 0
+  if (noLiveListings) warn(label(), "no live listings on the platform right now (all expired)")
 
   // featured agents rail + CTA
   const rail = page.locator('a[href*="/biz/"]').first()
@@ -280,6 +283,7 @@ async function road(context, deviceLabel) {
     const listingLink = page.locator('a[href*="/listings/"]').first()
     if ((await listingLink.count()) === 0) {
       if (listingAgentHref && listingAgentHref !== current) warn(label(), "featured agent has no live listing right now")
+      else if (noLiveListings) warn(label(), "profile shows no listing cards (no live listings anywhere)")
       else fail(label(), "profile shows no listing cards")
     }
   }
