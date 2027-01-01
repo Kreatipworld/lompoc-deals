@@ -98,7 +98,7 @@ export function buildListingExpiryReminderEmail(input: ExpiryReminderInput): Bui
     ]
     const html = brandedEmailHtml({
       heading: "Mantén tu casa en el mercado.",
-      intro: `${name ? `Hola ${escapeHtml(name)}, ` : "Hola, "}<strong>${title}</strong> sale de la página de casas de Lompoc el <strong>${date}</strong>. Con un toque la mantienes publicada ${LISTING_DAYS} días más.`,
+      intro: `${name ? `Hola ${escapeHtml(name)}, ` : "Hola, "}tu anuncio <strong>${title}</strong> sale de la página de casas de Lompoc el <strong>${date}</strong>. Con un toque la mantienes publicada ${LISTING_DAYS} días más.`,
       afterIntroHtml: listingCardHtml(li, l, `Vence el ${date}`, listingUrl),
       bulletsTitle: "Qué hacer",
       bullets,
@@ -110,7 +110,7 @@ export function buildListingExpiryReminderEmail(input: ExpiryReminderInput): Bui
     const text = [
       name ? `Hola ${name},` : "Hola,",
       "",
-      `${li.title} sale de la página de casas de Lompoc Locals el ${date}.`,
+      `Tu anuncio ${li.title} sale de la página de casas de Lompoc Locals el ${date}.`,
       `${price(li.priceCents, li.type, l)}${facts(li, l) ? ` · ${facts(li, l)}` : ""}${li.address ? ` · ${li.address}` : ""}`,
       "",
       `Renovar ${LISTING_DAYS} días (un toque): ${renewUrl}`,
@@ -131,7 +131,7 @@ export function buildListingExpiryReminderEmail(input: ExpiryReminderInput): Bui
   ]
   const html = brandedEmailHtml({
     heading: "Keep your home on the market.",
-    intro: `${name ? `Hi ${escapeHtml(name)}, ` : "Hi there, "}<strong>${title}</strong> comes off Lompoc's homes page on <strong>${date}</strong>. One tap keeps it up for another ${LISTING_DAYS} days.`,
+    intro: `${name ? `Hi ${escapeHtml(name)}, ` : "Hi there, "}your listing <strong>${title}</strong> comes off Lompoc's homes page on <strong>${date}</strong>. One tap keeps it up for another ${LISTING_DAYS} days.`,
     afterIntroHtml: listingCardHtml(li, l, `Expires ${date}`, listingUrl),
     bulletsTitle: "What to do",
     bullets,
@@ -143,7 +143,7 @@ export function buildListingExpiryReminderEmail(input: ExpiryReminderInput): Bui
   const text = [
     name ? `Hi ${name},` : "Hi there,",
     "",
-    `${li.title} comes off the Lompoc Locals homes page on ${date}.`,
+    `Your listing ${li.title} comes off the Lompoc Locals homes page on ${date}.`,
     `${price(li.priceCents, li.type, l)}${facts(li, l) ? ` · ${facts(li, l)}` : ""}${li.address ? ` · ${li.address}` : ""}`,
     "",
     `Renew for ${LISTING_DAYS} days (one tap): ${renewUrl}`,
