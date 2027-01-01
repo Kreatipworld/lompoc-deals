@@ -270,6 +270,30 @@ export const propertyListings = pgTable("property_listings", {
     .defaultNow(),
 })
 
+// ---------- listing expiry reminders (real estate) ----------
+// One row per (listing, expiry) the "expires in 7 days" email went out for — the
+// unique key IS the idempotency guard (insert-before-send, ON CONFLICT DO NOTHING).
+// A renewal moves expires_at, so the next cycle gets its own reminder. Kept as its
+// own table (not a column on property_listings) so existing listing queries never
+// depend on migration 0035 being applied.
+export const listingExpiryReminders = pgTable(
+  "listing_expiry_reminders",
+  {
+    id: serial("id").primaryKey(),
+    listingId: integer("listing_id")
+      .notNull()
+      .references(() => propertyListings.id, { onDelete: "cascade" }),
+    expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+    email: varchar("email", { length: 320 }).notNull(),
+    locale: varchar("locale", { length: 5 }).notNull().default("en"),
+    resendId: varchar("resend_id", { length: 100 }),
+    sentAt: timestamp("sent_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => ({
+    listingExpiryUniq: uniqueIndex("listing_expiry_reminders_listing_expiry_uniq").on(t.listingId, t.expiresAt),
+  })
+)
+
 // ---------- listing leads (real estate) ----------
 // A buyer's tour or contact request from a home page or an agent profile. The
 // agent gets it by email (hello@ copied) and the dashboard counts it — leads are

@@ -157,6 +157,8 @@ function welcomeHtml(opts: {
   signoff: string
   /** Optional block rendered after the closing line, before the sign-off. */
   extraHtml?: string
+  /** Optional block rendered right under the intro paragraph (e.g. a listing card). */
+  afterIntroHtml?: string
 }): string {
   return `
   <div style="font-family: system-ui, -apple-system, sans-serif; max-width: 560px; margin: 0 auto; background:#ffffff;">
@@ -168,6 +170,7 @@ function welcomeHtml(opts: {
       <h1 style="font-size:23px; margin:0 0 10px; color:#1a1a1a; font-weight:800; letter-spacing:-0.01em;">${opts.heading}</h1>
       <div style="height:3px; width:52px; background:#EFC618; border-radius:2px; margin:0 0 18px;"></div>
       <p style="color:#444; line-height:1.6; margin:0 0 16px;">${opts.intro}</p>
+      ${opts.afterIntroHtml ?? ""}
       ${opts.bullets.length ? `<p style="color:#1a1a1a; font-weight:600; margin:0 0 8px;">${opts.bulletsTitle}</p>
       <ul style="color:#444; line-height:1.7; margin:0 0 24px; padding-left:20px;">
         ${opts.bullets.map((b) => `<li>${b}</li>`).join("")}

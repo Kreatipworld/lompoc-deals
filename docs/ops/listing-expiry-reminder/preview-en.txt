@@ -1,0 +1,14 @@
+Subject: Your home listing expires in 7 days: 941 Pellham Dr
+
+Hi there,
+
+4-bed home on Pellham Drive comes off the Lompoc Locals homes page on Friday, January 8.
+$919,900 · 4 bd · 3 ba · 2,738 sqft · 941 Pellham Dr, Lompoc, CA 93436
+
+Renew for 60 days (one tap): https://www.lompoclocals.com/api/listings/renew?l=55&x=1799441641000&t=HXzYAnkqaPKXRpOSJRGDgLoMKu_jhefK
+Sold? Mark it in your dashboard: https://www.lompoclocals.com/dashboard/properties
+
+3 buyers have reached out about this home.
+
+— The Lompoc Locals team
+hello@lompoclocals.com · lompoclocals.com

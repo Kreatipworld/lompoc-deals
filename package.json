@@ -29,7 +29,8 @@
     "translate:content": "node --env-file=.env.local node_modules/.bin/tsx scripts/translate-content.ts",
     "test:claim-transfer": "node_modules/.bin/tsx lib/claim-transfer.test.ts",
     "test:gsc": "DATABASE_URL=postgresql://u:p@localhost.test/db node_modules/.bin/tsx lib/gsc.test.ts && node_modules/.bin/tsx lib/keyword-positions.test.ts",
-    "test:sales": "node_modules/.bin/tsx lib/sales.test.ts && DATABASE_URL=postgresql://u:p@localhost.test/db node_modules/.bin/tsx lib/sales-email.test.ts"
+    "test:sales": "node_modules/.bin/tsx lib/sales.test.ts && DATABASE_URL=postgresql://u:p@localhost.test/db node_modules/.bin/tsx lib/sales-email.test.ts",
+    "test:listing-reminders": "DATABASE_URL=postgresql://u:p@localhost.test/db node_modules/.bin/tsx lib/listing-renewal.test.ts"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.71",

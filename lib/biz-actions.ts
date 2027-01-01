@@ -20,6 +20,7 @@ import { getEffectiveTierForUser } from "@/lib/entitlement"
 import { sendDealUpdateEmail, sendNewDealFromFollowedBusinessEmail, notificationUnsubToken } from "@/lib/email"
 import { track } from "@/lib/analytics/track"
 import { getSessionId } from "@/lib/analytics/session"
+import { listingExpiry } from "@/lib/listing-renewal"
 
 function slugify(s: string) {
   return s
@@ -666,7 +667,6 @@ export type PropertyState = { error?: string }
 
 const LISTING_STATUSES = ["active", "pending", "sold", "rented"] as const
 const HOME_TYPES = ["house", "condo", "townhome", "manufactured", "land", "multi-family"] as const
-const LISTING_DAYS = 60
 const MAX_LISTING_PHOTOS = 12
 
 const propertySchema = z.object({
@@ -703,9 +703,7 @@ function autoTitle(d: { beds?: number; homeType?: string; address?: string; type
   return `${beds}${kind} ${d.type === "for-rent" ? "for rent" : ""} on ${street}`.replace(/\s+/g, " ").trim()
 }
 
-function listingExpiry(from = new Date()) {
-  return new Date(from.getTime() + LISTING_DAYS * 24 * 60 * 60 * 1000)
-}
+// listingExpiry() (60 days) lives in lib/listing-renewal so the one-tap email renew link uses the same lifetime.
 
 export async function upsertPropertyAction(
   _prevState: PropertyState,
