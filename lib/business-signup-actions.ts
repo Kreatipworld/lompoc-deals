@@ -51,7 +51,8 @@ export async function validateStep1Action(
     email: formData.get("email"),
     password: formData.get("password"),
     categoryId: formData.get("categoryId") || undefined,
-    address: formData.get("address"),
+    // "I don't have a public address" disables the field, so it is absent (null) — treat as "".
+    address: formData.get("address") ?? "",
     phone: formData.get("phone") || undefined,
   })
   if (!parsed.success) {
